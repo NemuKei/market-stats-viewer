@@ -1,19 +1,24 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-11-28T03:08:49Z",
-  "next_seq": 92,
+  "last_ingested_inbox_run_at_utc": "2026-11-29T03:14:55Z",
+  "next_seq": 94,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-11-28T03:09:15Z",
+    "at_utc": "2026-11-29T03:15:34Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-11-28T03:08:49Z",
+      "inbox_run_at_utc": "2026-11-29T03:14:55Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "ブクロック!フェスティバル2027幕張",
-          "seq": 91,
+          "title": "Adoの歌ってみたツアー2027",
+          "seq": 92,
+          "origin": "candidates"
+        },
+        {
+          "title": "Adoの歌ってみたツアー2027",
+          "seq": 93,
           "origin": "candidates"
         }
       ],
@@ -23,17 +28,24 @@
     },
     "process": {
       "limit": 30,
-      "processed": 1,
-      "applied": 1,
+      "processed": 2,
+      "applied": 2,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 91,
-          "first_detected_at_utc": "2026-11-28T03:08:49Z",
+          "seq": 92,
+          "first_detected_at_utc": "2026-11-29T03:14:55Z",
           "outcome": "applied",
-          "title": "ブクロック!フェスティバル2027幕張",
-          "event_id": "vwd-e7778bbcdd29"
+          "title": "Adoの歌ってみたツアー2027",
+          "event_id": "vwd-1c9aec9f24ec"
+        },
+        {
+          "seq": 93,
+          "first_detected_at_utc": "2026-11-29T03:14:55Z",
+          "outcome": "applied",
+          "title": "Adoの歌ってみたツアー2027",
+          "event_id": "vwd-5e23a7427907"
         }
       ],
       "pending_after": 0,
