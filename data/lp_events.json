@@ -1,82 +1,6 @@
 {
-  "as_of_date": "2026-11-29",
+  "as_of_date": "2026-11-30",
   "events": [
-    {
-      "artist_name": "ELECTRIC CALLBOY",
-      "capacity": 8000,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-08-31",
-      "event_end_date": "2026-08-31",
-      "event_end_time": null,
-      "event_key": "b6f72584641f4be47f54",
-      "event_start_time": null,
-      "evidence_snippet": "",
-      "evidence_url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5093/",
-      "first_seen_at_utc": "2026-05-22T08:05:14Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "ELECTRIC CALLBOY",
-      "raw_venue_name": "東京ガーデンシアター",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5093/",
-          "priority": 10,
-          "record_id": "tokyo_garden_theater:https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5093/",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "ELECTRIC CALLBOY TANZNEID WORLD TOUR JAPAN",
-          "updated_at_utc": "2026-05-22T08:05:14Z",
-          "url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5093/"
-        }
-      ],
-      "title": "ELECTRIC CALLBOY TANZNEID WORLD TOUR JAPAN",
-      "updated_at_utc": "2026-05-22T08:05:14Z",
-      "url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5093/",
-      "venue_name": "東京ガーデンシアター"
-    },
-    {
-      "artist_name": "FLO",
-      "capacity": 3103,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-08-31",
-      "event_end_date": "2026-08-31",
-      "event_end_time": null,
-      "event_key": "4c3be917e999599b4a71",
-      "event_start_time": null,
-      "evidence_snippet": "",
-      "evidence_url": "https://toyosu.pia-pit.jp/schedule/202606/8585.html",
-      "first_seen_at_utc": "2026-08-01T08:25:09Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "FLO",
-      "raw_venue_name": "豊洲PIT",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://toyosu.pia-pit.jp/schedule/202606/8585.html",
-          "priority": 10,
-          "record_id": "toyosu_pit:../../../schedule/202606/8585.html",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "FLO FLO - Therapy At The Club Tour 2026 JAPAN",
-          "updated_at_utc": "2026-08-01T08:25:09Z",
-          "url": "https://toyosu.pia-pit.jp/schedule/202606/8585.html"
-        }
-      ],
-      "title": "FLO FLO - Therapy At The Club Tour 2026 JAPAN",
-      "updated_at_utc": "2026-08-01T08:25:09Z",
-      "url": "https://toyosu.pia-pit.jp/schedule/202606/8585.html",
-      "venue_name": "豊洲PIT"
-    },
     {
       "artist_name": "Journey",
       "capacity": 15000,
@@ -38116,8 +38040,8 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2026-11-29T13:44:45Z",
-  "history_start_date": "2026-08-31",
+  "generated_at_utc": "2026-11-29T20:28:11Z",
+  "history_start_date": "2026-09-01",
   "history_window_days": 90,
   "identity_registry": {
     "revision": 93,
@@ -38126,6 +38050,11 @@
   },
   "include_past": true,
   "location_held_records": [
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "51d462a28760d2ca4db608ac90d68f1c4c478175088df290fc4c914bdf68bb4d",
+      "source_id": "kstyle_music"
+    },
     {
       "reason": "unresolved_domestic_location",
       "record_id": "0c3aa8b468b6bcad688c961c831afe2c408cc875045b2b05fd7cec658a398a42",
@@ -38246,18 +38175,18 @@
   ],
   "summary": {
     "counts_by_display_source": {
-      "official_events": 638,
+      "official_events": 636,
       "starto_concert": 4,
       "venue_web_discovery": 311
     },
-    "event_count": 953,
-    "identity_held_record_count": 2003,
-    "location_held_record_count": 22,
-    "record_count_before_grouping": 3189,
+    "event_count": 951,
+    "identity_held_record_count": 1996,
+    "location_held_record_count": 23,
+    "record_count_before_grouping": 3174,
     "start_time_split_event_count": 73,
     "start_time_split_group_count": 69,
-    "supplemental_merged_group_count": 20,
-    "supplemental_merged_record_count": 24,
+    "supplemental_merged_group_count": 17,
+    "supplemental_merged_record_count": 21,
     "suppressed_event_count": 5
   }
 }
