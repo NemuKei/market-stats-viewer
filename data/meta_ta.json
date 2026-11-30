@@ -1,10 +1,19 @@
 {
   "source_index_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/ryokogyotoriatsukaigaku.html",
-  "signature": "8a42b693c78fcf6899d7b511e2a68a5ec5d9a4b1927520214c0f215c6d71fc10",
+  "signature": "ca4a60cd762003c2cac6e1f4796dfe0af20a8e55fd755c661f24fd9cc8da58a9",
   "extractor_version": 6,
   "duplicate_selection": "his-2026-03-main-table",
-  "last_checked_at": "2026-11-09T23:05:54.081720+00:00",
+  "last_checked_at": "2026-11-30T12:57:15.045459+00:00",
   "processed_files": [
+    {
+      "page_url": "https://www.mlit.go.jp/kankocho/page06_00039.html",
+      "excel_url": "https://www.mlit.go.jp/kankocho/content/002047978.xlsx",
+      "excel_link_text": "令和8年（2026年）9月各社別内訳［Excel:26KB］",
+      "sha256": "de00c4c71aa4243dc7b304396e53e794632858dfcd4a03720e57b659f5389b5b",
+      "fiscal_year": "2026",
+      "period": "2026-09",
+      "rows": 212
+    },
     {
       "page_url": "https://www.mlit.go.jp/kankocho/page06_00039.html",
       "excel_url": "https://www.mlit.go.jp/kankocho/content/002029201.xlsx",
@@ -636,7 +645,7 @@
       "rows": 184
     }
   ],
-  "row_count": 12236,
+  "row_count": 12408,
   "fiscal_years": [
     "2026",
     "2025",
@@ -711,6 +720,7 @@
     "2026-06",
     "2026-07",
     "2026-08",
+    "2026-09",
     "total"
   ],
   "segments": [
