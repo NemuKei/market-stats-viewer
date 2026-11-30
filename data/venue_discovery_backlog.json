@@ -1,24 +1,19 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-11-29T03:14:55Z",
-  "next_seq": 94,
+  "last_ingested_inbox_run_at_utc": "2026-11-30T03:16:39Z",
+  "next_seq": 95,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-11-29T03:15:34Z",
+    "at_utc": "2026-11-30T03:17:14Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-11-29T03:14:55Z",
+      "inbox_run_at_utc": "2026-11-30T03:16:39Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "Adoの歌ってみたツアー2027",
-          "seq": 92,
-          "origin": "candidates"
-        },
-        {
-          "title": "Adoの歌ってみたツアー2027",
-          "seq": 93,
+          "title": "えんとつ町の“踊る”ハロウィンナイト 2027",
+          "seq": 94,
           "origin": "candidates"
         }
       ],
@@ -28,24 +23,17 @@
     },
     "process": {
       "limit": 30,
-      "processed": 2,
-      "applied": 2,
+      "processed": 1,
+      "applied": 1,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 92,
-          "first_detected_at_utc": "2026-11-29T03:14:55Z",
+          "seq": 94,
+          "first_detected_at_utc": "2026-11-30T03:16:39Z",
           "outcome": "applied",
-          "title": "Adoの歌ってみたツアー2027",
-          "event_id": "vwd-1c9aec9f24ec"
-        },
-        {
-          "seq": 93,
-          "first_detected_at_utc": "2026-11-29T03:14:55Z",
-          "outcome": "applied",
-          "title": "Adoの歌ってみたツアー2027",
-          "event_id": "vwd-5e23a7427907"
+          "title": "えんとつ町の“踊る”ハロウィンナイト 2027",
+          "event_id": "vwd-99feeb5ae4d9"
         }
       ],
       "pending_after": 0,
