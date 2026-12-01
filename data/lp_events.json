@@ -1,132 +1,6 @@
 {
-  "as_of_date": "2026-12-01",
+  "as_of_date": "2026-12-02",
   "events": [
-    {
-      "artist_name": "桑田佳祐",
-      "capacity": 20033,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-02",
-      "event_end_date": "2026-09-02",
-      "event_end_time": null,
-      "event_key": "98aed38e272140b9acba",
-      "event_start_time": "18:30",
-      "evidence_snippet": "",
-      "evidence_url": "https://k-arena.com/schedule/20260902-1/",
-      "first_seen_at_utc": "2026-09-01T09:19:41Z",
-      "pref_name": "神奈川県",
-      "raw_artist_name": "桑田佳祐",
-      "raw_venue_name": "Kアリーナ横浜",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://k-arena.com/schedule/20260902-1/",
-          "priority": 10,
-          "record_id": "k_arena_yokohama:https://k-arena.com/schedule/20260902-1/",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "桑田佳祐 夏祭りツアー 2026 supported by カンロ 桑田佳祐",
-          "updated_at_utc": "2026-09-28T10:46:45Z",
-          "url": "https://k-arena.com/schedule/20260902-1/"
-        },
-        {
-          "content_extractor": "requests_bs4",
-          "evidence_url": "https://k-arena.com/schedule/20260902-1/",
-          "priority": 20,
-          "record_id": "99db2ca4d91e11f8989477a19cffbf7a0c0cb9d35052a36d3ba7a22d4754680b",
-          "source_class": "venue_official",
-          "source_id": "venue_web_discovery",
-          "source_label": "Venue Web Discovery (Official/Semi-official)",
-          "title": "桑田佳祐 夏祭りツアー 2026 supported by カンロ",
-          "updated_at_utc": "2026-10-10T15:18:49Z",
-          "url": "https://k-arena.com/schedule/20260902-1/"
-        }
-      ],
-      "title": "桑田佳祐 夏祭りツアー 2026 supported by カンロ 桑田佳祐",
-      "updated_at_utc": "2026-09-28T10:46:45Z",
-      "url": "https://k-arena.com/schedule/20260902-1/",
-      "venue_name": "Kアリーナ横浜"
-    },
-    {
-      "artist_name": "Sweet Alley",
-      "capacity": 2473,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-02",
-      "event_end_date": "2026-09-02",
-      "event_end_time": null,
-      "event_key": "7b6e92b2309e0d41e5f3",
-      "event_start_time": "18:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=161845",
-      "first_seen_at_utc": "2026-07-19T06:47:55Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "Sweet Alley",
-      "raw_venue_name": "Zepp DiverCity(Tokyo)",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=161845",
-          "priority": 10,
-          "record_id": "zepp_divercity:https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=161845",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "Sweet Alley LIVE HOUSE ONEMAN LIVE",
-          "updated_at_utc": "2026-09-28T10:59:18Z",
-          "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=161845"
-        }
-      ],
-      "title": "Sweet Alley LIVE HOUSE ONEMAN LIVE",
-      "updated_at_utc": "2026-09-28T10:59:18Z",
-      "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=161845",
-      "venue_name": "Zepp DiverCity(Tokyo)"
-    },
-    {
-      "artist_name": "HERO OF LIFE ~your choice makes your future~",
-      "capacity": 3103,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-02",
-      "event_end_date": "2026-09-02",
-      "event_end_time": null,
-      "event_key": "5865d93ad1f1995e4219",
-      "event_start_time": null,
-      "evidence_snippet": "",
-      "evidence_url": "https://toyosu.pia-pit.jp/schedule/202608/8777.html",
-      "first_seen_at_utc": "2026-09-01T09:34:45Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "HERO OF LIFE ~your choice makes your future~",
-      "raw_venue_name": "豊洲PIT",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://toyosu.pia-pit.jp/schedule/202608/8777.html",
-          "priority": 10,
-          "record_id": "toyosu_pit:../../../schedule/202608/8777.html",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "HERO OF LIFE ~your choice makes your future~",
-          "updated_at_utc": "2026-09-01T09:34:45Z",
-          "url": "https://toyosu.pia-pit.jp/schedule/202608/8777.html"
-        }
-      ],
-      "title": "HERO OF LIFE ~your choice makes your future~",
-      "updated_at_utc": "2026-09-01T09:34:45Z",
-      "url": "https://toyosu.pia-pit.jp/schedule/202608/8777.html",
-      "venue_name": "豊洲PIT"
-    },
     {
       "artist_name": "桑田佳祐",
       "capacity": 20033,
@@ -37964,8 +37838,8 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2026-12-01T06:32:10Z",
-  "history_start_date": "2026-09-02",
+  "generated_at_utc": "2026-12-01T23:03:26Z",
+  "history_start_date": "2026-09-03",
   "history_window_days": 90,
   "identity_registry": {
     "revision": 93,
@@ -38099,14 +37973,14 @@
   ],
   "summary": {
     "counts_by_display_source": {
-      "official_events": 634,
+      "official_events": 631,
       "starto_concert": 4,
       "venue_web_discovery": 311
     },
-    "event_count": 949,
-    "identity_held_record_count": 1989,
+    "event_count": 946,
+    "identity_held_record_count": 1980,
     "location_held_record_count": 23,
-    "record_count_before_grouping": 3167,
+    "record_count_before_grouping": 3154,
     "start_time_split_event_count": 73,
     "start_time_split_group_count": 69,
     "supplemental_merged_group_count": 19,
