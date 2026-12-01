@@ -1,19 +1,29 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-11-30T03:16:39Z",
-  "next_seq": 95,
+  "last_ingested_inbox_run_at_utc": "2026-12-01T06:30:33Z",
+  "next_seq": 98,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-11-30T03:17:14Z",
+    "at_utc": "2026-12-01T06:31:10Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-11-30T03:16:39Z",
+      "inbox_run_at_utc": "2026-12-01T06:30:33Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "えんとつ町の“踊る”ハロウィンナイト 2027",
-          "seq": 94,
+          "title": "HEY-SMITH “20th Anniversary ONE MAN SHOW in 大阪城ホール”",
+          "seq": 95,
+          "origin": "candidates"
+        },
+        {
+          "title": "THE THREE VIOLINISTS ARENATOUR2027",
+          "seq": 96,
+          "origin": "candidates"
+        },
+        {
+          "title": "THE THREE VIOLINISTS ARENATOUR2027",
+          "seq": 97,
           "origin": "candidates"
         }
       ],
@@ -23,17 +33,31 @@
     },
     "process": {
       "limit": 30,
-      "processed": 1,
-      "applied": 1,
+      "processed": 3,
+      "applied": 3,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 94,
-          "first_detected_at_utc": "2026-11-30T03:16:39Z",
+          "seq": 95,
+          "first_detected_at_utc": "2026-12-01T06:30:33Z",
           "outcome": "applied",
-          "title": "えんとつ町の“踊る”ハロウィンナイト 2027",
-          "event_id": "vwd-99feeb5ae4d9"
+          "title": "HEY-SMITH “20th Anniversary ONE MAN SHOW in 大阪城ホール”",
+          "event_id": "vwd-0009948b6709"
+        },
+        {
+          "seq": 96,
+          "first_detected_at_utc": "2026-12-01T06:30:33Z",
+          "outcome": "applied",
+          "title": "THE THREE VIOLINISTS ARENATOUR2027",
+          "event_id": "vwd-3831a0071e87"
+        },
+        {
+          "seq": 97,
+          "first_detected_at_utc": "2026-12-01T06:30:33Z",
+          "outcome": "applied",
+          "title": "THE THREE VIOLINISTS ARENATOUR2027",
+          "event_id": "vwd-e267b091cdf6"
         }
       ],
       "pending_after": 0,
