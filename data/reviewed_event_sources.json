@@ -2668,36 +2668,29 @@
     },
     {
       "event_uid": "evt_8123aa1eadad4c998065dcf17dfe326a",
+      "fact_review": "reviewed",
       "observation": {
         "candidate_key": "7d7d62c9b820b87a21b6",
+        "fingerprint": "a217a8159bc7df9a2d1f78d6986c060f5632713f0d4b1d7cfddc754ed6670f2d",
         "identity": {
+          "artist_name": "ジョンハン",
           "event_date": "2026-11-21",
           "event_end_date": "2026-11-21",
           "event_start_time": "17:00",
-          "venue_name": "ベルーナドーム",
-          "artist_name": "ジョンハン",
-          "title": "コンサート JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN 詳細"
+          "title": "コンサート JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN 詳細",
+          "venue_name": "ベルーナドーム"
         },
         "source_records": [
           {
-            "source_id": "official_events",
-            "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-21"
+            "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-21",
+            "source_id": "official_events"
           },
           {
-            "source_id": "venue_web_discovery",
-            "record_id": "e5787057bfffb5d47b810e003368251906b2fd517030376f64517330285dd7e1"
+            "record_id": "e5787057bfffb5d47b810e003368251906b2fd517030376f64517330285dd7e1",
+            "source_id": "venue_web_discovery"
           }
-        ],
-        "fingerprint": "a217a8159bc7df9a2d1f78d6986c060f5632713f0d4b1d7cfddc754ed6670f2d"
+        ]
       },
-      "source": {
-        "source_id": "official_events",
-        "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-21",
-        "source_url": "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
-        "detail_url": "https://www.seventeen-17.jp/statics/dreaming"
-      },
-      "source_class": "venue_official",
-      "fact_review": "reviewed",
       "public_urls": [
         "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
         "https://www.seventeen-17.jp/posts/schedule/ztckpb",
@@ -2705,47 +2698,47 @@
         "https://www.seventeen-17.jp/statics/dreaming#d=2026-11-21"
       ],
       "publication": {
-        "status": "reviewed",
-        "row_sha256": "e723cee735da0f515ba74f5a4f078f867e56d1e31df67b3e6485187205840ff2",
         "public_urls": [
           "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
           "https://www.seventeen-17.jp/statics/dreaming",
           "https://www.seventeen-17.jp/statics/dreaming#d=2026-11-21"
-        ]
-      }
+        ],
+        "row_sha256": "e723cee735da0f515ba74f5a4f078f867e56d1e31df67b3e6485187205840ff2",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://www.seventeen-17.jp/statics/dreaming",
+        "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-21",
+        "source_id": "official_events",
+        "source_url": "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html"
+      },
+      "source_class": "venue_official"
     },
     {
       "event_uid": "evt_c9777eb584ea4218b7930518a4fac90c",
+      "fact_review": "reviewed",
       "observation": {
         "candidate_key": "d8877181a8140d318a67",
+        "fingerprint": "5bd7218923c097b5e4409906a9a8cd66ca55ad45793ebf75f4ddb6758cd1e176",
         "identity": {
+          "artist_name": "ジョンハン",
           "event_date": "2026-11-22",
           "event_end_date": "2026-11-22",
           "event_start_time": "17:00",
-          "venue_name": "ベルーナドーム",
-          "artist_name": "ジョンハン",
-          "title": "コンサート JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN 詳細"
+          "title": "コンサート JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN 詳細",
+          "venue_name": "ベルーナドーム"
         },
         "source_records": [
           {
-            "source_id": "official_events",
-            "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-22"
+            "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-22",
+            "source_id": "official_events"
           },
           {
-            "source_id": "venue_web_discovery",
-            "record_id": "13557c4aed0499e691be716f12df2f0cab1a3fcc6f02793577736dd843b41e71"
+            "record_id": "13557c4aed0499e691be716f12df2f0cab1a3fcc6f02793577736dd843b41e71",
+            "source_id": "venue_web_discovery"
           }
-        ],
-        "fingerprint": "5bd7218923c097b5e4409906a9a8cd66ca55ad45793ebf75f4ddb6758cd1e176"
+        ]
       },
-      "source": {
-        "source_id": "official_events",
-        "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-22",
-        "source_url": "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
-        "detail_url": "https://www.seventeen-17.jp/statics/dreaming"
-      },
-      "source_class": "venue_official",
-      "fact_review": "reviewed",
       "public_urls": [
         "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
         "https://www.seventeen-17.jp/posts/schedule/ztckpb",
@@ -2753,14 +2746,21 @@
         "https://www.seventeen-17.jp/statics/dreaming#d=2026-11-22"
       ],
       "publication": {
-        "status": "reviewed",
-        "row_sha256": "4d4f6be470f16c35320619ce3e2c93674b4beb531747d03c0191a85e9c2369b3",
         "public_urls": [
           "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
           "https://www.seventeen-17.jp/statics/dreaming",
           "https://www.seventeen-17.jp/statics/dreaming#d=2026-11-22"
-        ]
-      }
+        ],
+        "row_sha256": "4d4f6be470f16c35320619ce3e2c93674b4beb531747d03c0191a85e9c2369b3",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://www.seventeen-17.jp/statics/dreaming",
+        "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-22",
+        "source_id": "official_events",
+        "source_url": "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html"
+      },
+      "source_class": "venue_official"
     },
     {
       "event_uid": "evt_d9ac2b545c29402eb000ed07bed6f7dc",
@@ -2897,6 +2897,306 @@
         "status": "reviewed"
       },
       "source_signature": "323234cb88b4dc240c21bd49ad110a6a7c8a28a271319dbbf215b358805e4560"
+    },
+    {
+      "event_uid": "09a0e03638fbdf804449",
+      "fact_review": "reviewed",
+      "observation": {
+        "candidate_key": "09a0e03638fbdf804449",
+        "fingerprint": "615e723a8b76fa1bdb86805190b70fad850f115cf568af518bed493026c6e9c7",
+        "identity": {
+          "artist_name": "WayV",
+          "event_date": "2027-01-31",
+          "event_end_date": "2027-01-31",
+          "event_start_time": "16:00",
+          "title": "2026-27 WayV CONCERT TOUR [BORN THIS Way] IN JAPAN",
+          "venue_name": "横浜アリーナ"
+        },
+        "source_records": [
+          {
+            "record_id": "yokohama_arena:/event/detail/2026-27-wayv-concert-tour-born-way-japan",
+            "source_id": "official_events"
+          },
+          {
+            "record_id": "63d994fd940f68109ce230a42939cb4d7e0e1a3d1918f667295c0dafa2eb45ea",
+            "source_id": "venue_web_discovery"
+          }
+        ]
+      },
+      "public_urls": [
+        "https://nct-jp.net/zh-CHT/news/detail.php?id=1134930",
+        "https://www.yokohama-arena.co.jp/event/202701?_format=json",
+        "https://www.yokohama-arena.co.jp/event/detail/2026-27-wayv-concert-tour-born-way-japan"
+      ],
+      "publication": {
+        "public_urls": [
+          "https://www.yokohama-arena.co.jp/event/202701?_format=json",
+          "https://www.yokohama-arena.co.jp/event/detail/2026-27-wayv-concert-tour-born-way-japan"
+        ],
+        "row_sha256": "7361c7f66d2427fabc5a3388735d6679e82020d1a841f600bbdc0931311d379e",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://www.yokohama-arena.co.jp/event/detail/2026-27-wayv-concert-tour-born-way-japan",
+        "record_id": "yokohama_arena:/event/detail/2026-27-wayv-concert-tour-born-way-japan",
+        "source_id": "official_events",
+        "source_url": "https://www.yokohama-arena.co.jp/event/202701?_format=json"
+      },
+      "source_class": "venue_official"
+    },
+    {
+      "event_uid": "475ced8364e8dfb18c5d",
+      "fact_review": "reviewed",
+      "observation": {
+        "candidate_key": "475ced8364e8dfb18c5d",
+        "fingerprint": "bd04fc179bfceaa89d2b77327c2b292536103a07c70cb2bf3b881f55abdbe418",
+        "identity": {
+          "artist_name": "米津玄師",
+          "event_date": "2026-12-16",
+          "event_end_date": "2026-12-16",
+          "event_start_time": "18:30",
+          "title": "米津玄師 2026 TOUR / GHOST 米津玄師",
+          "venue_name": "Kアリーナ横浜"
+        },
+        "source_records": [
+          {
+            "record_id": "k_arena_yokohama:https://k-arena.com/schedule/20261216-1/",
+            "source_id": "official_events"
+          },
+          {
+            "record_id": "88b4aaf549b8a2739cf7f509fd66520ccfc6b196fa5a0989f7bda4f0384ef4a6",
+            "source_id": "venue_web_discovery"
+          }
+        ]
+      },
+      "public_urls": [
+        "https://k-arena.com/schedule/",
+        "https://k-arena.com/schedule/20261216-1/"
+      ],
+      "publication": {
+        "public_urls": [
+          "https://k-arena.com/schedule/",
+          "https://k-arena.com/schedule/20261216-1/"
+        ],
+        "row_sha256": "7395307d19973d14e5bcee451a02443abff0288584f97dcea18a67fc29250cfd",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://k-arena.com/schedule/20261216-1/",
+        "record_id": "k_arena_yokohama:https://k-arena.com/schedule/20261216-1/",
+        "source_id": "official_events",
+        "source_url": "https://k-arena.com/schedule/"
+      },
+      "source_class": "venue_official"
+    },
+    {
+      "event_uid": "10865a135fca9be9959a",
+      "fact_review": "reviewed",
+      "observation": {
+        "candidate_key": "10865a135fca9be9959a",
+        "fingerprint": "2ca3c405179c3b1c56b7474a62f7c39757434c30c4e0a121f4624dcb351815b7",
+        "identity": {
+          "artist_name": "米津玄師",
+          "event_date": "2026-12-17",
+          "event_end_date": "2026-12-17",
+          "event_start_time": "18:30",
+          "title": "米津玄師 2026 TOUR / GHOST 米津玄師",
+          "venue_name": "Kアリーナ横浜"
+        },
+        "source_records": [
+          {
+            "record_id": "k_arena_yokohama:https://k-arena.com/schedule/20261217-1/",
+            "source_id": "official_events"
+          },
+          {
+            "record_id": "cdfe26ca61c622eb0904177ce4d4248db360324dd1f0aa9c6c1298e019d803ba",
+            "source_id": "venue_web_discovery"
+          }
+        ]
+      },
+      "public_urls": [
+        "https://k-arena.com/schedule/",
+        "https://k-arena.com/schedule/20261217-1/"
+      ],
+      "publication": {
+        "public_urls": [
+          "https://k-arena.com/schedule/",
+          "https://k-arena.com/schedule/20261217-1/"
+        ],
+        "row_sha256": "9a09038fd2d62f550bee6a9062dee3a1bb995ed42b4bb64acf013e1289f125f6",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://k-arena.com/schedule/20261217-1/",
+        "record_id": "k_arena_yokohama:https://k-arena.com/schedule/20261217-1/",
+        "source_id": "official_events",
+        "source_url": "https://k-arena.com/schedule/"
+      },
+      "source_class": "venue_official"
+    },
+    {
+      "event_uid": "e123555af12e3716facb",
+      "fact_review": "reviewed",
+      "observation": {
+        "candidate_key": "e123555af12e3716facb",
+        "fingerprint": "1aa96cd1edf8934a62969040a58c0c118728d0ce4a2930a76d0cb23a71fb39b1",
+        "identity": {
+          "artist_name": "Devil ANTHEM.",
+          "event_date": "2027-01-11",
+          "event_end_date": "2027-01-11",
+          "event_start_time": "",
+          "title": "Devil ANTHEM. 12th Anniversary TOUR 2026 FINAL ONE MAN LIVE \"Winter Mirage of Sonic\"",
+          "venue_name": "幕張メッセ"
+        },
+        "source_records": [
+          {
+            "record_id": "makuhari_messe:/event/detail/8913",
+            "source_id": "official_events"
+          }
+        ]
+      },
+      "public_urls": [
+        "https://www.m-messe.co.jp/event/?month=202701&page=1",
+        "https://www.m-messe.co.jp/event/detail/8913"
+      ],
+      "publication": {
+        "public_urls": [
+          "https://www.m-messe.co.jp/event/?month=202701&page=1",
+          "https://www.m-messe.co.jp/event/detail/8913"
+        ],
+        "row_sha256": "0300c26ea1ec4ac11a9f2c19212d992fe787bd32215fcf59a11ddfe5027ec424",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://www.m-messe.co.jp/event/detail/8913",
+        "record_id": "makuhari_messe:/event/detail/8913",
+        "source_id": "official_events",
+        "source_url": "https://www.m-messe.co.jp/event/?month=202701&page=1"
+      },
+      "source_class": "venue_official"
+    },
+    {
+      "event_uid": "dde58788a510f490f3c8",
+      "fact_review": "reviewed",
+      "observation": {
+        "candidate_key": "dde58788a510f490f3c8",
+        "fingerprint": "2c34d560841b695f35c4fa6adf0affdb83d0895d75a21430aa8714992f44597e",
+        "identity": {
+          "artist_name": "Monsta X",
+          "event_date": "2026-12-08",
+          "event_end_date": "2026-12-08",
+          "event_start_time": "18:00",
+          "title": "MONSTA X 2026 MONSTA X WORLD TOUR THE X：NEXUS - ENCORE IN JAPAN",
+          "venue_name": "ぴあアリーナMM"
+        },
+        "source_records": [
+          {
+            "record_id": "pia_arena_mm:event/7281.html",
+            "source_id": "official_events"
+          }
+        ]
+      },
+      "public_urls": [
+        "https://pia-arena-mm.jp/event/7281.html",
+        "https://pia-arena-mm.jp/event@p1=2026&p2=12.html"
+      ],
+      "publication": {
+        "public_urls": [
+          "https://pia-arena-mm.jp/event/7281.html",
+          "https://pia-arena-mm.jp/event@p1=2026&p2=12.html"
+        ],
+        "row_sha256": "eae5cf856578c557fc7eda724ff9c59474c54c5254202529e007461122b8f492",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://pia-arena-mm.jp/event/7281.html",
+        "record_id": "pia_arena_mm:event/7281.html",
+        "source_id": "official_events",
+        "source_url": "https://pia-arena-mm.jp/event@p1=2026&p2=12.html"
+      },
+      "source_class": "venue_official"
+    },
+    {
+      "event_uid": "df6f3935b2170de6336d",
+      "fact_review": "reviewed",
+      "observation": {
+        "candidate_key": "df6f3935b2170de6336d",
+        "fingerprint": "260db92b31ae66a1678187f31a0253fbaaf9925f629567528068b910478d9417",
+        "identity": {
+          "artist_name": "Monsta X",
+          "event_date": "2026-12-09",
+          "event_end_date": "2026-12-09",
+          "event_start_time": "18:00",
+          "title": "MONSTA X 2026 MONSTA X WORLD TOUR THE X：NEXUS - ENCORE IN JAPAN",
+          "venue_name": "ぴあアリーナMM"
+        },
+        "source_records": [
+          {
+            "record_id": "pia_arena_mm:event/7283.html",
+            "source_id": "official_events"
+          }
+        ]
+      },
+      "public_urls": [
+        "https://pia-arena-mm.jp/event/7283.html",
+        "https://pia-arena-mm.jp/event@p1=2026&p2=12.html"
+      ],
+      "publication": {
+        "public_urls": [
+          "https://pia-arena-mm.jp/event/7283.html",
+          "https://pia-arena-mm.jp/event@p1=2026&p2=12.html"
+        ],
+        "row_sha256": "f2584658922ac1ca7bcb274965c268c7772919e53c25e2551e30c8f7d304667b",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://pia-arena-mm.jp/event/7283.html",
+        "record_id": "pia_arena_mm:event/7283.html",
+        "source_id": "official_events",
+        "source_url": "https://pia-arena-mm.jp/event@p1=2026&p2=12.html"
+      },
+      "source_class": "venue_official"
+    },
+    {
+      "event_uid": "c34153ce5cc6868b1ced",
+      "fact_review": "reviewed",
+      "observation": {
+        "candidate_key": "c34153ce5cc6868b1ced",
+        "fingerprint": "344c322e7c978bd17659229bc84fd3275c157d614593abc9310b911faeca0d08",
+        "identity": {
+          "artist_name": "CANDY TUNE",
+          "event_date": "2026-12-08",
+          "event_end_date": "2026-12-09",
+          "event_start_time": "",
+          "title": "CANDY TUNE CANDY TUNE  JAPAN TOUR 2026 – AUTUMN – CANDY CIRCUS",
+          "venue_name": "東京ガーデンシアター"
+        },
+        "source_records": [
+          {
+            "record_id": "tokyo_garden_theater:https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5242/",
+            "source_id": "official_events"
+          }
+        ]
+      },
+      "public_urls": [
+        "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5242/",
+        "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/?date=2026-12"
+      ],
+      "publication": {
+        "public_urls": [
+          "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5242/",
+          "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/?date=2026-12"
+        ],
+        "row_sha256": "028293fb632d73ca1ff5967f993cf4ff51e6cc504984b9414550e3919ea7eb8c",
+        "status": "reviewed"
+      },
+      "source": {
+        "detail_url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5242/",
+        "record_id": "tokyo_garden_theater:https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5242/",
+        "source_id": "official_events",
+        "source_url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/?date=2026-12"
+      },
+      "source_class": "venue_official"
     }
   ],
   "schema_version": 1
