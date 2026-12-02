@@ -1,29 +1,44 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-01T06:30:33Z",
-  "next_seq": 98,
+  "last_ingested_inbox_run_at_utc": "2026-12-02T03:17:06Z",
+  "next_seq": 104,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-01T06:31:10Z",
+    "at_utc": "2026-12-02T03:17:39Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-01T06:30:33Z",
+      "inbox_run_at_utc": "2026-12-02T03:17:06Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "HEY-SMITH “20th Anniversary ONE MAN SHOW in 大阪城ホール”",
-          "seq": 95,
+          "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
+          "seq": 98,
           "origin": "candidates"
         },
         {
-          "title": "THE THREE VIOLINISTS ARENATOUR2027",
-          "seq": 96,
+          "title": "Hype Like it!",
+          "seq": 99,
           "origin": "candidates"
         },
         {
-          "title": "THE THREE VIOLINISTS ARENATOUR2027",
-          "seq": 97,
+          "title": "Hype Like it!",
+          "seq": 100,
+          "origin": "candidates"
+        },
+        {
+          "title": "THE ORAL CIGARETTES ALL-STANDING ARENA TOUR 2027 「DOPE PURPLE HOLE」",
+          "seq": 101,
+          "origin": "candidates"
+        },
+        {
+          "title": "billboard classics 「薬師丸ひろ子 Premium Orchestra Concert “ORCHESTRAL JEWELS”」～produced by 武部聡志",
+          "seq": 102,
+          "origin": "candidates"
+        },
+        {
+          "title": "billboard classics 「薬師丸ひろ子 Premium Orchestra Concert “ORCHESTRAL JEWELS”」～produced by 武部聡志",
+          "seq": 103,
           "origin": "candidates"
         }
       ],
@@ -33,31 +48,52 @@
     },
     "process": {
       "limit": 30,
-      "processed": 3,
-      "applied": 3,
+      "processed": 6,
+      "applied": 6,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 95,
-          "first_detected_at_utc": "2026-12-01T06:30:33Z",
+          "seq": 98,
+          "first_detected_at_utc": "2026-12-02T03:17:06Z",
           "outcome": "applied",
-          "title": "HEY-SMITH “20th Anniversary ONE MAN SHOW in 大阪城ホール”",
-          "event_id": "vwd-0009948b6709"
+          "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
+          "event_id": "vwd-aafdf6e4d8e3"
         },
         {
-          "seq": 96,
-          "first_detected_at_utc": "2026-12-01T06:30:33Z",
+          "seq": 99,
+          "first_detected_at_utc": "2026-12-02T03:17:06Z",
           "outcome": "applied",
-          "title": "THE THREE VIOLINISTS ARENATOUR2027",
-          "event_id": "vwd-3831a0071e87"
+          "title": "Hype Like it!",
+          "event_id": "vwd-a7ea8cc2692a"
         },
         {
-          "seq": 97,
-          "first_detected_at_utc": "2026-12-01T06:30:33Z",
+          "seq": 100,
+          "first_detected_at_utc": "2026-12-02T03:17:06Z",
           "outcome": "applied",
-          "title": "THE THREE VIOLINISTS ARENATOUR2027",
-          "event_id": "vwd-e267b091cdf6"
+          "title": "Hype Like it!",
+          "event_id": "vwd-3ae83dfa41c1"
+        },
+        {
+          "seq": 101,
+          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "outcome": "applied",
+          "title": "THE ORAL CIGARETTES ALL-STANDING ARENA TOUR 2027 「DOPE PURPLE HOLE」",
+          "event_id": "vwd-c5b7a1c78fb8"
+        },
+        {
+          "seq": 102,
+          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "outcome": "applied",
+          "title": "billboard classics 「薬師丸ひろ子 Premium Orchestra Concert “ORCHESTRAL JEWELS”」～produced by 武部聡志",
+          "event_id": "vwd-c51382f855cd"
+        },
+        {
+          "seq": 103,
+          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "outcome": "applied",
+          "title": "billboard classics 「薬師丸ひろ子 Premium Orchestra Concert “ORCHESTRAL JEWELS”」～produced by 武部聡志",
+          "event_id": "vwd-00713ac60181"
         }
       ],
       "pending_after": 0,
