@@ -1,44 +1,84 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-02T03:17:06Z",
-  "next_seq": 104,
+  "last_ingested_inbox_run_at_utc": "2026-12-03T03:15:01Z",
+  "next_seq": 118,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-02T03:17:39Z",
+    "at_utc": "2026-12-03T03:15:52Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-02T03:17:06Z",
+      "inbox_run_at_utc": "2026-12-03T03:15:01Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
-          "seq": 98,
+          "title": "T.M.R. NEW YEAR PARTY '27 LIVE REVOLUTION",
+          "seq": 104,
           "origin": "candidates"
         },
         {
-          "title": "Hype Like it!",
-          "seq": 99,
+          "title": "GREAT BLACK MASS TOUR SEASON II “FINAL” ＆ ACE長官 FAREWELL 2 Days / supported by MXまつり",
+          "seq": 105,
           "origin": "candidates"
         },
         {
-          "title": "Hype Like it!",
-          "seq": 100,
+          "title": "GREAT BLACK MASS TOUR SEASON II “FINAL” ＆ ACE長官 FAREWELL 2 Days / supported by MXまつり",
+          "seq": 106,
           "origin": "candidates"
         },
         {
-          "title": "THE ORAL CIGARETTES ALL-STANDING ARENA TOUR 2027 「DOPE PURPLE HOLE」",
-          "seq": 101,
+          "title": "Dear Girl〜Stories〜20th Anniversary Live “Need You”",
+          "seq": 107,
           "origin": "candidates"
         },
         {
-          "title": "billboard classics 「薬師丸ひろ子 Premium Orchestra Concert “ORCHESTRAL JEWELS”」～produced by 武部聡志",
-          "seq": 102,
+          "title": "Dear Girl〜Stories〜20th Anniversary Live “Need You”",
+          "seq": 108,
           "origin": "candidates"
         },
         {
-          "title": "billboard classics 「薬師丸ひろ子 Premium Orchestra Concert “ORCHESTRAL JEWELS”」～produced by 武部聡志",
-          "seq": 103,
+          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+          "seq": 109,
+          "origin": "candidates"
+        },
+        {
+          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+          "seq": 110,
+          "origin": "candidates"
+        },
+        {
+          "title": "櫻坂46 アリーナツアー2027(仮)",
+          "seq": 111,
+          "origin": "candidates"
+        },
+        {
+          "title": "櫻坂46 アリーナツアー2027(仮)",
+          "seq": 112,
+          "origin": "candidates"
+        },
+        {
+          "title": "櫻坂46 アリーナツアー2027(仮)",
+          "seq": 113,
+          "origin": "candidates"
+        },
+        {
+          "title": "櫻坂46 アリーナツアー2027(仮)",
+          "seq": 114,
+          "origin": "candidates"
+        },
+        {
+          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+          "seq": 115,
+          "origin": "candidates"
+        },
+        {
+          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+          "seq": 116,
+          "origin": "candidates"
+        },
+        {
+          "title": "M!LK",
+          "seq": 117,
           "origin": "candidates"
         }
       ],
@@ -48,52 +88,108 @@
     },
     "process": {
       "limit": 30,
-      "processed": 6,
-      "applied": 6,
+      "processed": 14,
+      "applied": 14,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 98,
-          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "seq": 104,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
           "outcome": "applied",
-          "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
-          "event_id": "vwd-aafdf6e4d8e3"
+          "title": "T.M.R. NEW YEAR PARTY '27 LIVE REVOLUTION",
+          "event_id": "vwd-82047e9c0409"
         },
         {
-          "seq": 99,
-          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "seq": 105,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
           "outcome": "applied",
-          "title": "Hype Like it!",
-          "event_id": "vwd-a7ea8cc2692a"
+          "title": "GREAT BLACK MASS TOUR SEASON II “FINAL” ＆ ACE長官 FAREWELL 2 Days / supported by MXまつり",
+          "event_id": "vwd-89ed8a60adfd"
         },
         {
-          "seq": 100,
-          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "seq": 106,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
           "outcome": "applied",
-          "title": "Hype Like it!",
-          "event_id": "vwd-3ae83dfa41c1"
+          "title": "GREAT BLACK MASS TOUR SEASON II “FINAL” ＆ ACE長官 FAREWELL 2 Days / supported by MXまつり",
+          "event_id": "vwd-099041513efd"
         },
         {
-          "seq": 101,
-          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "seq": 107,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
           "outcome": "applied",
-          "title": "THE ORAL CIGARETTES ALL-STANDING ARENA TOUR 2027 「DOPE PURPLE HOLE」",
-          "event_id": "vwd-c5b7a1c78fb8"
+          "title": "Dear Girl〜Stories〜20th Anniversary Live “Need You”",
+          "event_id": "vwd-10ac59c9e204"
         },
         {
-          "seq": 102,
-          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "seq": 108,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
           "outcome": "applied",
-          "title": "billboard classics 「薬師丸ひろ子 Premium Orchestra Concert “ORCHESTRAL JEWELS”」～produced by 武部聡志",
-          "event_id": "vwd-c51382f855cd"
+          "title": "Dear Girl〜Stories〜20th Anniversary Live “Need You”",
+          "event_id": "vwd-733e60933978"
         },
         {
-          "seq": 103,
-          "first_detected_at_utc": "2026-12-02T03:17:06Z",
+          "seq": 109,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
           "outcome": "applied",
-          "title": "billboard classics 「薬師丸ひろ子 Premium Orchestra Concert “ORCHESTRAL JEWELS”」～produced by 武部聡志",
-          "event_id": "vwd-00713ac60181"
+          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+          "event_id": "vwd-b8b58524ba56"
+        },
+        {
+          "seq": 110,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "outcome": "applied",
+          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+          "event_id": "vwd-22c854306524"
+        },
+        {
+          "seq": 111,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "outcome": "applied",
+          "title": "櫻坂46 アリーナツアー2027(仮)",
+          "event_id": "vwd-108ef2bdf771"
+        },
+        {
+          "seq": 112,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "outcome": "applied",
+          "title": "櫻坂46 アリーナツアー2027(仮)",
+          "event_id": "vwd-8668998b6b3d"
+        },
+        {
+          "seq": 113,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "outcome": "applied",
+          "title": "櫻坂46 アリーナツアー2027(仮)",
+          "event_id": "vwd-64738dad2ea7"
+        },
+        {
+          "seq": 114,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "outcome": "applied",
+          "title": "櫻坂46 アリーナツアー2027(仮)",
+          "event_id": "vwd-eaf0b1a64483"
+        },
+        {
+          "seq": 115,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "outcome": "applied",
+          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+          "event_id": "vwd-1a9e9ccb9150"
+        },
+        {
+          "seq": 116,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "outcome": "applied",
+          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
+          "event_id": "vwd-dd9af0ae60a6"
+        },
+        {
+          "seq": 117,
+          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "outcome": "applied",
+          "title": "M!LK",
+          "event_id": "vwd-9a02f6709877"
         }
       ],
       "pending_after": 0,
