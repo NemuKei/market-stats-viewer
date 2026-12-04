@@ -1,84 +1,124 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-03T03:15:01Z",
-  "next_seq": 118,
+  "last_ingested_inbox_run_at_utc": "2026-12-04T03:14:10Z",
+  "next_seq": 140,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-03T03:15:52Z",
+    "at_utc": "2026-12-04T03:15:01Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-03T03:15:01Z",
+      "inbox_run_at_utc": "2026-12-04T03:14:10Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "T.M.R. NEW YEAR PARTY '27 LIVE REVOLUTION",
-          "seq": 104,
+          "title": "IO BACK IN BLUE",
+          "seq": 118,
           "origin": "candidates"
         },
         {
-          "title": "GREAT BLACK MASS TOUR SEASON II “FINAL” ＆ ACE長官 FAREWELL 2 Days / supported by MXまつり",
-          "seq": 105,
+          "title": "櫻坂46 「HONO TAMURA Graduation Concert」",
+          "seq": 119,
           "origin": "candidates"
         },
         {
-          "title": "GREAT BLACK MASS TOUR SEASON II “FINAL” ＆ ACE長官 FAREWELL 2 Days / supported by MXまつり",
-          "seq": 106,
+          "title": "櫻坂46 「HONO TAMURA Graduation Concert」",
+          "seq": 120,
           "origin": "candidates"
         },
         {
-          "title": "Dear Girl〜Stories〜20th Anniversary Live “Need You”",
-          "seq": 107,
+          "title": "ATEEZ 2027 ATEEZ WORLD TOUR “ZERO TO ALL” IN JAPAN",
+          "seq": 121,
           "origin": "candidates"
         },
         {
-          "title": "Dear Girl〜Stories〜20th Anniversary Live “Need You”",
-          "seq": 108,
+          "title": "ATEEZ 2027 ATEEZ WORLD TOUR “ZERO TO ALL” IN JAPAN",
+          "seq": 122,
           "origin": "candidates"
         },
         {
-          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
-          "seq": 109,
+          "title": "宮本浩次 TOUR 2026〜2027 I AM HERO",
+          "seq": 123,
           "origin": "candidates"
         },
         {
-          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
-          "seq": 110,
+          "title": "宮本浩次 TOUR 2026〜2027 I AM HERO",
+          "seq": 124,
           "origin": "candidates"
         },
         {
-          "title": "櫻坂46 アリーナツアー2027(仮)",
-          "seq": 111,
+          "title": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」",
+          "seq": 125,
           "origin": "candidates"
         },
         {
-          "title": "櫻坂46 アリーナツアー2027(仮)",
-          "seq": 112,
+          "title": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」",
+          "seq": 126,
           "origin": "candidates"
         },
         {
-          "title": "櫻坂46 アリーナツアー2027(仮)",
-          "seq": 113,
+          "title": "第44回 マイナビ 東京ガールズコレクション 2027 SPRING/SUMMER",
+          "seq": 127,
           "origin": "candidates"
         },
         {
-          "title": "櫻坂46 アリーナツアー2027(仮)",
-          "seq": 114,
+          "title": "AGESTOCK2027 in 国立代々木競技場第一体育館 supported by TGC CAMPUS",
+          "seq": 128,
           "origin": "candidates"
         },
         {
-          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
-          "seq": 115,
+          "title": "Disney on CLASSIC Premium 『塔の上のラプンツェル』イン・コンサート",
+          "seq": 129,
           "origin": "candidates"
         },
         {
-          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
-          "seq": 116,
+          "title": "Disney on CLASSIC Premium 『塔の上のラプンツェル』イン・コンサート",
+          "seq": 130,
           "origin": "candidates"
         },
         {
-          "title": "M!LK",
-          "seq": 117,
+          "title": "小泉今日子「KYON FES! 45rpm COMMONS」 DAY 1 “BEAUTIFUL SATURDAY”",
+          "seq": 131,
+          "origin": "candidates"
+        },
+        {
+          "title": "小泉今日子「KYON FES! 45rpm COMMONS」 DAY 2 “SUNDAY NIGHT FEVER”",
+          "seq": 132,
+          "origin": "candidates"
+        },
+        {
+          "title": "超⼗代 -ULTRA TEENS FES- 2027",
+          "seq": 133,
+          "origin": "candidates"
+        },
+        {
+          "title": "あいみょん AIMYON TOUR 2027 - cosmic % -",
+          "seq": 134,
+          "origin": "candidates"
+        },
+        {
+          "title": "あいみょん AIMYON TOUR 2027 - cosmic % -",
+          "seq": 135,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN",
+          "seq": 136,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN",
+          "seq": 137,
+          "origin": "candidates"
+        },
+        {
+          "title": "Eve Arena Tour 2027「廻帰」",
+          "seq": 138,
+          "origin": "candidates"
+        },
+        {
+          "title": "Eve Arena Tour 2027「廻帰」",
+          "seq": 139,
           "origin": "candidates"
         }
       ],
@@ -88,108 +128,164 @@
     },
     "process": {
       "limit": 30,
-      "processed": 14,
-      "applied": 14,
+      "processed": 22,
+      "applied": 22,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 104,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 118,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "T.M.R. NEW YEAR PARTY '27 LIVE REVOLUTION",
-          "event_id": "vwd-82047e9c0409"
+          "title": "IO BACK IN BLUE",
+          "event_id": "vwd-dbe755ee8321"
         },
         {
-          "seq": 105,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 119,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "GREAT BLACK MASS TOUR SEASON II “FINAL” ＆ ACE長官 FAREWELL 2 Days / supported by MXまつり",
-          "event_id": "vwd-89ed8a60adfd"
+          "title": "櫻坂46 「HONO TAMURA Graduation Concert」",
+          "event_id": "vwd-9d438e5c98fe"
         },
         {
-          "seq": 106,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 120,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "GREAT BLACK MASS TOUR SEASON II “FINAL” ＆ ACE長官 FAREWELL 2 Days / supported by MXまつり",
-          "event_id": "vwd-099041513efd"
+          "title": "櫻坂46 「HONO TAMURA Graduation Concert」",
+          "event_id": "vwd-8a4152ab7d45"
         },
         {
-          "seq": 107,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 121,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "Dear Girl〜Stories〜20th Anniversary Live “Need You”",
-          "event_id": "vwd-10ac59c9e204"
+          "title": "ATEEZ 2027 ATEEZ WORLD TOUR “ZERO TO ALL” IN JAPAN",
+          "event_id": "vwd-3c44b0085f24"
         },
         {
-          "seq": 108,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 122,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "Dear Girl〜Stories〜20th Anniversary Live “Need You”",
-          "event_id": "vwd-733e60933978"
+          "title": "ATEEZ 2027 ATEEZ WORLD TOUR “ZERO TO ALL” IN JAPAN",
+          "event_id": "vwd-cdd10e754ded"
         },
         {
-          "seq": 109,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 123,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
-          "event_id": "vwd-b8b58524ba56"
+          "title": "宮本浩次 TOUR 2026〜2027 I AM HERO",
+          "event_id": "vwd-55b4ae2fca02"
         },
         {
-          "seq": 110,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 124,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
-          "event_id": "vwd-22c854306524"
+          "title": "宮本浩次 TOUR 2026〜2027 I AM HERO",
+          "event_id": "vwd-435f081533d6"
         },
         {
-          "seq": 111,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 125,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "櫻坂46 アリーナツアー2027(仮)",
-          "event_id": "vwd-108ef2bdf771"
+          "title": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」",
+          "event_id": "vwd-f3ac9328d4ba"
         },
         {
-          "seq": 112,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 126,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "櫻坂46 アリーナツアー2027(仮)",
-          "event_id": "vwd-8668998b6b3d"
+          "title": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」",
+          "event_id": "vwd-c3bb9e28e8f0"
         },
         {
-          "seq": 113,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 127,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "櫻坂46 アリーナツアー2027(仮)",
-          "event_id": "vwd-64738dad2ea7"
+          "title": "第44回 マイナビ 東京ガールズコレクション 2027 SPRING/SUMMER",
+          "event_id": "vwd-485e497b0e0b"
         },
         {
-          "seq": 114,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 128,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "櫻坂46 アリーナツアー2027(仮)",
-          "event_id": "vwd-eaf0b1a64483"
+          "title": "AGESTOCK2027 in 国立代々木競技場第一体育館 supported by TGC CAMPUS",
+          "event_id": "vwd-f65bdf899345"
         },
         {
-          "seq": 115,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 129,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
-          "event_id": "vwd-1a9e9ccb9150"
+          "title": "Disney on CLASSIC Premium 『塔の上のラプンツェル』イン・コンサート",
+          "event_id": "vwd-0cc8d80bb6a1"
         },
         {
-          "seq": 116,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 130,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "STARTS presents MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM",
-          "event_id": "vwd-dd9af0ae60a6"
+          "title": "Disney on CLASSIC Premium 『塔の上のラプンツェル』イン・コンサート",
+          "event_id": "vwd-de35ab646cbc"
         },
         {
-          "seq": 117,
-          "first_detected_at_utc": "2026-12-03T03:15:01Z",
+          "seq": 131,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
           "outcome": "applied",
-          "title": "M!LK",
-          "event_id": "vwd-9a02f6709877"
+          "title": "小泉今日子「KYON FES! 45rpm COMMONS」 DAY 1 “BEAUTIFUL SATURDAY”",
+          "event_id": "vwd-f199bd88046f"
+        },
+        {
+          "seq": 132,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
+          "outcome": "applied",
+          "title": "小泉今日子「KYON FES! 45rpm COMMONS」 DAY 2 “SUNDAY NIGHT FEVER”",
+          "event_id": "vwd-632aa637607d"
+        },
+        {
+          "seq": 133,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
+          "outcome": "applied",
+          "title": "超⼗代 -ULTRA TEENS FES- 2027",
+          "event_id": "vwd-10223f73d40d"
+        },
+        {
+          "seq": 134,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
+          "outcome": "applied",
+          "title": "あいみょん AIMYON TOUR 2027 - cosmic % -",
+          "event_id": "vwd-77e048a71dfa"
+        },
+        {
+          "seq": 135,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
+          "outcome": "applied",
+          "title": "あいみょん AIMYON TOUR 2027 - cosmic % -",
+          "event_id": "vwd-00970dc7c04c"
+        },
+        {
+          "seq": 136,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
+          "outcome": "applied",
+          "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN",
+          "event_id": "vwd-f9a9568798d0"
+        },
+        {
+          "seq": 137,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
+          "outcome": "applied",
+          "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN",
+          "event_id": "vwd-083fa6352f0f"
+        },
+        {
+          "seq": 138,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
+          "outcome": "applied",
+          "title": "Eve Arena Tour 2027「廻帰」",
+          "event_id": "vwd-660cbcb94356"
+        },
+        {
+          "seq": 139,
+          "first_detected_at_utc": "2026-12-04T03:14:10Z",
+          "outcome": "applied",
+          "title": "Eve Arena Tour 2027「廻帰」",
+          "event_id": "vwd-3e665e034f9f"
         }
       ],
       "pending_after": 0,
