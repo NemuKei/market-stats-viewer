@@ -1,44 +1,6 @@
 {
-  "as_of_date": "2026-12-06",
+  "as_of_date": "2026-12-07",
   "events": [
-    {
-      "artist_name": "水谷千重子",
-      "capacity": 2700,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-07",
-      "event_end_date": "2026-09-07",
-      "event_end_time": null,
-      "event_key": "5afe9d7e610c436b0a05",
-      "event_start_time": "18:30",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.festivalhall.jp/events/6087/",
-      "first_seen_at_utc": "2026-05-16T06:40:43Z",
-      "pref_name": "大阪府",
-      "raw_artist_name": "水谷千重子",
-      "raw_venue_name": "フェスティバルホール",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.festivalhall.jp/events/6087/",
-          "priority": 10,
-          "record_id": "festival_hall:https://www.festivalhall.jp/events/6087/",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "水谷千重子の宴ジョインコンサート2026",
-          "updated_at_utc": "2026-09-28T11:01:01Z",
-          "url": "https://www.festivalhall.jp/events/6087/"
-        }
-      ],
-      "title": "水谷千重子の宴ジョインコンサート2026",
-      "updated_at_utc": "2026-09-28T11:01:01Z",
-      "url": "https://www.festivalhall.jp/events/6087/",
-      "venue_name": "フェスティバルホール"
-    },
     {
       "artist_name": "水谷千重子",
       "capacity": 2700,
@@ -36740,8 +36702,8 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2026-12-06T13:54:23Z",
-  "history_start_date": "2026-09-07",
+  "generated_at_utc": "2026-12-06T20:25:27Z",
+  "history_start_date": "2026-09-08",
   "history_window_days": 90,
   "identity_registry": {
     "revision": 100,
@@ -36865,14 +36827,14 @@
   ],
   "summary": {
     "counts_by_display_source": {
-      "official_events": 606,
+      "official_events": 605,
       "starto_concert": 4,
       "venue_web_discovery": 309
     },
-    "event_count": 919,
-    "identity_held_record_count": 1995,
+    "event_count": 918,
+    "identity_held_record_count": 1990,
     "location_held_record_count": 21,
-    "record_count_before_grouping": 3125,
+    "record_count_before_grouping": 3119,
     "start_time_split_event_count": 73,
     "start_time_split_group_count": 69,
     "supplemental_merged_group_count": 20,
