@@ -1,34 +1,29 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-05T05:54:45Z",
-  "next_seq": 144,
+  "last_ingested_inbox_run_at_utc": "2026-12-06T03:09:57Z",
+  "next_seq": 147,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-05T05:55:33Z",
+    "at_utc": "2026-12-06T03:10:27Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-05T05:54:45Z",
+      "inbox_run_at_utc": "2026-12-06T03:09:57Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "第102回天皇杯 全日本バスケットボール選手権大会 ファイナルラウンド",
-          "seq": 140,
+          "title": "2027 KREVA’S DAY",
+          "seq": 144,
           "origin": "candidates"
         },
         {
-          "title": "第102回天皇杯 全日本バスケットボール選手権大会 ファイナルラウンド",
-          "seq": 141,
+          "title": "2027 KREVA’S DAY",
+          "seq": 145,
           "origin": "candidates"
         },
         {
-          "title": "第93回皇后杯 全日本バスケットボール選手権大会 ファイナルラウンド",
-          "seq": 142,
-          "origin": "candidates"
-        },
-        {
-          "title": "第102回天皇杯 全日本バスケットボール選手権大会 ファイナルラウンド",
-          "seq": 143,
+          "title": "工藤静香2027年11月28日(日)に日本武道館公演を開催決定！",
+          "seq": 146,
           "origin": "candidates"
         }
       ],
@@ -38,38 +33,31 @@
     },
     "process": {
       "limit": 30,
-      "processed": 4,
-      "applied": 4,
+      "processed": 3,
+      "applied": 3,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 140,
-          "first_detected_at_utc": "2026-12-05T05:54:45Z",
+          "seq": 144,
+          "first_detected_at_utc": "2026-12-06T03:09:57Z",
           "outcome": "applied",
-          "title": "第102回天皇杯 全日本バスケットボール選手権大会 ファイナルラウンド",
-          "event_id": "vwd-b1e422421e9c"
+          "title": "2027 KREVA’S DAY",
+          "event_id": "vwd-1cfa6bf7a30c"
         },
         {
-          "seq": 141,
-          "first_detected_at_utc": "2026-12-05T05:54:45Z",
+          "seq": 145,
+          "first_detected_at_utc": "2026-12-06T03:09:57Z",
           "outcome": "applied",
-          "title": "第102回天皇杯 全日本バスケットボール選手権大会 ファイナルラウンド",
-          "event_id": "vwd-8b4302988a0e"
+          "title": "2027 KREVA’S DAY",
+          "event_id": "vwd-ed98f14b9973"
         },
         {
-          "seq": 142,
-          "first_detected_at_utc": "2026-12-05T05:54:45Z",
+          "seq": 146,
+          "first_detected_at_utc": "2026-12-06T03:09:57Z",
           "outcome": "applied",
-          "title": "第93回皇后杯 全日本バスケットボール選手権大会 ファイナルラウンド",
-          "event_id": "vwd-50e1b65474d8"
-        },
-        {
-          "seq": 143,
-          "first_detected_at_utc": "2026-12-05T05:54:45Z",
-          "outcome": "applied",
-          "title": "第102回天皇杯 全日本バスケットボール選手権大会 ファイナルラウンド",
-          "event_id": "vwd-83f22f173f93"
+          "title": "工藤静香2027年11月28日(日)に日本武道館公演を開催決定！",
+          "event_id": "vwd-4f7059222d73"
         }
       ],
       "pending_after": 0,
