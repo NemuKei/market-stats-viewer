@@ -1,29 +1,39 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-06T03:09:57Z",
-  "next_seq": 147,
+  "last_ingested_inbox_run_at_utc": "2026-12-07T03:16:11Z",
+  "next_seq": 152,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-06T03:10:27Z",
+    "at_utc": "2026-12-07T03:16:55Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-06T03:09:57Z",
+      "inbox_run_at_utc": "2026-12-07T03:16:11Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "2027 KREVA’S DAY",
-          "seq": 144,
+          "title": "sumika Live Tour 2027『Laurens Library』",
+          "seq": 147,
           "origin": "candidates"
         },
         {
-          "title": "2027 KREVA’S DAY",
-          "seq": 145,
+          "title": "sumika Live Tour 2027『Laurens Library』",
+          "seq": 148,
           "origin": "candidates"
         },
         {
-          "title": "工藤静香2027年11月28日(日)に日本武道館公演を開催決定！",
-          "seq": 146,
+          "title": "なとり ARENA TOUR 2027",
+          "seq": 149,
+          "origin": "candidates"
+        },
+        {
+          "title": "back number fanclub tour 2027 “one room party vol.8”",
+          "seq": 150,
+          "origin": "candidates"
+        },
+        {
+          "title": "back number fanclub tour 2027 “one room party vol.8”",
+          "seq": 151,
           "origin": "candidates"
         }
       ],
@@ -33,31 +43,45 @@
     },
     "process": {
       "limit": 30,
-      "processed": 3,
-      "applied": 3,
+      "processed": 5,
+      "applied": 5,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 144,
-          "first_detected_at_utc": "2026-12-06T03:09:57Z",
+          "seq": 147,
+          "first_detected_at_utc": "2026-12-07T03:16:11Z",
           "outcome": "applied",
-          "title": "2027 KREVA’S DAY",
-          "event_id": "vwd-1cfa6bf7a30c"
+          "title": "sumika Live Tour 2027『Laurens Library』",
+          "event_id": "vwd-c0b7a2ebb718"
         },
         {
-          "seq": 145,
-          "first_detected_at_utc": "2026-12-06T03:09:57Z",
+          "seq": 148,
+          "first_detected_at_utc": "2026-12-07T03:16:11Z",
           "outcome": "applied",
-          "title": "2027 KREVA’S DAY",
-          "event_id": "vwd-ed98f14b9973"
+          "title": "sumika Live Tour 2027『Laurens Library』",
+          "event_id": "vwd-b4cea6232b0f"
         },
         {
-          "seq": 146,
-          "first_detected_at_utc": "2026-12-06T03:09:57Z",
+          "seq": 149,
+          "first_detected_at_utc": "2026-12-07T03:16:11Z",
           "outcome": "applied",
-          "title": "工藤静香2027年11月28日(日)に日本武道館公演を開催決定！",
-          "event_id": "vwd-4f7059222d73"
+          "title": "なとり ARENA TOUR 2027",
+          "event_id": "vwd-bfca1664f402"
+        },
+        {
+          "seq": 150,
+          "first_detected_at_utc": "2026-12-07T03:16:11Z",
+          "outcome": "applied",
+          "title": "back number fanclub tour 2027 “one room party vol.8”",
+          "event_id": "vwd-621305d4b00b"
+        },
+        {
+          "seq": 151,
+          "first_detected_at_utc": "2026-12-07T03:16:11Z",
+          "outcome": "applied",
+          "title": "back number fanclub tour 2027 “one room party vol.8”",
+          "event_id": "vwd-488d925003e4"
         }
       ],
       "pending_after": 0,
