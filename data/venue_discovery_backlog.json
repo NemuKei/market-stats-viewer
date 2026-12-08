@@ -1,39 +1,24 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-07T03:16:11Z",
-  "next_seq": 152,
+  "last_ingested_inbox_run_at_utc": "2026-12-08T04:18:46Z",
+  "next_seq": 154,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-07T03:16:55Z",
+    "at_utc": "2026-12-08T04:19:22Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-07T03:16:11Z",
+      "inbox_run_at_utc": "2026-12-08T04:18:46Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "sumika Live Tour 2027『Laurens Library』",
-          "seq": 147,
+          "title": "ツタロックフェス2027",
+          "seq": 152,
           "origin": "candidates"
         },
         {
-          "title": "sumika Live Tour 2027『Laurens Library』",
-          "seq": 148,
-          "origin": "candidates"
-        },
-        {
-          "title": "なとり ARENA TOUR 2027",
-          "seq": 149,
-          "origin": "candidates"
-        },
-        {
-          "title": "back number fanclub tour 2027 “one room party vol.8”",
-          "seq": 150,
-          "origin": "candidates"
-        },
-        {
-          "title": "back number fanclub tour 2027 “one room party vol.8”",
-          "seq": 151,
+          "title": "ツタロックフェス2027",
+          "seq": 153,
           "origin": "candidates"
         }
       ],
@@ -43,45 +28,24 @@
     },
     "process": {
       "limit": 30,
-      "processed": 5,
-      "applied": 5,
+      "processed": 2,
+      "applied": 2,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 147,
-          "first_detected_at_utc": "2026-12-07T03:16:11Z",
+          "seq": 152,
+          "first_detected_at_utc": "2026-12-08T04:18:46Z",
           "outcome": "applied",
-          "title": "sumika Live Tour 2027『Laurens Library』",
-          "event_id": "vwd-c0b7a2ebb718"
+          "title": "ツタロックフェス2027",
+          "event_id": "vwd-2b181b2e445f"
         },
         {
-          "seq": 148,
-          "first_detected_at_utc": "2026-12-07T03:16:11Z",
+          "seq": 153,
+          "first_detected_at_utc": "2026-12-08T04:18:46Z",
           "outcome": "applied",
-          "title": "sumika Live Tour 2027『Laurens Library』",
-          "event_id": "vwd-b4cea6232b0f"
-        },
-        {
-          "seq": 149,
-          "first_detected_at_utc": "2026-12-07T03:16:11Z",
-          "outcome": "applied",
-          "title": "なとり ARENA TOUR 2027",
-          "event_id": "vwd-bfca1664f402"
-        },
-        {
-          "seq": 150,
-          "first_detected_at_utc": "2026-12-07T03:16:11Z",
-          "outcome": "applied",
-          "title": "back number fanclub tour 2027 “one room party vol.8”",
-          "event_id": "vwd-621305d4b00b"
-        },
-        {
-          "seq": 151,
-          "first_detected_at_utc": "2026-12-07T03:16:11Z",
-          "outcome": "applied",
-          "title": "back number fanclub tour 2027 “one room party vol.8”",
-          "event_id": "vwd-488d925003e4"
+          "title": "ツタロックフェス2027",
+          "event_id": "vwd-c47a873e20e0"
         }
       ],
       "pending_after": 0,
