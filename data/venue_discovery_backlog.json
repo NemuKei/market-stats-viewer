@@ -1,24 +1,39 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-08T04:18:46Z",
-  "next_seq": 154,
+  "last_ingested_inbox_run_at_utc": "2026-12-09T03:15:35Z",
+  "next_seq": 159,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-08T04:19:22Z",
+    "at_utc": "2026-12-09T03:16:19Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-08T04:18:46Z",
+      "inbox_run_at_utc": "2026-12-09T03:15:35Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "ツタロックフェス2027",
-          "seq": 152,
+          "title": "SAKANAQUARIUM “二十”",
+          "seq": 154,
           "origin": "candidates"
         },
         {
-          "title": "ツタロックフェス2027",
-          "seq": 153,
+          "title": "SAKANAQUARIUM “二十”",
+          "seq": 155,
+          "origin": "candidates"
+        },
+        {
+          "title": "SAKANAQUARIUM “二十”",
+          "seq": 156,
+          "origin": "candidates"
+        },
+        {
+          "title": "SAKANAQUARIUM “二十”",
+          "seq": 157,
+          "origin": "candidates"
+        },
+        {
+          "title": "SAKANAQUARIUM “二十”",
+          "seq": 158,
           "origin": "candidates"
         }
       ],
@@ -28,24 +43,45 @@
     },
     "process": {
       "limit": 30,
-      "processed": 2,
-      "applied": 2,
+      "processed": 5,
+      "applied": 5,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 152,
-          "first_detected_at_utc": "2026-12-08T04:18:46Z",
+          "seq": 154,
+          "first_detected_at_utc": "2026-12-09T03:15:35Z",
           "outcome": "applied",
-          "title": "ツタロックフェス2027",
-          "event_id": "vwd-2b181b2e445f"
+          "title": "SAKANAQUARIUM “二十”",
+          "event_id": "vwd-cb9df71b909e"
         },
         {
-          "seq": 153,
-          "first_detected_at_utc": "2026-12-08T04:18:46Z",
+          "seq": 155,
+          "first_detected_at_utc": "2026-12-09T03:15:35Z",
           "outcome": "applied",
-          "title": "ツタロックフェス2027",
-          "event_id": "vwd-c47a873e20e0"
+          "title": "SAKANAQUARIUM “二十”",
+          "event_id": "vwd-826ac9f9f588"
+        },
+        {
+          "seq": 156,
+          "first_detected_at_utc": "2026-12-09T03:15:35Z",
+          "outcome": "applied",
+          "title": "SAKANAQUARIUM “二十”",
+          "event_id": "vwd-1115c7fe8369"
+        },
+        {
+          "seq": 157,
+          "first_detected_at_utc": "2026-12-09T03:15:35Z",
+          "outcome": "applied",
+          "title": "SAKANAQUARIUM “二十”",
+          "event_id": "vwd-908922065750"
+        },
+        {
+          "seq": 158,
+          "first_detected_at_utc": "2026-12-09T03:15:35Z",
+          "outcome": "applied",
+          "title": "SAKANAQUARIUM “二十”",
+          "event_id": "vwd-20911d127942"
         }
       ],
       "pending_after": 0,
