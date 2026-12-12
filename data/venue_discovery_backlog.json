@@ -1,34 +1,99 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-11T03:08:49Z",
-  "next_seq": 165,
+  "last_ingested_inbox_run_at_utc": "2026-12-12T03:12:07Z",
+  "next_seq": 182,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-11T03:09:39Z",
+    "at_utc": "2026-12-12T03:12:42Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-11T03:08:49Z",
+      "inbox_run_at_utc": "2026-12-12T03:12:07Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "ぴあPresents さっぽろ冬まつり in プレミストドーム",
-          "seq": 161,
+          "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
+          "seq": 165,
           "origin": "candidates"
         },
         {
-          "title": "ぴあPresents さっぽろ冬まつり in プレミストドーム",
-          "seq": 162,
+          "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
+          "seq": 166,
           "origin": "candidates"
         },
         {
-          "title": "ぴあPresents さっぽろ冬まつり in プレミストドーム",
-          "seq": 163,
+          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
+          "seq": 167,
           "origin": "candidates"
         },
         {
-          "title": "杉本ラララ 日本武道館 単独公演～あの日の絶望に花束を～",
-          "seq": 164,
+          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
+          "seq": 168,
+          "origin": "candidates"
+        },
+        {
+          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
+          "seq": 169,
+          "origin": "candidates"
+        },
+        {
+          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
+          "seq": 170,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026/27 明治安田J2リーグ 第24節 北海道コンサドーレ札幌vsヴァンラーレ八戸",
+          "seq": 171,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026/27 明治安田J2リーグ 第26節 北海道コンサドーレ札幌vs横浜FC",
+          "seq": 172,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026/27 明治安田J2リーグ 第28節 北海道コンサドーレ札幌vsモンテディオ山形",
+          "seq": 173,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026/27 明治安田J2リーグ 第30節 北海道コンサドーレ札幌vsヴァンフォーレ甲府",
+          "seq": 174,
+          "origin": "candidates"
+        },
+        {
+          "title": "docomo presents THE MUSIC STADIUM 2027",
+          "seq": 175,
+          "origin": "candidates"
+        },
+        {
+          "title": "docomo presents THE MUSIC STADIUM 2027",
+          "seq": 176,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026/27 明治安田J2リーグ 第33節 北海道コンサドーレ札幌vsFC今治",
+          "seq": 177,
+          "origin": "candidates"
+        },
+        {
+          "title": "ゼルダの伝説40周年コンサート",
+          "seq": 178,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026/27 明治安田J2リーグ 第34節 北海道コンサドーレ札幌vsテゲバジャーロ宮崎",
+          "seq": 179,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026/27 明治安田J2リーグ 第36節 北海道コンサドーレ札幌vsジュビロ磐田",
+          "seq": 180,
+          "origin": "candidates"
+        },
+        {
+          "title": "2026/27 明治安田J2リーグ 第37節 北海道コンサドーレ札幌vsベガルタ仙台",
+          "seq": 181,
           "origin": "candidates"
         }
       ],
@@ -38,38 +103,129 @@
     },
     "process": {
       "limit": 30,
-      "processed": 4,
-      "applied": 4,
+      "processed": 17,
+      "applied": 17,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 161,
-          "first_detected_at_utc": "2026-12-11T03:08:49Z",
+          "seq": 165,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
           "outcome": "applied",
-          "title": "ぴあPresents さっぽろ冬まつり in プレミストドーム",
-          "event_id": "vwd-5b96102e1d79"
+          "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
+          "event_id": "vwd-c4800e29fc9b"
         },
         {
-          "seq": 162,
-          "first_detected_at_utc": "2026-12-11T03:08:49Z",
+          "seq": 166,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
           "outcome": "applied",
-          "title": "ぴあPresents さっぽろ冬まつり in プレミストドーム",
-          "event_id": "vwd-8139629683e9"
+          "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
+          "event_id": "vwd-62c87cdd6ca8"
         },
         {
-          "seq": 163,
-          "first_detected_at_utc": "2026-12-11T03:08:49Z",
+          "seq": 167,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
           "outcome": "applied",
-          "title": "ぴあPresents さっぽろ冬まつり in プレミストドーム",
-          "event_id": "vwd-b90b24737869"
+          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
+          "event_id": "vwd-853a04ed18d3"
         },
         {
-          "seq": 164,
-          "first_detected_at_utc": "2026-12-11T03:08:49Z",
+          "seq": 168,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
           "outcome": "applied",
-          "title": "杉本ラララ 日本武道館 単独公演～あの日の絶望に花束を～",
-          "event_id": "vwd-a1fbf6e524e2"
+          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
+          "event_id": "vwd-2d0367fb6848"
+        },
+        {
+          "seq": 169,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
+          "event_id": "vwd-83506aad919a"
+        },
+        {
+          "seq": 170,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
+          "event_id": "vwd-a316644366e2"
+        },
+        {
+          "seq": 171,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "2026/27 明治安田J2リーグ 第24節 北海道コンサドーレ札幌vsヴァンラーレ八戸",
+          "event_id": "vwd-7b2fc6656049"
+        },
+        {
+          "seq": 172,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "2026/27 明治安田J2リーグ 第26節 北海道コンサドーレ札幌vs横浜FC",
+          "event_id": "vwd-02bb98444dd5"
+        },
+        {
+          "seq": 173,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "2026/27 明治安田J2リーグ 第28節 北海道コンサドーレ札幌vsモンテディオ山形",
+          "event_id": "vwd-ead80ca73ef4"
+        },
+        {
+          "seq": 174,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "2026/27 明治安田J2リーグ 第30節 北海道コンサドーレ札幌vsヴァンフォーレ甲府",
+          "event_id": "vwd-c13135fb1fe1"
+        },
+        {
+          "seq": 175,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "docomo presents THE MUSIC STADIUM 2027",
+          "event_id": "vwd-9f3e7965aa48"
+        },
+        {
+          "seq": 176,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "docomo presents THE MUSIC STADIUM 2027",
+          "event_id": "vwd-b04a055844ff"
+        },
+        {
+          "seq": 177,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "2026/27 明治安田J2リーグ 第33節 北海道コンサドーレ札幌vsFC今治",
+          "event_id": "vwd-f0ae1d8cc197"
+        },
+        {
+          "seq": 178,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "ゼルダの伝説40周年コンサート",
+          "event_id": "vwd-4c722857ff4f"
+        },
+        {
+          "seq": 179,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "2026/27 明治安田J2リーグ 第34節 北海道コンサドーレ札幌vsテゲバジャーロ宮崎",
+          "event_id": "vwd-091043503386"
+        },
+        {
+          "seq": 180,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "2026/27 明治安田J2リーグ 第36節 北海道コンサドーレ札幌vsジュビロ磐田",
+          "event_id": "vwd-5f8fa968d296"
+        },
+        {
+          "seq": 181,
+          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "outcome": "applied",
+          "title": "2026/27 明治安田J2リーグ 第37節 北海道コンサドーレ札幌vsベガルタ仙台",
+          "event_id": "vwd-6ded61bd4d5b"
         }
       ],
       "pending_after": 0,
