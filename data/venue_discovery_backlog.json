@@ -1,99 +1,74 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-12T03:12:07Z",
-  "next_seq": 182,
+  "last_ingested_inbox_run_at_utc": "2026-12-13T03:12:16Z",
+  "next_seq": 194,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-12T03:12:42Z",
+    "at_utc": "2026-12-13T03:13:02Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-12T03:12:07Z",
+      "inbox_run_at_utc": "2026-12-13T03:12:16Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
-          "seq": 165,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 182,
           "origin": "candidates"
         },
         {
-          "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
-          "seq": 166,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 183,
           "origin": "candidates"
         },
         {
-          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
-          "seq": 167,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 184,
           "origin": "candidates"
         },
         {
-          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
-          "seq": 168,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 185,
           "origin": "candidates"
         },
         {
-          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
-          "seq": 169,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 186,
           "origin": "candidates"
         },
         {
-          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
-          "seq": 170,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 187,
           "origin": "candidates"
         },
         {
-          "title": "2026/27 明治安田J2リーグ 第24節 北海道コンサドーレ札幌vsヴァンラーレ八戸",
-          "seq": 171,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 188,
           "origin": "candidates"
         },
         {
-          "title": "2026/27 明治安田J2リーグ 第26節 北海道コンサドーレ札幌vs横浜FC",
-          "seq": 172,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 189,
           "origin": "candidates"
         },
         {
-          "title": "2026/27 明治安田J2リーグ 第28節 北海道コンサドーレ札幌vsモンテディオ山形",
-          "seq": 173,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 190,
           "origin": "candidates"
         },
         {
-          "title": "2026/27 明治安田J2リーグ 第30節 北海道コンサドーレ札幌vsヴァンフォーレ甲府",
-          "seq": 174,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 191,
           "origin": "candidates"
         },
         {
-          "title": "docomo presents THE MUSIC STADIUM 2027",
-          "seq": 175,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 192,
           "origin": "candidates"
         },
         {
-          "title": "docomo presents THE MUSIC STADIUM 2027",
-          "seq": 176,
-          "origin": "candidates"
-        },
-        {
-          "title": "2026/27 明治安田J2リーグ 第33節 北海道コンサドーレ札幌vsFC今治",
-          "seq": 177,
-          "origin": "candidates"
-        },
-        {
-          "title": "ゼルダの伝説40周年コンサート",
-          "seq": 178,
-          "origin": "candidates"
-        },
-        {
-          "title": "2026/27 明治安田J2リーグ 第34節 北海道コンサドーレ札幌vsテゲバジャーロ宮崎",
-          "seq": 179,
-          "origin": "candidates"
-        },
-        {
-          "title": "2026/27 明治安田J2リーグ 第36節 北海道コンサドーレ札幌vsジュビロ磐田",
-          "seq": 180,
-          "origin": "candidates"
-        },
-        {
-          "title": "2026/27 明治安田J2リーグ 第37節 北海道コンサドーレ札幌vsベガルタ仙台",
-          "seq": 181,
+          "title": "SixTONES「1’MM AHEAD」",
+          "seq": 193,
           "origin": "candidates"
         }
       ],
@@ -103,129 +78,94 @@
     },
     "process": {
       "limit": 30,
-      "processed": 17,
-      "applied": 17,
+      "processed": 12,
+      "applied": 12,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 165,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 182,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
-          "event_id": "vwd-c4800e29fc9b"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-09b39dca9356"
         },
         {
-          "seq": 166,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 183,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] – JAPAN 追加公演",
-          "event_id": "vwd-62c87cdd6ca8"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-09bdab599f04"
         },
         {
-          "seq": 167,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 184,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
-          "event_id": "vwd-853a04ed18d3"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-de22db278284"
         },
         {
-          "seq": 168,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 185,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
-          "event_id": "vwd-2d0367fb6848"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-c73e77f5558d"
         },
         {
-          "seq": 169,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 186,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
-          "event_id": "vwd-83506aad919a"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-63c2911c281c"
         },
         {
-          "seq": 170,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 187,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "APEX LEGENDS™ GLOBAL SERIES YEAR 6 CHAMPIONSHIP",
-          "event_id": "vwd-a316644366e2"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-09eda095b1ee"
         },
         {
-          "seq": 171,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 188,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "2026/27 明治安田J2リーグ 第24節 北海道コンサドーレ札幌vsヴァンラーレ八戸",
-          "event_id": "vwd-7b2fc6656049"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-2972995455a8"
         },
         {
-          "seq": 172,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 189,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "2026/27 明治安田J2リーグ 第26節 北海道コンサドーレ札幌vs横浜FC",
-          "event_id": "vwd-02bb98444dd5"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-35c40ee4cb25"
         },
         {
-          "seq": 173,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 190,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "2026/27 明治安田J2リーグ 第28節 北海道コンサドーレ札幌vsモンテディオ山形",
-          "event_id": "vwd-ead80ca73ef4"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-78c0c6b79705"
         },
         {
-          "seq": 174,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 191,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "2026/27 明治安田J2リーグ 第30節 北海道コンサドーレ札幌vsヴァンフォーレ甲府",
-          "event_id": "vwd-c13135fb1fe1"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-8e77662e0e87"
         },
         {
-          "seq": 175,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 192,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "docomo presents THE MUSIC STADIUM 2027",
-          "event_id": "vwd-9f3e7965aa48"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-1ce1823a9943"
         },
         {
-          "seq": 176,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
+          "seq": 193,
+          "first_detected_at_utc": "2026-12-13T03:12:16Z",
           "outcome": "applied",
-          "title": "docomo presents THE MUSIC STADIUM 2027",
-          "event_id": "vwd-b04a055844ff"
-        },
-        {
-          "seq": 177,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
-          "outcome": "applied",
-          "title": "2026/27 明治安田J2リーグ 第33節 北海道コンサドーレ札幌vsFC今治",
-          "event_id": "vwd-f0ae1d8cc197"
-        },
-        {
-          "seq": 178,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
-          "outcome": "applied",
-          "title": "ゼルダの伝説40周年コンサート",
-          "event_id": "vwd-4c722857ff4f"
-        },
-        {
-          "seq": 179,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
-          "outcome": "applied",
-          "title": "2026/27 明治安田J2リーグ 第34節 北海道コンサドーレ札幌vsテゲバジャーロ宮崎",
-          "event_id": "vwd-091043503386"
-        },
-        {
-          "seq": 180,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
-          "outcome": "applied",
-          "title": "2026/27 明治安田J2リーグ 第36節 北海道コンサドーレ札幌vsジュビロ磐田",
-          "event_id": "vwd-5f8fa968d296"
-        },
-        {
-          "seq": 181,
-          "first_detected_at_utc": "2026-12-12T03:12:07Z",
-          "outcome": "applied",
-          "title": "2026/27 明治安田J2リーグ 第37節 北海道コンサドーレ札幌vsベガルタ仙台",
-          "event_id": "vwd-6ded61bd4d5b"
+          "title": "SixTONES「1’MM AHEAD」",
+          "event_id": "vwd-def682efb0a4"
         }
       ],
       "pending_after": 0,
