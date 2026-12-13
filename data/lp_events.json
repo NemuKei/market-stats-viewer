@@ -1,120 +1,6 @@
 {
-  "as_of_date": "2026-12-13",
+  "as_of_date": "2026-12-14",
   "events": [
-    {
-      "artist_name": "MIYAVI",
-      "capacity": 2473,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-14",
-      "event_end_date": "2026-09-14",
-      "event_end_time": null,
-      "event_key": "672ba74be7408e02ab16",
-      "event_start_time": "16:30",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420",
-      "first_seen_at_utc": "2026-07-10T07:54:02Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "MIYAVI",
-      "raw_venue_name": "Zepp DiverCity(Tokyo)",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420",
-          "priority": 10,
-          "record_id": "zepp_divercity:https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "【1部】MIYAVI Official Fan Club \"Under The Same Sky\" presents MIYAVI Special Birthday Event 2026 ※FC限定イベント 【2部】MIYAVI Special Birthday Live 2026",
-          "updated_at_utc": "2026-09-28T10:59:18Z",
-          "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420"
-        }
-      ],
-      "title": "【1部】MIYAVI Official Fan Club \"Under The Same Sky\" presents MIYAVI Special Birthday Event 2026 ※FC限定イベント 【2部】MIYAVI Special Birthday Live 2026",
-      "updated_at_utc": "2026-09-28T10:59:18Z",
-      "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420",
-      "venue_name": "Zepp DiverCity(Tokyo)"
-    },
-    {
-      "artist_name": "MIYAVI",
-      "capacity": null,
-      "display_source_class": "venue_official",
-      "display_source_id": "venue_web_discovery",
-      "display_source_label": "Venue Web Discovery (Official/Semi-official)",
-      "event_category": "コンサート",
-      "event_date": "2026-09-14",
-      "event_end_date": "2026-09-14",
-      "event_end_time": null,
-      "event_key": "evt_c69dd483932e4e45ba6023e076491622",
-      "event_start_time": "19:00",
-      "evidence_snippet": "会場公式本文：2026-09-14 Zepp DiverCity(Tokyo)、MIYAVI Special Birthday Live 2026【2部】、開演19:00。開場時刻とは区別して確認。",
-      "evidence_url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420",
-      "first_seen_at_utc": "2026-09-13T03:15:23Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "MIYAVI",
-      "raw_venue_name": "Zepp DiverCity(Tokyo)",
-      "source_priority": 20,
-      "supporting_sources": [
-        {
-          "content_extractor": "requests_bs4",
-          "evidence_url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420",
-          "priority": 20,
-          "record_id": "4bae3f43f362ee7eb552e4579fac7fa7368fa5e231bcaeb555e450db3a94711d",
-          "source_class": "venue_official",
-          "source_id": "venue_web_discovery",
-          "source_label": "Venue Web Discovery (Official/Semi-official)",
-          "title": "MIYAVI Special Birthday Live 2026【2部】",
-          "updated_at_utc": "2026-09-14T03:19:46Z",
-          "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420"
-        }
-      ],
-      "title": "MIYAVI Special Birthday Live 2026【2部】",
-      "updated_at_utc": "2026-09-14T03:19:46Z",
-      "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=159420",
-      "venue_name": "Zepp DiverCity(Tokyo)"
-    },
-    {
-      "artist_name": "坂本冬美",
-      "capacity": 2700,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-14",
-      "event_end_date": "2026-09-14",
-      "event_end_time": null,
-      "event_key": "54a977b44a7e15152f15",
-      "event_start_time": "15:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.festivalhall.jp/events/6472/",
-      "first_seen_at_utc": "2026-05-25T08:39:38Z",
-      "pref_name": "大阪府",
-      "raw_artist_name": "坂本冬美",
-      "raw_venue_name": "フェスティバルホール",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.festivalhall.jp/events/6472/",
-          "priority": 10,
-          "record_id": "festival_hall:https://www.festivalhall.jp/events/6472/",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "坂本冬美　SPECIALin大阪～今日から明日へ～",
-          "updated_at_utc": "2026-09-28T11:01:01Z",
-          "url": "https://www.festivalhall.jp/events/6472/"
-        }
-      ],
-      "title": "坂本冬美　SPECIALin大阪～今日から明日へ～",
-      "updated_at_utc": "2026-09-28T11:01:01Z",
-      "url": "https://www.festivalhall.jp/events/6472/",
-      "venue_name": "フェスティバルホール"
-    },
     {
       "artist_name": "夜光性アミューズ",
       "capacity": 3120,
@@ -35746,8 +35632,8 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2026-12-13T04:22:16Z",
-  "history_start_date": "2026-09-14",
+  "generated_at_utc": "2026-12-13T19:28:21Z",
+  "history_start_date": "2026-09-15",
   "history_window_days": 90,
   "identity_registry": {
     "revision": 100,
@@ -35871,16 +35757,16 @@
   ],
   "summary": {
     "counts_by_display_source": {
-      "official_events": 584,
+      "official_events": 582,
       "starto_concert": 4,
-      "venue_web_discovery": 308
+      "venue_web_discovery": 307
     },
-    "event_count": 896,
-    "identity_held_record_count": 1855,
+    "event_count": 893,
+    "identity_held_record_count": 1846,
     "location_held_record_count": 21,
-    "record_count_before_grouping": 2958,
-    "start_time_split_event_count": 59,
-    "start_time_split_group_count": 55,
+    "record_count_before_grouping": 2946,
+    "start_time_split_event_count": 58,
+    "start_time_split_group_count": 54,
     "supplemental_merged_group_count": 18,
     "supplemental_merged_record_count": 22,
     "suppressed_event_count": 3
