@@ -1,74 +1,34 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-13T03:12:16Z",
-  "next_seq": 194,
+  "last_ingested_inbox_run_at_utc": "2026-12-14T03:08:07Z",
+  "next_seq": 198,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-13T03:13:02Z",
+    "at_utc": "2026-12-14T03:08:38Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-13T03:12:16Z",
+      "inbox_run_at_utc": "2026-12-14T03:08:07Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 182,
+          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
+          "seq": 194,
           "origin": "candidates"
         },
         {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 183,
+          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
+          "seq": 195,
           "origin": "candidates"
         },
         {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 184,
+          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
+          "seq": 196,
           "origin": "candidates"
         },
         {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 185,
-          "origin": "candidates"
-        },
-        {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 186,
-          "origin": "candidates"
-        },
-        {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 187,
-          "origin": "candidates"
-        },
-        {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 188,
-          "origin": "candidates"
-        },
-        {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 189,
-          "origin": "candidates"
-        },
-        {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 190,
-          "origin": "candidates"
-        },
-        {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 191,
-          "origin": "candidates"
-        },
-        {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 192,
-          "origin": "candidates"
-        },
-        {
-          "title": "SixTONES「1’MM AHEAD」",
-          "seq": 193,
+          "title": "OWV Anniversary LIVE -道-",
+          "seq": 197,
           "origin": "candidates"
         }
       ],
@@ -78,94 +38,38 @@
     },
     "process": {
       "limit": 30,
-      "processed": 12,
-      "applied": 12,
+      "processed": 4,
+      "applied": 4,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 182,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
+          "seq": 194,
+          "first_detected_at_utc": "2026-12-14T03:08:07Z",
           "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-09b39dca9356"
+          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
+          "event_id": "vwd-f993c53a0451"
         },
         {
-          "seq": 183,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
+          "seq": 195,
+          "first_detected_at_utc": "2026-12-14T03:08:07Z",
           "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-09bdab599f04"
+          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
+          "event_id": "vwd-0d97c0c141c6"
         },
         {
-          "seq": 184,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
+          "seq": 196,
+          "first_detected_at_utc": "2026-12-14T03:08:07Z",
           "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-de22db278284"
+          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
+          "event_id": "vwd-013468783f1c"
         },
         {
-          "seq": 185,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
+          "seq": 197,
+          "first_detected_at_utc": "2026-12-14T03:08:07Z",
           "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-c73e77f5558d"
-        },
-        {
-          "seq": 186,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
-          "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-63c2911c281c"
-        },
-        {
-          "seq": 187,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
-          "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-09eda095b1ee"
-        },
-        {
-          "seq": 188,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
-          "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-2972995455a8"
-        },
-        {
-          "seq": 189,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
-          "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-35c40ee4cb25"
-        },
-        {
-          "seq": 190,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
-          "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-78c0c6b79705"
-        },
-        {
-          "seq": 191,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
-          "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-8e77662e0e87"
-        },
-        {
-          "seq": 192,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
-          "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-1ce1823a9943"
-        },
-        {
-          "seq": 193,
-          "first_detected_at_utc": "2026-12-13T03:12:16Z",
-          "outcome": "applied",
-          "title": "SixTONES「1’MM AHEAD」",
-          "event_id": "vwd-def682efb0a4"
+          "title": "OWV Anniversary LIVE -道-",
+          "event_id": "vwd-6215fe6bdf4e"
         }
       ],
       "pending_after": 0,
