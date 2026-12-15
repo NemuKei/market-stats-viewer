@@ -1,34 +1,24 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-14T03:08:07Z",
-  "next_seq": 198,
+  "last_ingested_inbox_run_at_utc": "2026-12-15T03:17:16Z",
+  "next_seq": 200,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-14T03:08:38Z",
+    "at_utc": "2026-12-15T03:17:48Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-14T03:08:07Z",
+      "inbox_run_at_utc": "2026-12-15T03:17:16Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
-          "seq": 194,
+          "title": "Vaundy JAPAN ARENA TOUR 2027-2028",
+          "seq": 198,
           "origin": "candidates"
         },
         {
-          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
-          "seq": 195,
-          "origin": "candidates"
-        },
-        {
-          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
-          "seq": 196,
-          "origin": "candidates"
-        },
-        {
-          "title": "OWV Anniversary LIVE -道-",
-          "seq": 197,
+          "title": "Vaundy JAPAN ARENA TOUR 2027-2028",
+          "seq": 199,
           "origin": "candidates"
         }
       ],
@@ -38,38 +28,24 @@
     },
     "process": {
       "limit": 30,
-      "processed": 4,
-      "applied": 4,
+      "processed": 2,
+      "applied": 2,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 194,
-          "first_detected_at_utc": "2026-12-14T03:08:07Z",
+          "seq": 198,
+          "first_detected_at_utc": "2026-12-15T03:17:16Z",
           "outcome": "applied",
-          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
-          "event_id": "vwd-f993c53a0451"
+          "title": "Vaundy JAPAN ARENA TOUR 2027-2028",
+          "event_id": "vwd-f6215f9ac7db"
         },
         {
-          "seq": 195,
-          "first_detected_at_utc": "2026-12-14T03:08:07Z",
+          "seq": 199,
+          "first_detected_at_utc": "2026-12-15T03:17:16Z",
           "outcome": "applied",
-          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
-          "event_id": "vwd-0d97c0c141c6"
-        },
-        {
-          "seq": 196,
-          "first_detected_at_utc": "2026-12-14T03:08:07Z",
-          "outcome": "applied",
-          "title": "SEKAI NO OWARI ARENA TOUR 2027「Thunder」",
-          "event_id": "vwd-013468783f1c"
-        },
-        {
-          "seq": 197,
-          "first_detected_at_utc": "2026-12-14T03:08:07Z",
-          "outcome": "applied",
-          "title": "OWV Anniversary LIVE -道-",
-          "event_id": "vwd-6215fe6bdf4e"
+          "title": "Vaundy JAPAN ARENA TOUR 2027-2028",
+          "event_id": "vwd-09d830d483dc"
         }
       ],
       "pending_after": 0,
