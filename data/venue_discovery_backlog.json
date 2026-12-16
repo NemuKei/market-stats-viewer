@@ -1,24 +1,104 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-15T03:17:16Z",
-  "next_seq": 200,
+  "last_ingested_inbox_run_at_utc": "2026-12-16T03:13:44Z",
+  "next_seq": 218,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-15T03:17:48Z",
+    "at_utc": "2026-12-16T03:14:25Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-15T03:17:16Z",
+      "inbox_run_at_utc": "2026-12-16T03:13:44Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "Vaundy JAPAN ARENA TOUR 2027-2028",
-          "seq": 198,
+          "title": "第5回 IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC",
+          "seq": 200,
           "origin": "candidates"
         },
         {
-          "title": "Vaundy JAPAN ARENA TOUR 2027-2028",
-          "seq": 199,
+          "title": "CDTV ライブ！ライブ！春の大感謝祭2027",
+          "seq": 201,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 202,
+          "origin": "candidates"
+        },
+        {
+          "title": "CDTV ライブ！ライブ！春の大感謝祭2027",
+          "seq": 203,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 204,
+          "origin": "candidates"
+        },
+        {
+          "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE",
+          "seq": 205,
+          "origin": "candidates"
+        },
+        {
+          "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE",
+          "seq": 206,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 207,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 208,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 209,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 210,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 211,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 212,
+          "origin": "candidates"
+        },
+        {
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "seq": 213,
+          "origin": "candidates"
+        },
+        {
+          "title": "CANDY TUNE 4th ANNIVERSARY LIVE 2027",
+          "seq": 214,
+          "origin": "candidates"
+        },
+        {
+          "title": "CANDY TUNE 4th ANNIVERSARY LIVE 2027",
+          "seq": 215,
+          "origin": "candidates"
+        },
+        {
+          "title": "緑黄色社会 ANNIVERSARY LIVE \"15th FLOOR\"",
+          "seq": 216,
+          "origin": "candidates"
+        },
+        {
+          "title": "緑黄色社会 ANNIVERSARY LIVE \"15th FLOOR\"",
+          "seq": 217,
           "origin": "candidates"
         }
       ],
@@ -28,24 +108,136 @@
     },
     "process": {
       "limit": 30,
-      "processed": 2,
-      "applied": 2,
+      "processed": 18,
+      "applied": 18,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 198,
-          "first_detected_at_utc": "2026-12-15T03:17:16Z",
+          "seq": 200,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
           "outcome": "applied",
-          "title": "Vaundy JAPAN ARENA TOUR 2027-2028",
-          "event_id": "vwd-f6215f9ac7db"
+          "title": "第5回 IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC",
+          "event_id": "vwd-f77dc7cf42c3"
         },
         {
-          "seq": 199,
-          "first_detected_at_utc": "2026-12-15T03:17:16Z",
+          "seq": 201,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
           "outcome": "applied",
-          "title": "Vaundy JAPAN ARENA TOUR 2027-2028",
-          "event_id": "vwd-09d830d483dc"
+          "title": "CDTV ライブ！ライブ！春の大感謝祭2027",
+          "event_id": "vwd-055605931be2"
+        },
+        {
+          "seq": 202,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-956e6fc8eb6b"
+        },
+        {
+          "seq": 203,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "CDTV ライブ！ライブ！春の大感謝祭2027",
+          "event_id": "vwd-ca0c2f5a79a3"
+        },
+        {
+          "seq": 204,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-efb52c331633"
+        },
+        {
+          "seq": 205,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE",
+          "event_id": "vwd-5c675183f7aa"
+        },
+        {
+          "seq": 206,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE",
+          "event_id": "vwd-b37d78bb70da"
+        },
+        {
+          "seq": 207,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-d170c832d7e7"
+        },
+        {
+          "seq": 208,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-3b3933cf8d1c"
+        },
+        {
+          "seq": 209,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-7726c3a73e4c"
+        },
+        {
+          "seq": 210,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-b12eb154fa22"
+        },
+        {
+          "seq": 211,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-00e61ca2e335"
+        },
+        {
+          "seq": 212,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-dcb32d1cce1e"
+        },
+        {
+          "seq": 213,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+          "event_id": "vwd-838ed320569f"
+        },
+        {
+          "seq": 214,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "CANDY TUNE 4th ANNIVERSARY LIVE 2027",
+          "event_id": "vwd-f5c2da16fbe8"
+        },
+        {
+          "seq": 215,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "CANDY TUNE 4th ANNIVERSARY LIVE 2027",
+          "event_id": "vwd-3bdba753d68c"
+        },
+        {
+          "seq": 216,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "緑黄色社会 ANNIVERSARY LIVE \"15th FLOOR\"",
+          "event_id": "vwd-e19d74b43beb"
+        },
+        {
+          "seq": 217,
+          "first_detected_at_utc": "2026-12-16T03:13:44Z",
+          "outcome": "applied",
+          "title": "緑黄色社会 ANNIVERSARY LIVE \"15th FLOOR\"",
+          "event_id": "vwd-949e5aa7cbcd"
         }
       ],
       "pending_after": 0,
