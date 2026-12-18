@@ -35028,7 +35028,7 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2026-12-18T03:19:35Z",
+  "generated_at_utc": "2026-12-18T05:05:13Z",
   "history_start_date": "2026-09-19",
   "history_window_days": 90,
   "identity_registry": {
@@ -35038,6 +35038,36 @@
   },
   "include_past": true,
   "location_held_records": [
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "771a3957b85c1a5161d0201aa25ca36cf9d957712f3fc72ccecd012b1375432b",
+      "source_id": "kstyle_music"
+    },
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "45503c424ce896f9e815b2a53c9fc6c541a49cd56ead1a36567a31e4e9c0df6f",
+      "source_id": "kstyle_music"
+    },
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "7ac2f4c352d88078316962c0c085397e0b83f5c83790478dae5a318b9560e2c4",
+      "source_id": "kstyle_music"
+    },
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "547129d2405f3c4110e0f119c427355bd89736e10b01039533755c82695c0d8a",
+      "source_id": "kstyle_music"
+    },
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "61ddc337bdded09dc612437f30b9eb99e8f833c29ab333ced2a1eee2a7e5c58d",
+      "source_id": "kstyle_music"
+    },
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "763902296b4e59523a33cf99e9a9038e4e57523788b93813530dc35a60cbf593",
+      "source_id": "kstyle_music"
+    },
     {
       "reason": "unresolved_domestic_location",
       "record_id": "b5b7fa9f07435dd0f7e226aa48cdb450edbbd2accde1160de57908e0b87c3e4b",
@@ -35154,8 +35184,8 @@
     },
     "event_count": 879,
     "identity_held_record_count": 1823,
-    "location_held_record_count": 20,
-    "record_count_before_grouping": 2904,
+    "location_held_record_count": 26,
+    "record_count_before_grouping": 2905,
     "start_time_split_event_count": 57,
     "start_time_split_group_count": 53,
     "supplemental_merged_group_count": 18,
