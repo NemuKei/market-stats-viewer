@@ -1,34 +1,49 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-18T03:17:46Z",
-  "next_seq": 229,
+  "last_ingested_inbox_run_at_utc": "2026-12-19T03:09:31Z",
+  "next_seq": 236,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-18T03:18:22Z",
+    "at_utc": "2026-12-19T03:10:12Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-18T03:17:46Z",
+      "inbox_run_at_utc": "2026-12-19T03:09:31Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "seq": 225,
+          "title": "Hi-STANDARD presents「THE BIG TOP」",
+          "seq": 229,
           "origin": "candidates"
         },
         {
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "seq": 226,
+          "title": "Hi-STANDARD presents「THE BIG TOP」",
+          "seq": 230,
           "origin": "candidates"
         },
         {
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "seq": 227,
+          "title": "EXILE AKIRA LIVE 2027 in BUDOKAN \"URBAN SAVAGE\" -OCTOPIA-",
+          "seq": 231,
           "origin": "candidates"
         },
         {
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "seq": 228,
+          "title": "マルシィ ARENA TOUR 2027",
+          "seq": 232,
+          "origin": "candidates"
+        },
+        {
+          "title": "マルシィ ARENA TOUR 2027",
+          "seq": 233,
+          "origin": "candidates"
+        },
+        {
+          "title": "マルシィ ARENA TOUR 2027",
+          "seq": 234,
+          "origin": "candidates"
+        },
+        {
+          "title": "マルシィ ARENA TOUR 2027",
+          "seq": 235,
           "origin": "candidates"
         }
       ],
@@ -38,38 +53,59 @@
     },
     "process": {
       "limit": 30,
-      "processed": 4,
-      "applied": 4,
+      "processed": 7,
+      "applied": 7,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 225,
-          "first_detected_at_utc": "2026-12-18T03:17:46Z",
+          "seq": 229,
+          "first_detected_at_utc": "2026-12-19T03:09:31Z",
           "outcome": "applied",
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "event_id": "vwd-0884d1f2a418"
+          "title": "Hi-STANDARD presents「THE BIG TOP」",
+          "event_id": "vwd-2d5083b6be51"
         },
         {
-          "seq": 226,
-          "first_detected_at_utc": "2026-12-18T03:17:46Z",
+          "seq": 230,
+          "first_detected_at_utc": "2026-12-19T03:09:31Z",
           "outcome": "applied",
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "event_id": "vwd-c6a329d474de"
+          "title": "Hi-STANDARD presents「THE BIG TOP」",
+          "event_id": "vwd-49fc7fb0f215"
         },
         {
-          "seq": 227,
-          "first_detected_at_utc": "2026-12-18T03:17:46Z",
+          "seq": 231,
+          "first_detected_at_utc": "2026-12-19T03:09:31Z",
           "outcome": "applied",
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "event_id": "vwd-f6a1f4efac6d"
+          "title": "EXILE AKIRA LIVE 2027 in BUDOKAN \"URBAN SAVAGE\" -OCTOPIA-",
+          "event_id": "vwd-986b717ecf87"
         },
         {
-          "seq": 228,
-          "first_detected_at_utc": "2026-12-18T03:17:46Z",
+          "seq": 232,
+          "first_detected_at_utc": "2026-12-19T03:09:31Z",
           "outcome": "applied",
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "event_id": "vwd-d97bc99ad1fc"
+          "title": "マルシィ ARENA TOUR 2027",
+          "event_id": "vwd-3d3fa8e310ff"
+        },
+        {
+          "seq": 233,
+          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "outcome": "applied",
+          "title": "マルシィ ARENA TOUR 2027",
+          "event_id": "vwd-5558f721636c"
+        },
+        {
+          "seq": 234,
+          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "outcome": "applied",
+          "title": "マルシィ ARENA TOUR 2027",
+          "event_id": "vwd-1a15454f548e"
+        },
+        {
+          "seq": 235,
+          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "outcome": "applied",
+          "title": "マルシィ ARENA TOUR 2027",
+          "event_id": "vwd-3f75266393e0"
         }
       ],
       "pending_after": 0,
