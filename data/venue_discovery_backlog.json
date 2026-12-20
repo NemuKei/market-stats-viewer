@@ -1,49 +1,69 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-19T03:09:31Z",
-  "next_seq": 236,
+  "last_ingested_inbox_run_at_utc": "2026-12-20T03:09:11Z",
+  "next_seq": 247,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-19T03:10:12Z",
+    "at_utc": "2026-12-20T03:10:05Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-19T03:09:31Z",
+      "inbox_run_at_utc": "2026-12-20T03:09:11Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "Hi-STANDARD presents「THE BIG TOP」",
-          "seq": 229,
+          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
+          "seq": 236,
           "origin": "candidates"
         },
         {
-          "title": "Hi-STANDARD presents「THE BIG TOP」",
-          "seq": 230,
+          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
+          "seq": 237,
           "origin": "candidates"
         },
         {
-          "title": "EXILE AKIRA LIVE 2027 in BUDOKAN \"URBAN SAVAGE\" -OCTOPIA-",
-          "seq": 231,
+          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
+          "seq": 238,
           "origin": "candidates"
         },
         {
-          "title": "マルシィ ARENA TOUR 2027",
-          "seq": 232,
+          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
+          "seq": 239,
           "origin": "candidates"
         },
         {
-          "title": "マルシィ ARENA TOUR 2027",
-          "seq": 233,
+          "title": "15th YEAR BIRTHDAY LIVE at TOKYO DOME",
+          "seq": 240,
           "origin": "candidates"
         },
         {
-          "title": "マルシィ ARENA TOUR 2027",
-          "seq": 234,
+          "title": "15th YEAR BIRTHDAY LIVE at TOKYO DOME",
+          "seq": 241,
           "origin": "candidates"
         },
         {
-          "title": "マルシィ ARENA TOUR 2027",
-          "seq": 235,
+          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
+          "seq": 242,
+          "origin": "candidates"
+        },
+        {
+          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
+          "seq": 243,
+          "origin": "candidates"
+        },
+        {
+          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
+          "seq": 244,
+          "origin": "candidates"
+        },
+        {
+          "title": "真夏の全国ツアー2027",
+          "seq": 245,
+          "origin": "candidates"
+        },
+        {
+          "title": "真夏の全国ツアー2027",
+          "seq": 246,
           "origin": "candidates"
         }
       ],
@@ -53,59 +73,87 @@
     },
     "process": {
       "limit": 30,
-      "processed": 7,
-      "applied": 7,
+      "processed": 11,
+      "applied": 11,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 229,
-          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "seq": 236,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
           "outcome": "applied",
-          "title": "Hi-STANDARD presents「THE BIG TOP」",
-          "event_id": "vwd-2d5083b6be51"
+          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
+          "event_id": "vwd-1ba3c279b7e8"
         },
         {
-          "seq": 230,
-          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "seq": 237,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
           "outcome": "applied",
-          "title": "Hi-STANDARD presents「THE BIG TOP」",
-          "event_id": "vwd-49fc7fb0f215"
+          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
+          "event_id": "vwd-04394cc62197"
         },
         {
-          "seq": 231,
-          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "seq": 238,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
           "outcome": "applied",
-          "title": "EXILE AKIRA LIVE 2027 in BUDOKAN \"URBAN SAVAGE\" -OCTOPIA-",
-          "event_id": "vwd-986b717ecf87"
+          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
+          "event_id": "vwd-98016c486890"
         },
         {
-          "seq": 232,
-          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "seq": 239,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
           "outcome": "applied",
-          "title": "マルシィ ARENA TOUR 2027",
-          "event_id": "vwd-3d3fa8e310ff"
+          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
+          "event_id": "vwd-30591b40ca26"
         },
         {
-          "seq": 233,
-          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "seq": 240,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
           "outcome": "applied",
-          "title": "マルシィ ARENA TOUR 2027",
-          "event_id": "vwd-5558f721636c"
+          "title": "15th YEAR BIRTHDAY LIVE at TOKYO DOME",
+          "event_id": "vwd-6586d78c0c37"
         },
         {
-          "seq": 234,
-          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "seq": 241,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
           "outcome": "applied",
-          "title": "マルシィ ARENA TOUR 2027",
-          "event_id": "vwd-1a15454f548e"
+          "title": "15th YEAR BIRTHDAY LIVE at TOKYO DOME",
+          "event_id": "vwd-e78b0b6f6d4a"
         },
         {
-          "seq": 235,
-          "first_detected_at_utc": "2026-12-19T03:09:31Z",
+          "seq": 242,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
           "outcome": "applied",
-          "title": "マルシィ ARENA TOUR 2027",
-          "event_id": "vwd-3f75266393e0"
+          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
+          "event_id": "vwd-bf27ee1d95b3"
+        },
+        {
+          "seq": 243,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "outcome": "applied",
+          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
+          "event_id": "vwd-9509e71c0d6c"
+        },
+        {
+          "seq": 244,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "outcome": "applied",
+          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
+          "event_id": "vwd-af1f06a7efb7"
+        },
+        {
+          "seq": 245,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "outcome": "applied",
+          "title": "真夏の全国ツアー2027",
+          "event_id": "vwd-85433ca6ae34"
+        },
+        {
+          "seq": 246,
+          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "outcome": "applied",
+          "title": "真夏の全国ツアー2027",
+          "event_id": "vwd-95b21c2c2819"
         }
       ],
       "pending_after": 0,
