@@ -1,69 +1,44 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-20T03:09:11Z",
-  "next_seq": 247,
+  "last_ingested_inbox_run_at_utc": "2026-12-21T03:15:53Z",
+  "next_seq": 253,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-20T03:10:05Z",
+    "at_utc": "2026-12-21T03:16:32Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-20T03:09:11Z",
+      "inbox_run_at_utc": "2026-12-21T03:15:53Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
-          "seq": 236,
+          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
+          "seq": 247,
           "origin": "candidates"
         },
         {
-          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
-          "seq": 237,
+          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
+          "seq": 248,
           "origin": "candidates"
         },
         {
-          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
-          "seq": 238,
+          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
+          "seq": 249,
           "origin": "candidates"
         },
         {
-          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
-          "seq": 239,
+          "title": "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭",
+          "seq": 250,
           "origin": "candidates"
         },
         {
-          "title": "15th YEAR BIRTHDAY LIVE at TOKYO DOME",
-          "seq": 240,
+          "title": "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭",
+          "seq": 251,
           "origin": "candidates"
         },
         {
-          "title": "15th YEAR BIRTHDAY LIVE at TOKYO DOME",
-          "seq": 241,
-          "origin": "candidates"
-        },
-        {
-          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
-          "seq": 242,
-          "origin": "candidates"
-        },
-        {
-          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
-          "seq": 243,
-          "origin": "candidates"
-        },
-        {
-          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
-          "seq": 244,
-          "origin": "candidates"
-        },
-        {
-          "title": "真夏の全国ツアー2027",
-          "seq": 245,
-          "origin": "candidates"
-        },
-        {
-          "title": "真夏の全国ツアー2027",
-          "seq": 246,
+          "title": "千葉ロッテマリーンズ vs 東北楽天ゴールデンイーグルス 東京ドーム開催",
+          "seq": 252,
           "origin": "candidates"
         }
       ],
@@ -73,87 +48,52 @@
     },
     "process": {
       "limit": 30,
-      "processed": 11,
-      "applied": 11,
+      "processed": 6,
+      "applied": 6,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 236,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "seq": 247,
+          "first_detected_at_utc": "2026-12-21T03:15:53Z",
           "outcome": "applied",
-          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
-          "event_id": "vwd-1ba3c279b7e8"
+          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
+          "event_id": "vwd-d173c076be44"
         },
         {
-          "seq": 237,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "seq": 248,
+          "first_detected_at_utc": "2026-12-21T03:15:53Z",
           "outcome": "applied",
-          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
-          "event_id": "vwd-04394cc62197"
+          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
+          "event_id": "vwd-c49f08c58732"
         },
         {
-          "seq": 238,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "seq": 249,
+          "first_detected_at_utc": "2026-12-21T03:15:53Z",
           "outcome": "applied",
-          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
-          "event_id": "vwd-98016c486890"
+          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
+          "event_id": "vwd-72a408edb715"
         },
         {
-          "seq": 239,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "seq": 250,
+          "first_detected_at_utc": "2026-12-21T03:15:53Z",
           "outcome": "applied",
-          "title": "15th YEAR BIRTHDAY LIVE at ARIAKE ARENA",
-          "event_id": "vwd-30591b40ca26"
+          "title": "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭",
+          "event_id": "vwd-0615ac92004d"
         },
         {
-          "seq": 240,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "seq": 251,
+          "first_detected_at_utc": "2026-12-21T03:15:53Z",
           "outcome": "applied",
-          "title": "15th YEAR BIRTHDAY LIVE at TOKYO DOME",
-          "event_id": "vwd-6586d78c0c37"
+          "title": "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭",
+          "event_id": "vwd-9c5628a47487"
         },
         {
-          "seq": 241,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
+          "seq": 252,
+          "first_detected_at_utc": "2026-12-21T03:15:53Z",
           "outcome": "applied",
-          "title": "15th YEAR BIRTHDAY LIVE at TOKYO DOME",
-          "event_id": "vwd-e78b0b6f6d4a"
-        },
-        {
-          "seq": 242,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
-          "outcome": "applied",
-          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
-          "event_id": "vwd-bf27ee1d95b3"
-        },
-        {
-          "seq": 243,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
-          "outcome": "applied",
-          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
-          "event_id": "vwd-9509e71c0d6c"
-        },
-        {
-          "seq": 244,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
-          "outcome": "applied",
-          "title": "EIKICHI YAZAWA CONCERT TOUR「GOLD RUSH 2027」",
-          "event_id": "vwd-af1f06a7efb7"
-        },
-        {
-          "seq": 245,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
-          "outcome": "applied",
-          "title": "真夏の全国ツアー2027",
-          "event_id": "vwd-85433ca6ae34"
-        },
-        {
-          "seq": 246,
-          "first_detected_at_utc": "2026-12-20T03:09:11Z",
-          "outcome": "applied",
-          "title": "真夏の全国ツアー2027",
-          "event_id": "vwd-95b21c2c2819"
+          "title": "千葉ロッテマリーンズ vs 東北楽天ゴールデンイーグルス 東京ドーム開催",
+          "event_id": "vwd-b8e0ed8f0471"
         }
       ],
       "pending_after": 0,
