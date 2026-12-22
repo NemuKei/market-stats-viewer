@@ -1,44 +1,74 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-21T03:15:53Z",
-  "next_seq": 253,
+  "last_ingested_inbox_run_at_utc": "2026-12-22T03:11:59Z",
+  "next_seq": 265,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-21T03:16:32Z",
+    "at_utc": "2026-12-22T03:12:50Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-21T03:15:53Z",
+      "inbox_run_at_utc": "2026-12-22T03:11:59Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
-          "seq": 247,
+          "title": "Aぇ! group LIVE TOUR 2027 ENJOYN",
+          "seq": 253,
           "origin": "candidates"
         },
         {
-          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
-          "seq": 248,
+          "title": "Aぇ! group LIVE TOUR 2027 ENJOYN",
+          "seq": 254,
           "origin": "candidates"
         },
         {
-          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
-          "seq": 249,
+          "title": "Aぇ! group LIVE TOUR 2027 ENJOYN",
+          "seq": 255,
           "origin": "candidates"
         },
         {
-          "title": "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭",
-          "seq": 250,
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 256,
           "origin": "candidates"
         },
         {
-          "title": "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭",
-          "seq": 251,
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 257,
           "origin": "candidates"
         },
         {
-          "title": "千葉ロッテマリーンズ vs 東北楽天ゴールデンイーグルス 東京ドーム開催",
-          "seq": 252,
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 258,
+          "origin": "candidates"
+        },
+        {
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 259,
+          "origin": "candidates"
+        },
+        {
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 260,
+          "origin": "candidates"
+        },
+        {
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 261,
+          "origin": "candidates"
+        },
+        {
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 262,
+          "origin": "candidates"
+        },
+        {
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 263,
+          "origin": "candidates"
+        },
+        {
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "seq": 264,
           "origin": "candidates"
         }
       ],
@@ -48,52 +78,94 @@
     },
     "process": {
       "limit": 30,
-      "processed": 6,
-      "applied": 6,
+      "processed": 12,
+      "applied": 12,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 247,
-          "first_detected_at_utc": "2026-12-21T03:15:53Z",
+          "seq": 253,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
           "outcome": "applied",
-          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
-          "event_id": "vwd-d173c076be44"
+          "title": "Aぇ! group LIVE TOUR 2027 ENJOYN",
+          "event_id": "vwd-eaf3aeadc4b3"
         },
         {
-          "seq": 248,
-          "first_detected_at_utc": "2026-12-21T03:15:53Z",
+          "seq": 254,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
           "outcome": "applied",
-          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
-          "event_id": "vwd-c49f08c58732"
+          "title": "Aぇ! group LIVE TOUR 2027 ENJOYN",
+          "event_id": "vwd-d638a2aa8ae9"
         },
         {
-          "seq": 249,
-          "first_detected_at_utc": "2026-12-21T03:15:53Z",
+          "seq": 255,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
           "outcome": "applied",
-          "title": "大阪カップ2027 国際親善女子車いすバスケットボール大阪大会",
-          "event_id": "vwd-72a408edb715"
+          "title": "Aぇ! group LIVE TOUR 2027 ENJOYN",
+          "event_id": "vwd-993a4c719387"
         },
         {
-          "seq": 250,
-          "first_detected_at_utc": "2026-12-21T03:15:53Z",
+          "seq": 256,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
           "outcome": "applied",
-          "title": "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭",
-          "event_id": "vwd-0615ac92004d"
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-1f9ee75f255e"
         },
         {
-          "seq": 251,
-          "first_detected_at_utc": "2026-12-21T03:15:53Z",
+          "seq": 257,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
           "outcome": "applied",
-          "title": "LUNA SEA PRESENTS TRIBUTE LIVE 真矢祭",
-          "event_id": "vwd-9c5628a47487"
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-0c911d3ab4b7"
         },
         {
-          "seq": 252,
-          "first_detected_at_utc": "2026-12-21T03:15:53Z",
+          "seq": 258,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
           "outcome": "applied",
-          "title": "千葉ロッテマリーンズ vs 東北楽天ゴールデンイーグルス 東京ドーム開催",
-          "event_id": "vwd-b8e0ed8f0471"
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-3c2572f434b4"
+        },
+        {
+          "seq": 259,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
+          "outcome": "applied",
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-60393d796e3b"
+        },
+        {
+          "seq": 260,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
+          "outcome": "applied",
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-7cf93feeffed"
+        },
+        {
+          "seq": 261,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
+          "outcome": "applied",
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-0e899d65959e"
+        },
+        {
+          "seq": 262,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
+          "outcome": "applied",
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-c7771b83f4c1"
+        },
+        {
+          "seq": 263,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
+          "outcome": "applied",
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-48177e3ca1be"
+        },
+        {
+          "seq": 264,
+          "first_detected_at_utc": "2026-12-22T03:11:59Z",
+          "outcome": "applied",
+          "title": "OFFICIAL HIGE DANDISM DOME TOUR 2027-2028",
+          "event_id": "vwd-489294c63690"
         }
       ],
       "pending_after": 0,
