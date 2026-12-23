@@ -1,182 +1,6 @@
 {
-  "as_of_date": "2026-12-23",
+  "as_of_date": "2026-12-24",
   "events": [
-    {
-      "artist_name": "SUPER★DRAGON",
-      "capacity": 2886,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-24",
-      "event_end_date": "2026-09-24",
-      "event_end_time": null,
-      "event_key": "2700f5fefbb882588090",
-      "event_start_time": "14:30",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=159522",
-      "first_seen_at_utc": "2026-08-16T04:54:19Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "SUPER★DRAGON",
-      "raw_venue_name": "Zepp Haneda(Tokyo)",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=159522",
-          "priority": 10,
-          "record_id": "zepp_haneda:https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=159522",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "SUPER★DRAGON DRA FES 2026",
-          "updated_at_utc": "2026-09-28T10:58:58Z",
-          "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=159522"
-        },
-        {
-          "content_extractor": "requests_bs4",
-          "evidence_url": "https://www.zepp.co.jp/hall/haneda/schedule/?_y=2026&_m=9",
-          "priority": 20,
-          "record_id": "01846236dde19d89cea89e2dc48dc227e1dc4ed732f18bd12e721c614aa912c4",
-          "source_class": "venue_official",
-          "source_id": "venue_web_discovery",
-          "source_label": "Venue Web Discovery (Official/Semi-official)",
-          "title": "SUPER★DRAGON DRA FES 2026",
-          "updated_at_utc": "2026-09-23T03:12:47Z",
-          "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=159522"
-        }
-      ],
-      "title": "SUPER★DRAGON DRA FES 2026",
-      "updated_at_utc": "2026-09-28T10:58:58Z",
-      "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=159522",
-      "venue_name": "Zepp Haneda(Tokyo)"
-    },
-    {
-      "artist_name": "SUPER★DRAGON",
-      "capacity": null,
-      "display_source_class": "venue_official",
-      "display_source_id": "venue_web_discovery",
-      "display_source_label": "Venue Web Discovery (Official/Semi-official)",
-      "event_category": "コンサート",
-      "event_date": "2026-09-24",
-      "event_end_date": "2026-09-24",
-      "event_end_time": null,
-      "event_key": "evt_e02826c1797d4958a3e6e36e1a7bdb63",
-      "event_start_time": "18:30",
-      "evidence_snippet": "公式日程本文で照合: 2026-09-24 Zepp Haneda(Tokyo) SUPER★DRAGON DRA FES 2026 開始18:30。",
-      "evidence_url": "https://www.zepp.co.jp/hall/haneda/schedule/?_y=2026&_m=9",
-      "first_seen_at_utc": "2026-09-14T03:19:46Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "SUPER★DRAGON",
-      "raw_venue_name": "Zepp Haneda(Tokyo)",
-      "source_priority": 20,
-      "supporting_sources": [
-        {
-          "content_extractor": "requests_bs4",
-          "evidence_url": "https://www.zepp.co.jp/hall/haneda/schedule/?_y=2026&_m=9",
-          "priority": 20,
-          "record_id": "e8737262fe237abd093428629a405b7930ce77998bde45cdcadc13c7c9b37f66",
-          "source_class": "venue_official",
-          "source_id": "venue_web_discovery",
-          "source_label": "Venue Web Discovery (Official/Semi-official)",
-          "title": "SUPER★DRAGON DRA FES 2026",
-          "updated_at_utc": "2026-09-23T03:12:47Z",
-          "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=159522"
-        }
-      ],
-      "title": "SUPER★DRAGON DRA FES 2026",
-      "updated_at_utc": "2026-09-23T03:12:47Z",
-      "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=159522",
-      "venue_name": "Zepp Haneda(Tokyo)"
-    },
-    {
-      "artist_name": "Rockon Social Club",
-      "capacity": 2530,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-24",
-      "event_end_date": "2026-09-24",
-      "event_end_time": null,
-      "event_key": "279f693a19d32fa73cea",
-      "event_start_time": "18:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162400",
-      "first_seen_at_utc": "2026-09-04T08:58:52Z",
-      "pref_name": "大阪府",
-      "raw_artist_name": "Rockon Social Club",
-      "raw_venue_name": "Zepp Namba(Osaka)",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162400",
-          "priority": 10,
-          "record_id": "zepp_namba:https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162400",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "KURE 5-56 Presents Rockon Social Club Tour 2026 WARRIORS",
-          "updated_at_utc": "2026-09-28T11:00:03Z",
-          "url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162400"
-        }
-      ],
-      "title": "KURE 5-56 Presents Rockon Social Club Tour 2026 WARRIORS",
-      "updated_at_utc": "2026-09-28T11:00:03Z",
-      "url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162400",
-      "venue_name": "Zepp Namba(Osaka)"
-    },
-    {
-      "artist_name": "ETERNAL FIGHTER TAKERU\r\nDEEPEST RESPECT",
-      "capacity": 3103,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-24",
-      "event_end_date": "2026-09-24",
-      "event_end_time": null,
-      "event_key": "500678d742139bc66321",
-      "event_start_time": "19:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://toyosu.pia-pit.jp/schedule/202606/8592.html",
-      "first_seen_at_utc": "2026-09-01T09:34:45Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "ETERNAL FIGHTER TAKERU\r\nDEEPEST RESPECT",
-      "raw_venue_name": "豊洲PIT",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://toyosu.pia-pit.jp/schedule/202606/8592.html",
-          "priority": 10,
-          "record_id": "toyosu_pit:../../../schedule/202606/8592.html",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "ETERNAL FIGHTER TAKERU\r\nDEEPEST RESPECT",
-          "updated_at_utc": "2026-09-01T09:34:45Z",
-          "url": "https://toyosu.pia-pit.jp/schedule/202606/8592.html"
-        },
-        {
-          "content_extractor": "requests_bs4",
-          "evidence_url": "https://eternalfightertakeru.com/",
-          "priority": 20,
-          "record_id": "82fce573dfe60b01372c46ba9b8e294ad702a13370d2543bf12795dc1d9234b1",
-          "source_class": "promoter_official",
-          "source_id": "venue_web_discovery",
-          "source_label": "Venue Web Discovery (Official/Semi-official)",
-          "title": "ETERNAL FIGHTER TAKERU DEEPEST RESPECT",
-          "updated_at_utc": "2026-09-23T03:12:47Z",
-          "url": "https://eternalfightertakeru.com/"
-        }
-      ],
-      "title": "ETERNAL FIGHTER TAKERU\r\nDEEPEST RESPECT",
-      "updated_at_utc": "2026-09-01T09:34:45Z",
-      "url": "https://toyosu.pia-pit.jp/schedule/202606/8592.html",
-      "venue_name": "豊洲PIT"
-    },
     {
       "artist_name": "Rockon Social Club",
       "capacity": 2530,
@@ -33456,8 +33280,8 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2026-12-23T11:47:56Z",
-  "history_start_date": "2026-09-24",
+  "generated_at_utc": "2026-12-23T19:02:03Z",
+  "history_start_date": "2026-09-25",
   "history_window_days": 90,
   "identity_registry": {
     "revision": 100,
@@ -33581,18 +33405,18 @@
   ],
   "summary": {
     "counts_by_display_source": {
-      "official_events": 534,
+      "official_events": 531,
       "starto_concert": 4,
-      "venue_web_discovery": 305
+      "venue_web_discovery": 304
     },
-    "event_count": 843,
-    "identity_held_record_count": 1700,
+    "event_count": 839,
+    "identity_held_record_count": 1690,
     "location_held_record_count": 21,
-    "record_count_before_grouping": 2721,
-    "start_time_split_event_count": 30,
-    "start_time_split_group_count": 29,
-    "supplemental_merged_group_count": 18,
-    "supplemental_merged_record_count": 18,
+    "record_count_before_grouping": 2705,
+    "start_time_split_event_count": 29,
+    "start_time_split_group_count": 28,
+    "supplemental_merged_group_count": 17,
+    "supplemental_merged_record_count": 17,
     "suppressed_event_count": 2
   }
 }
