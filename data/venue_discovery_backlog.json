@@ -2,734 +2,99 @@
   "schema_version": 1,
   "last_ingested_inbox_run_at_utc": "2026-12-23T03:13:12Z",
   "next_seq": 305,
-  "pending_count": 10,
-  "oldest_pending_first_detected_at_utc": "2026-12-23T03:13:12Z",
-  "pending": [
-    {
-      "seq": 295,
-      "queue_key": [
-        "2027-08-10",
-        "みずほPayPayドーム福岡",
-        "福岡ソフトバンクホークス"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-08-10",
-        "event_end_date": "2027-08-10",
-        "venue_name": "みずほPayPayドーム福岡",
-        "raw_venue_name": "みずほPayPayドーム福岡",
-        "artist_name": "福岡ソフトバンクホークス",
-        "raw_artist_name": "福岡ソフトバンクホークス",
-        "title": "福岡ソフトバンクホークス 夏休みイベント",
-        "event_category": "野球",
-        "source_class": "promoter_official",
-        "confidence": "high",
-        "evidence_url": "https://www.softbankhawks.co.jp/news/detail/202601125947.html",
-        "evidence_snippet": "その他イベント開催日 開催イベント名 日程 開催場所 ゴールデンウィークイベント （3試合） 5月3日（ 月・祝 ） ～5日（ 水・祝 ） みずほPayPayドーム福岡 ルーフオープンデー （2試合） 5月25日（火） ～26日（水） 夏休みイベント （6試合） 8月10日（火） ～15日（ 日 ） ※ 8月11日（ 水・祝 ）はファイト！九州デーも実施します。",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "みずほPayPayドーム 2027 開催決定 ライブ",
-        "verified_at_utc": "2026-12-23T03:13:12Z"
-      }
-    },
-    {
-      "seq": 296,
-      "queue_key": [
-        "2027-08-11",
-        "みずほPayPayドーム福岡",
-        "福岡ソフトバンクホークス"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-08-11",
-        "event_end_date": "2027-08-11",
-        "venue_name": "みずほPayPayドーム福岡",
-        "raw_venue_name": "みずほPayPayドーム福岡",
-        "artist_name": "福岡ソフトバンクホークス",
-        "raw_artist_name": "福岡ソフトバンクホークス",
-        "title": "福岡ソフトバンクホークス ファイト！九州デー / 夏休みイベント",
-        "event_category": "野球",
-        "source_class": "promoter_official",
-        "confidence": "high",
-        "evidence_url": "https://www.softbankhawks.co.jp/news/detail/202601125947.html",
-        "evidence_snippet": "その他イベント開催日 開催イベント名 日程 開催場所 ゴールデンウィークイベント （3試合） 5月3日（ 月・祝 ） ～5日（ 水・祝 ） みずほPayPayドーム福岡 ルーフオープンデー （2試合） 5月25日（火） ～26日（水） 夏休みイベント （6試合） 8月10日（火） ～15日（ 日 ） ※ 8月11日（ 水・祝 ）はファイト！九州デーも実施します。",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "みずほPayPayドーム 2027 開催決定 ライブ",
-        "verified_at_utc": "2026-12-23T03:13:12Z"
-      }
-    },
-    {
-      "seq": 297,
-      "queue_key": [
-        "2027-08-12",
-        "みずほPayPayドーム福岡",
-        "福岡ソフトバンクホークス"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-08-12",
-        "event_end_date": "2027-08-12",
-        "venue_name": "みずほPayPayドーム福岡",
-        "raw_venue_name": "みずほPayPayドーム福岡",
-        "artist_name": "福岡ソフトバンクホークス",
-        "raw_artist_name": "福岡ソフトバンクホークス",
-        "title": "福岡ソフトバンクホークス 夏休みイベント",
-        "event_category": "野球",
-        "source_class": "promoter_official",
-        "confidence": "high",
-        "evidence_url": "https://www.softbankhawks.co.jp/news/detail/202601125947.html",
-        "evidence_snippet": "その他イベント開催日 開催イベント名 日程 開催場所 ゴールデンウィークイベント （3試合） 5月3日（ 月・祝 ） ～5日（ 水・祝 ） みずほPayPayドーム福岡 ルーフオープンデー （2試合） 5月25日（火） ～26日（水） 夏休みイベント （6試合） 8月10日（火） ～15日（ 日 ） ※ 8月11日（ 水・祝 ）はファイト！九州デーも実施します。",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "みずほPayPayドーム 2027 開催決定 ライブ",
-        "verified_at_utc": "2026-12-23T03:13:12Z"
-      }
-    },
-    {
-      "seq": 298,
-      "queue_key": [
-        "2027-08-13",
-        "みずほPayPayドーム福岡",
-        "福岡ソフトバンクホークス"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-08-13",
-        "event_end_date": "2027-08-13",
-        "venue_name": "みずほPayPayドーム福岡",
-        "raw_venue_name": "みずほPayPayドーム福岡",
-        "artist_name": "福岡ソフトバンクホークス",
-        "raw_artist_name": "福岡ソフトバンクホークス",
-        "title": "福岡ソフトバンクホークス 夏休みイベント",
-        "event_category": "野球",
-        "source_class": "promoter_official",
-        "confidence": "high",
-        "evidence_url": "https://www.softbankhawks.co.jp/news/detail/202601125947.html",
-        "evidence_snippet": "その他イベント開催日 開催イベント名 日程 開催場所 ゴールデンウィークイベント （3試合） 5月3日（ 月・祝 ） ～5日（ 水・祝 ） みずほPayPayドーム福岡 ルーフオープンデー （2試合） 5月25日（火） ～26日（水） 夏休みイベント （6試合） 8月10日（火） ～15日（ 日 ） ※ 8月11日（ 水・祝 ）はファイト！九州デーも実施します。",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "みずほPayPayドーム 2027 開催決定 ライブ",
-        "verified_at_utc": "2026-12-23T03:13:12Z"
-      }
-    },
-    {
-      "seq": 299,
-      "queue_key": [
-        "2027-08-14",
-        "みずほPayPayドーム福岡",
-        "福岡ソフトバンクホークス"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-08-14",
-        "event_end_date": "2027-08-14",
-        "venue_name": "みずほPayPayドーム福岡",
-        "raw_venue_name": "みずほPayPayドーム福岡",
-        "artist_name": "福岡ソフトバンクホークス",
-        "raw_artist_name": "福岡ソフトバンクホークス",
-        "title": "福岡ソフトバンクホークス 夏休みイベント",
-        "event_category": "野球",
-        "source_class": "promoter_official",
-        "confidence": "high",
-        "evidence_url": "https://www.softbankhawks.co.jp/news/detail/202601125947.html",
-        "evidence_snippet": "その他イベント開催日 開催イベント名 日程 開催場所 ゴールデンウィークイベント （3試合） 5月3日（ 月・祝 ） ～5日（ 水・祝 ） みずほPayPayドーム福岡 ルーフオープンデー （2試合） 5月25日（火） ～26日（水） 夏休みイベント （6試合） 8月10日（火） ～15日（ 日 ） ※ 8月11日（ 水・祝 ）はファイト！九州デーも実施します。",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "みずほPayPayドーム 2027 開催決定 ライブ",
-        "verified_at_utc": "2026-12-23T03:13:12Z"
-      }
-    },
-    {
-      "seq": 300,
-      "queue_key": [
-        "2027-08-15",
-        "みずほPayPayドーム福岡",
-        "福岡ソフトバンクホークス"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-08-15",
-        "event_end_date": "2027-08-15",
-        "venue_name": "みずほPayPayドーム福岡",
-        "raw_venue_name": "みずほPayPayドーム福岡",
-        "artist_name": "福岡ソフトバンクホークス",
-        "raw_artist_name": "福岡ソフトバンクホークス",
-        "title": "福岡ソフトバンクホークス 夏休みイベント",
-        "event_category": "野球",
-        "source_class": "promoter_official",
-        "confidence": "high",
-        "evidence_url": "https://www.softbankhawks.co.jp/news/detail/202601125947.html",
-        "evidence_snippet": "その他イベント開催日 開催イベント名 日程 開催場所 ゴールデンウィークイベント （3試合） 5月3日（ 月・祝 ） ～5日（ 水・祝 ） みずほPayPayドーム福岡 ルーフオープンデー （2試合） 5月25日（火） ～26日（水） 夏休みイベント （6試合） 8月10日（火） ～15日（ 日 ） ※ 8月11日（ 水・祝 ）はファイト！九州デーも実施します。",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "みずほPayPayドーム 2027 開催決定 ライブ",
-        "verified_at_utc": "2026-12-23T03:13:12Z"
-      }
-    },
-    {
-      "seq": 301,
-      "queue_key": [
-        "2027-08-31",
-        "東京ドーム",
-        "福岡ソフトバンクホークス"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-08-31",
-        "event_end_date": "2027-08-31",
-        "venue_name": "東京ドーム",
-        "raw_venue_name": "東京ドーム",
-        "artist_name": "福岡ソフトバンクホークス",
-        "raw_artist_name": "福岡ソフトバンクホークス",
-        "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-        "event_category": "野球",
-        "source_class": "promoter_official",
-        "confidence": "high",
-        "evidence_url": "https://www.softbankhawks.co.jp/news/detail/202601125947.html",
-        "evidence_snippet": "鷹祭 SUMMER BOOST （9試合） 7月9日（金） 京セラドーム大阪 ユニフォーム 7月10日（ 土 ） ～11日（ 日 ） 7月13日（火） ～15日（木） 7月24日（ 土 ） ～25日（ 日 ） みずほPayPayドーム福岡 ユニフォーム 8月31日（火） 東京ドーム ユニフォーム",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "みずほPayPayドーム 2027 開催決定 ライブ",
-        "verified_at_utc": "2026-12-23T03:13:12Z"
-      }
-    },
-    {
-      "seq": 302,
-      "queue_key": [
-        "2027-09-25",
-        "幕張メッセ",
-        "澤野弘之"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-09-25",
-        "event_end_date": "2027-09-25",
-        "venue_name": "幕張メッセ",
-        "raw_venue_name": "幕張メッセ 幕張イベントホール",
-        "artist_name": "澤野弘之",
-        "raw_artist_name": "澤野弘之",
-        "title": "澤野弘之 LIVE [nZk]010 \"THE BEST\"",
-        "event_category": "コンサート",
-        "source_class": "artist_official",
-        "confidence": "high",
-        "evidence_url": "https://www.sonymusic.co.jp/artist/sawanohiroyukinzk/info/589187?id=aep261206",
-        "evidence_snippet": "「澤野弘之 LIVE [nZk]010 \"THE BEST\"」 開催日時：2027年9月25日(土)開場 16:30 / 開演 17:30 会場：幕張メッセ 幕張イベントホール（千葉県千葉市美浜区中瀬2-1）",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "幕張メッセ 2027 澤野弘之 開催決定",
-        "verified_at_utc": "2026-12-23T03:13:12Z",
-        "event_start_time": "17:30"
-      }
-    },
-    {
-      "seq": 303,
-      "queue_key": [
-        "2027-10-17",
-        "横浜アリーナ",
-        "clan queen"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-10-17",
-        "event_end_date": "2027-10-17",
-        "venue_name": "横浜アリーナ",
-        "raw_venue_name": "横浜アリーナ",
-        "artist_name": "CLAN QUEEN",
-        "raw_artist_name": "CLAN QUEEN",
-        "title": "CLAN QUEEN ONEMAN LIVE 2027 「MIDNIGHT PARK」",
-        "event_category": "コンサート",
-        "source_class": "venue_official",
-        "confidence": "high",
-        "evidence_url": "https://www.yokohama-arena.co.jp/taxonomy/term/9",
-        "evidence_snippet": "CLAN QUEEN ONEMAN LIVE 2027 「MIDNIGHT PARK」 アーティスト CLAN QUEEN 日程 2027/10/17 (日) 開場 17:00 開演 18:00 会場 メインアリーナ",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "横浜アリーナ 2027 CLAN QUEEN 開催決定",
-        "verified_at_utc": "2026-12-23T03:13:12Z",
-        "event_start_time": "18:00"
-      }
-    },
-    {
-      "seq": 304,
-      "queue_key": [
-        "2027-12-11",
-        "日本武道館",
-        "jo0ji"
-      ],
-      "origin": "deferred_candidates",
-      "first_detected_at_utc": "2026-12-23T03:13:12Z",
-      "last_seen_at_utc": "2026-12-23T03:13:12Z",
-      "revisions": 0,
-      "candidate": {
-        "event_start_date": "2027-12-11",
-        "event_end_date": "2027-12-11",
-        "venue_name": "日本武道館",
-        "raw_venue_name": "日本武道館",
-        "artist_name": "jo0ji",
-        "raw_artist_name": "jo0ji",
-        "title": "jo0ji ONEMAN LIVE 2027 ”＝” equal",
-        "event_category": "コンサート",
-        "source_class": "artist_official",
-        "confidence": "high",
-        "evidence_url": "https://www.sonymusic.co.jp/artist/jo0ji/info/589473",
-        "evidence_snippet": "jo0ji ONEMAN LIVE 2027 ”＝” equal 2027年12月11日(土) 会場：日本武道館 開場 15:00 / 開演 16:00",
-        "content_extractor": "requests_bs4",
-        "discovery_query": "日本武道館 2027 jo0ji 開催決定",
-        "verified_at_utc": "2026-12-23T03:13:12Z",
-        "event_start_time": "16:00"
-      }
-    }
-  ],
+  "pending_count": 0,
+  "oldest_pending_first_detected_at_utc": null,
+  "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-23T03:14:20Z",
+    "at_utc": "2026-12-23T11:46:41Z",
     "ingest": {
       "inbox_run_at_utc": "2026-12-23T03:13:12Z",
-      "status": "ingested",
-      "queued": [
-        {
-          "title": "FRUITS ZIPPER 単独ライブ「お正月ZIPPER！2027」〈Day1〉",
-          "seq": 265,
-          "origin": "candidates"
-        },
-        {
-          "title": "FRUITS ZIPPER 単独ライブ「お正月ZIPPER！2027」〈Day2〉",
-          "seq": 266,
-          "origin": "candidates"
-        },
-        {
-          "title": "第50回日本古武道演武大会",
-          "seq": 267,
-          "origin": "candidates"
-        },
-        {
-          "title": "2027 SHOW! 音楽中心 in JAPAN",
-          "seq": 268,
-          "origin": "candidates"
-        },
-        {
-          "title": "2027 SHOW! 音楽中心 in JAPAN",
-          "seq": 269,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 開幕シリーズ",
-          "seq": 270,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 開幕シリーズ",
-          "seq": 271,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 開幕シリーズ",
-          "seq": 272,
-          "origin": "candidates"
-        },
-        {
-          "title": "UVERworld LIVE 2027”ヤンマースタジアム長居＆東京ドーム”",
-          "seq": 273,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ファイト！九州デー",
-          "seq": 274,
-          "origin": "candidates"
-        },
-        {
-          "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ - PA:JANG> in YOKOHAMA",
-          "seq": 275,
-          "origin": "candidates"
-        },
-        {
-          "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ - PA:JANG> in YOKOHAMA",
-          "seq": 276,
-          "origin": "candidates"
-        },
-        {
-          "title": "UVERworld LIVE 2027”ヤンマースタジアム長居＆東京ドーム”",
-          "seq": 277,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ゴールデンウィークイベント",
-          "seq": 278,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ゴールデンウィークイベント",
-          "seq": 279,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ゴールデンウィークイベント",
-          "seq": 280,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ピンクフルデー",
-          "seq": 281,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ピンクフルデー",
-          "seq": 282,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ピンクフルデー",
-          "seq": 283,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス OH SADAHARU LEGACY DAY",
-          "seq": 284,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ルーフオープンデー",
-          "seq": 285,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ルーフオープンデー",
-          "seq": 286,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 287,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 288,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 289,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 290,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 291,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 292,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 293,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 294,
-          "origin": "candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "seq": 295,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス ファイト！九州デー / 夏休みイベント",
-          "seq": 296,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "seq": 297,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "seq": 298,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "seq": 299,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "seq": 300,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "seq": 301,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "澤野弘之 LIVE [nZk]010 \"THE BEST\"",
-          "seq": 302,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "CLAN QUEEN ONEMAN LIVE 2027 「MIDNIGHT PARK」",
-          "seq": 303,
-          "origin": "deferred_candidates"
-        },
-        {
-          "title": "jo0ji ONEMAN LIVE 2027 ”＝” equal",
-          "seq": 304,
-          "origin": "deferred_candidates"
-        }
-      ],
+      "status": "already_ingested",
+      "queued": [],
       "updated": [],
       "duplicates": [],
       "rejected": []
     },
     "process": {
       "limit": 30,
-      "processed": 30,
-      "applied": 30,
+      "processed": 10,
+      "applied": 10,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 265,
+          "seq": 295,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "FRUITS ZIPPER 単独ライブ「お正月ZIPPER！2027」〈Day1〉",
-          "event_id": "vwd-06ff83f6baa4"
+          "title": "福岡ソフトバンクホークス 夏休みイベント",
+          "event_id": "vwd-b42704a90a01"
         },
         {
-          "seq": 266,
+          "seq": 296,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "FRUITS ZIPPER 単独ライブ「お正月ZIPPER！2027」〈Day2〉",
-          "event_id": "vwd-eaeae2452987"
+          "title": "福岡ソフトバンクホークス ファイト！九州デー / 夏休みイベント",
+          "event_id": "vwd-f4d36ff94787"
         },
         {
-          "seq": 267,
+          "seq": 297,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "第50回日本古武道演武大会",
-          "event_id": "vwd-e3d4558045ef"
+          "title": "福岡ソフトバンクホークス 夏休みイベント",
+          "event_id": "vwd-164cb54a2bcf"
         },
         {
-          "seq": 268,
+          "seq": 298,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "2027 SHOW! 音楽中心 in JAPAN",
-          "event_id": "vwd-84dc63c4d0f9"
+          "title": "福岡ソフトバンクホークス 夏休みイベント",
+          "event_id": "vwd-b26f5f017f7a"
         },
         {
-          "seq": 269,
+          "seq": 299,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "2027 SHOW! 音楽中心 in JAPAN",
-          "event_id": "vwd-4730e5969507"
+          "title": "福岡ソフトバンクホークス 夏休みイベント",
+          "event_id": "vwd-9aa6643630d8"
         },
         {
-          "seq": 270,
+          "seq": 300,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 開幕シリーズ",
-          "event_id": "vwd-7cdba111901e"
+          "title": "福岡ソフトバンクホークス 夏休みイベント",
+          "event_id": "vwd-d9e82cdaf303"
         },
         {
-          "seq": 271,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 開幕シリーズ",
-          "event_id": "vwd-7de35d69f277"
-        },
-        {
-          "seq": 272,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 開幕シリーズ",
-          "event_id": "vwd-0753be96a709"
-        },
-        {
-          "seq": 273,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "UVERworld LIVE 2027”ヤンマースタジアム長居＆東京ドーム”",
-          "event_id": "vwd-ecee2603280b"
-        },
-        {
-          "seq": 274,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ファイト！九州デー",
-          "event_id": "vwd-2106d87d6b3d"
-        },
-        {
-          "seq": 275,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ - PA:JANG> in YOKOHAMA",
-          "event_id": "vwd-5f549816facd"
-        },
-        {
-          "seq": 276,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ - PA:JANG> in YOKOHAMA",
-          "event_id": "vwd-b79d6bc0700e"
-        },
-        {
-          "seq": 277,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "UVERworld LIVE 2027”ヤンマースタジアム長居＆東京ドーム”",
-          "event_id": "vwd-08700bad4fd9"
-        },
-        {
-          "seq": 278,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ゴールデンウィークイベント",
-          "event_id": "vwd-010e39c018f2"
-        },
-        {
-          "seq": 279,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ゴールデンウィークイベント",
-          "event_id": "vwd-d0d45b4102e4"
-        },
-        {
-          "seq": 280,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ゴールデンウィークイベント",
-          "event_id": "vwd-4996aa2e1d36"
-        },
-        {
-          "seq": 281,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ピンクフルデー",
-          "event_id": "vwd-6ecea70bdcb3"
-        },
-        {
-          "seq": 282,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ピンクフルデー",
-          "event_id": "vwd-265300d316a1"
-        },
-        {
-          "seq": 283,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ピンクフルデー",
-          "event_id": "vwd-3b0a89cab246"
-        },
-        {
-          "seq": 284,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス OH SADAHARU LEGACY DAY",
-          "event_id": "vwd-81e808654c16"
-        },
-        {
-          "seq": 285,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ルーフオープンデー",
-          "event_id": "vwd-6827252114b5"
-        },
-        {
-          "seq": 286,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ルーフオープンデー",
-          "event_id": "vwd-cce120ec2301"
-        },
-        {
-          "seq": 287,
+          "seq": 301,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
           "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-ee7af7147c7f"
+          "event_id": "vwd-cd0a2eed6aee"
         },
         {
-          "seq": 288,
+          "seq": 302,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-c8c59ced1408"
+          "title": "澤野弘之 LIVE [nZk]010 \"THE BEST\"",
+          "event_id": "vwd-d07b1dc21638"
         },
         {
-          "seq": 289,
+          "seq": 303,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-c69cd76b8ab9"
+          "title": "CLAN QUEEN ONEMAN LIVE 2027 「MIDNIGHT PARK」",
+          "event_id": "vwd-d38ec18276e6"
         },
         {
-          "seq": 290,
+          "seq": 304,
           "first_detected_at_utc": "2026-12-23T03:13:12Z",
           "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-22509bbffaa5"
-        },
-        {
-          "seq": 291,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-001b917b71ff"
-        },
-        {
-          "seq": 292,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-2a37134099f2"
-        },
-        {
-          "seq": 293,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-402688ddf451"
-        },
-        {
-          "seq": 294,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-38b7c2deb1f2"
+          "title": "jo0ji ONEMAN LIVE 2027 ”＝” equal",
+          "event_id": "vwd-cfbc55a547bd"
         }
       ],
-      "pending_after": 10,
-      "oldest_pending_first_detected_at_utc": "2026-12-23T03:13:12Z"
+      "pending_after": 0,
+      "oldest_pending_first_detected_at_utc": null
     }
   }
 }
