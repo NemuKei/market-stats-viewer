@@ -1,96 +1,39 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-23T03:13:12Z",
-  "next_seq": 305,
+  "last_ingested_inbox_run_at_utc": "2026-12-24T03:15:33Z",
+  "next_seq": 306,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-23T11:46:41Z",
+    "at_utc": "2026-12-24T03:16:20Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-23T03:13:12Z",
-      "status": "already_ingested",
-      "queued": [],
+      "inbox_run_at_utc": "2026-12-24T03:15:33Z",
+      "status": "ingested",
+      "queued": [
+        {
+          "title": "PSYCHIC FEVER 5th ANNIVERSARY LIVE 2027 \"MAVERICK\" in 日本武道館",
+          "seq": 305,
+          "origin": "candidates"
+        }
+      ],
       "updated": [],
       "duplicates": [],
       "rejected": []
     },
     "process": {
       "limit": 30,
-      "processed": 10,
-      "applied": 10,
+      "processed": 1,
+      "applied": 1,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 295,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
+          "seq": 305,
+          "first_detected_at_utc": "2026-12-24T03:15:33Z",
           "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "event_id": "vwd-b42704a90a01"
-        },
-        {
-          "seq": 296,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス ファイト！九州デー / 夏休みイベント",
-          "event_id": "vwd-f4d36ff94787"
-        },
-        {
-          "seq": 297,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "event_id": "vwd-164cb54a2bcf"
-        },
-        {
-          "seq": 298,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "event_id": "vwd-b26f5f017f7a"
-        },
-        {
-          "seq": 299,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "event_id": "vwd-9aa6643630d8"
-        },
-        {
-          "seq": 300,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 夏休みイベント",
-          "event_id": "vwd-d9e82cdaf303"
-        },
-        {
-          "seq": 301,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "福岡ソフトバンクホークス 鷹祭 SUMMER BOOST",
-          "event_id": "vwd-cd0a2eed6aee"
-        },
-        {
-          "seq": 302,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "澤野弘之 LIVE [nZk]010 \"THE BEST\"",
-          "event_id": "vwd-d07b1dc21638"
-        },
-        {
-          "seq": 303,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "CLAN QUEEN ONEMAN LIVE 2027 「MIDNIGHT PARK」",
-          "event_id": "vwd-d38ec18276e6"
-        },
-        {
-          "seq": 304,
-          "first_detected_at_utc": "2026-12-23T03:13:12Z",
-          "outcome": "applied",
-          "title": "jo0ji ONEMAN LIVE 2027 ”＝” equal",
-          "event_id": "vwd-cfbc55a547bd"
+          "title": "PSYCHIC FEVER 5th ANNIVERSARY LIVE 2027 \"MAVERICK\" in 日本武道館",
+          "event_id": "vwd-208bff28698b"
         }
       ],
       "pending_after": 0,
