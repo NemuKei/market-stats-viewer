@@ -1,132 +1,6 @@
 {
-  "as_of_date": "2026-12-24",
+  "as_of_date": "2026-12-25",
   "events": [
-    {
-      "artist_name": "Rockon Social Club",
-      "capacity": 2530,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-25",
-      "event_end_date": "2026-09-25",
-      "event_end_time": null,
-      "event_key": "6c458c53102b3213a8f9",
-      "event_start_time": "18:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=160889",
-      "first_seen_at_utc": "2026-09-04T08:58:52Z",
-      "pref_name": "大阪府",
-      "raw_artist_name": "Rockon Social Club",
-      "raw_venue_name": "Zepp Namba(Osaka)",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=160889",
-          "priority": 10,
-          "record_id": "zepp_namba:https://www.zepp.co.jp/hall/namba/schedule/single/?rid=160889",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "KURE 5-56 Presents Rockon Social Club Tour 2026 WARRIORS",
-          "updated_at_utc": "2026-09-28T11:00:03Z",
-          "url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=160889"
-        }
-      ],
-      "title": "KURE 5-56 Presents Rockon Social Club Tour 2026 WARRIORS",
-      "updated_at_utc": "2026-09-28T11:00:03Z",
-      "url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=160889",
-      "venue_name": "Zepp Namba(Osaka)"
-    },
-    {
-      "artist_name": "kanekoayano",
-      "capacity": 8000,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-25",
-      "event_end_date": "2026-09-25",
-      "event_end_time": null,
-      "event_key": "868b062819f3e20f8ba2",
-      "event_start_time": "19:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/4474/",
-      "first_seen_at_utc": "2026-03-09T07:58:45Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "kanekoayano",
-      "raw_venue_name": "東京ガーデンシアター",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/4474/",
-          "priority": 10,
-          "record_id": "tokyo_garden_theater:https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/4474/",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "kanekoayano World Tour 2026",
-          "updated_at_utc": "2026-03-09T07:58:45Z",
-          "url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/4474/"
-        },
-        {
-          "content_extractor": "requests_bs4",
-          "evidence_url": "https://www.red-hot.ne.jp/play/detail.php?pid=py27934",
-          "priority": 20,
-          "record_id": "4b9e646be249ff1d679ad3c8ed5caca63d93d783c187f639d89ac0b18b50a02c",
-          "source_class": "promoter_official",
-          "source_id": "venue_web_discovery",
-          "source_label": "Venue Web Discovery (Official/Semi-official)",
-          "title": "kanekoayano World Tour 2026",
-          "updated_at_utc": "2026-09-08T08:04:33Z",
-          "url": "https://www.red-hot.ne.jp/play/detail.php?pid=py27934"
-        }
-      ],
-      "title": "kanekoayano World Tour 2026",
-      "updated_at_utc": "2026-03-09T07:58:45Z",
-      "url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/4474/",
-      "venue_name": "東京ガーデンシアター"
-    },
-    {
-      "artist_name": "松浦航大",
-      "capacity": 3103,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-09-25",
-      "event_end_date": "2026-09-25",
-      "event_end_time": null,
-      "event_key": "491144fa0b6c17f1b57e",
-      "event_start_time": null,
-      "evidence_snippet": "",
-      "evidence_url": "https://toyosu.pia-pit.jp/schedule/202606/8564.html",
-      "first_seen_at_utc": "2026-09-01T09:34:45Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "松浦航大",
-      "raw_venue_name": "豊洲PIT",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://toyosu.pia-pit.jp/schedule/202606/8564.html",
-          "priority": 10,
-          "record_id": "toyosu_pit:../../../schedule/202606/8564.html",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "松浦航大 鬼ハード達成記念　松浦航大 歌まねコンサート～初侍～\r\nsupported by YAMASHITA",
-          "updated_at_utc": "2026-09-01T09:34:45Z",
-          "url": "https://toyosu.pia-pit.jp/schedule/202606/8564.html"
-        }
-      ],
-      "title": "松浦航大 鬼ハード達成記念　松浦航大 歌まねコンサート～初侍～\r\nsupported by YAMASHITA",
-      "updated_at_utc": "2026-09-01T09:34:45Z",
-      "url": "https://toyosu.pia-pit.jp/schedule/202606/8564.html",
-      "venue_name": "豊洲PIT"
-    },
     {
       "artist_name": "WHITE JAM",
       "capacity": 2530,
@@ -33280,8 +33154,8 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2026-12-24T11:54:59Z",
-  "history_start_date": "2026-09-25",
+  "generated_at_utc": "2026-12-24T18:44:04Z",
+  "history_start_date": "2026-09-26",
   "history_window_days": 90,
   "identity_registry": {
     "revision": 100,
@@ -33290,31 +33164,6 @@
   },
   "include_past": true,
   "location_held_records": [
-    {
-      "reason": "unresolved_domestic_location",
-      "record_id": "771a3957b85c1a5161d0201aa25ca36cf9d957712f3fc72ccecd012b1375432b",
-      "source_id": "kstyle_music"
-    },
-    {
-      "reason": "unresolved_domestic_location",
-      "record_id": "45503c424ce896f9e815b2a53c9fc6c541a49cd56ead1a36567a31e4e9c0df6f",
-      "source_id": "kstyle_music"
-    },
-    {
-      "reason": "unresolved_domestic_location",
-      "record_id": "7ac2f4c352d88078316962c0c085397e0b83f5c83790478dae5a318b9560e2c4",
-      "source_id": "kstyle_music"
-    },
-    {
-      "reason": "unresolved_domestic_location",
-      "record_id": "547129d2405f3c4110e0f119c427355bd89736e10b01039533755c82695c0d8a",
-      "source_id": "kstyle_music"
-    },
-    {
-      "reason": "unresolved_domestic_location",
-      "record_id": "61ddc337bdded09dc612437f30b9eb99e8f833c29ab333ced2a1eee2a7e5c58d",
-      "source_id": "kstyle_music"
-    },
     {
       "reason": "unresolved_domestic_location",
       "record_id": "763902296b4e59523a33cf99e9a9038e4e57523788b93813530dc35a60cbf593",
@@ -33405,14 +33254,14 @@
   ],
   "summary": {
     "counts_by_display_source": {
-      "official_events": 531,
+      "official_events": 528,
       "starto_concert": 4,
       "venue_web_discovery": 304
     },
-    "event_count": 839,
-    "identity_held_record_count": 1691,
-    "location_held_record_count": 21,
-    "record_count_before_grouping": 2706,
+    "event_count": 836,
+    "identity_held_record_count": 1668,
+    "location_held_record_count": 16,
+    "record_count_before_grouping": 2679,
     "start_time_split_event_count": 29,
     "start_time_split_group_count": 28,
     "supplemental_merged_group_count": 17,
