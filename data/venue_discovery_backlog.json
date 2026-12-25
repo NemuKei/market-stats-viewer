@@ -1,19 +1,79 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-24T03:15:33Z",
-  "next_seq": 306,
+  "last_ingested_inbox_run_at_utc": "2026-12-25T03:15:37Z",
+  "next_seq": 319,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-24T03:16:20Z",
+    "at_utc": "2026-12-25T03:16:36Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-24T03:15:33Z",
+      "inbox_run_at_utc": "2026-12-25T03:15:37Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "PSYCHIC FEVER 5th ANNIVERSARY LIVE 2027 \"MAVERICK\" in 日本武道館",
-          "seq": 305,
+          "title": "ASOBIEXPO OSAKA 2027",
+          "seq": 306,
+          "origin": "candidates"
+        },
+        {
+          "title": "サッポロ モノ ヴィレッジ 2027 春",
+          "seq": 307,
+          "origin": "candidates"
+        },
+        {
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "seq": 308,
+          "origin": "candidates"
+        },
+        {
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "seq": 309,
+          "origin": "candidates"
+        },
+        {
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "seq": 310,
+          "origin": "candidates"
+        },
+        {
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "seq": 311,
+          "origin": "candidates"
+        },
+        {
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "seq": 312,
+          "origin": "candidates"
+        },
+        {
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "seq": 313,
+          "origin": "candidates"
+        },
+        {
+          "title": "学園アイドルマスター The 3rd Period BeComing;",
+          "seq": 314,
+          "origin": "candidates"
+        },
+        {
+          "title": "学園アイドルマスター The 3rd Period BeComing;",
+          "seq": 315,
+          "origin": "candidates"
+        },
+        {
+          "title": "SONICMANIA 2027",
+          "seq": 316,
+          "origin": "candidates"
+        },
+        {
+          "title": "SUMMER SONIC 2027 TOKYO",
+          "seq": 317,
+          "origin": "candidates"
+        },
+        {
+          "title": "SUMMER SONIC 2027 TOKYO",
+          "seq": 318,
           "origin": "candidates"
         }
       ],
@@ -23,17 +83,101 @@
     },
     "process": {
       "limit": 30,
-      "processed": 1,
-      "applied": 1,
+      "processed": 13,
+      "applied": 13,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 305,
-          "first_detected_at_utc": "2026-12-24T03:15:33Z",
+          "seq": 306,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
           "outcome": "applied",
-          "title": "PSYCHIC FEVER 5th ANNIVERSARY LIVE 2027 \"MAVERICK\" in 日本武道館",
-          "event_id": "vwd-208bff28698b"
+          "title": "ASOBIEXPO OSAKA 2027",
+          "event_id": "vwd-c7cf471fbaf6"
+        },
+        {
+          "seq": 307,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "サッポロ モノ ヴィレッジ 2027 春",
+          "event_id": "vwd-0c323e17af08"
+        },
+        {
+          "seq": 308,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "event_id": "vwd-fd17f65da5f9"
+        },
+        {
+          "seq": 309,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "event_id": "vwd-ed1a3ece00de"
+        },
+        {
+          "seq": 310,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "event_id": "vwd-fd5fc0789ae1"
+        },
+        {
+          "seq": 311,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "event_id": "vwd-3231f333461a"
+        },
+        {
+          "seq": 312,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "event_id": "vwd-5fac79143bd3"
+        },
+        {
+          "seq": 313,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+          "event_id": "vwd-705eb4926276"
+        },
+        {
+          "seq": 314,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "学園アイドルマスター The 3rd Period BeComing;",
+          "event_id": "vwd-af5d06578dbc"
+        },
+        {
+          "seq": 315,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "学園アイドルマスター The 3rd Period BeComing;",
+          "event_id": "vwd-128b7c61b7cd"
+        },
+        {
+          "seq": 316,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "SONICMANIA 2027",
+          "event_id": "vwd-36cce26aac69"
+        },
+        {
+          "seq": 317,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "SUMMER SONIC 2027 TOKYO",
+          "event_id": "vwd-6972fa75a35e"
+        },
+        {
+          "seq": 318,
+          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "outcome": "applied",
+          "title": "SUMMER SONIC 2027 TOKYO",
+          "event_id": "vwd-fe8a3a00c326"
         }
       ],
       "pending_after": 0,
