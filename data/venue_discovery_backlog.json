@@ -1,79 +1,89 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-25T03:15:37Z",
-  "next_seq": 319,
+  "last_ingested_inbox_run_at_utc": "2026-12-26T03:13:06Z",
+  "next_seq": 334,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-25T03:16:36Z",
+    "at_utc": "2026-12-26T03:14:05Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-25T03:15:37Z",
+      "inbox_run_at_utc": "2026-12-26T03:13:06Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "ASOBIEXPO OSAKA 2027",
-          "seq": 306,
+          "title": "2027年オープン戦 埼玉西武ライオンズ vs 読売ジャイアンツ",
+          "seq": 319,
           "origin": "candidates"
         },
         {
-          "title": "サッポロ モノ ヴィレッジ 2027 春",
-          "seq": 307,
+          "title": "2027年オープン戦 埼玉西武ライオンズ vs 東京ヤクルトスワローズ",
+          "seq": 320,
           "origin": "candidates"
         },
         {
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "seq": 308,
+          "title": "2027年オープン戦 埼玉西武ライオンズ vs 東京ヤクルトスワローズ",
+          "seq": 321,
           "origin": "candidates"
         },
         {
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "seq": 309,
+          "title": "2027年オープン戦 埼玉西武ライオンズ vs 東京ヤクルトスワローズ",
+          "seq": 322,
           "origin": "candidates"
         },
         {
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "seq": 310,
+          "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN 追加公演",
+          "seq": 323,
           "origin": "candidates"
         },
         {
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "seq": 311,
+          "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN 追加公演",
+          "seq": 324,
           "origin": "candidates"
         },
         {
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "seq": 312,
+          "title": "ØMI LIVE TOUR 2027 1Ø-HORUZ-",
+          "seq": 325,
           "origin": "candidates"
         },
         {
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "seq": 313,
+          "title": "ØMI LIVE TOUR 2027 1Ø-HORUZ-",
+          "seq": 326,
           "origin": "candidates"
         },
         {
-          "title": "学園アイドルマスター The 3rd Period BeComing;",
-          "seq": 314,
+          "title": "IVE単独公演 MUFGスタジアム(国立競技場)",
+          "seq": 327,
           "origin": "candidates"
         },
         {
-          "title": "学園アイドルマスター The 3rd Period BeComing;",
-          "seq": 315,
+          "title": "IVE単独公演 MUFGスタジアム(国立競技場)",
+          "seq": 328,
           "origin": "candidates"
         },
         {
-          "title": "SONICMANIA 2027",
-          "seq": 316,
+          "title": "TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-",
+          "seq": 329,
           "origin": "candidates"
         },
         {
-          "title": "SUMMER SONIC 2027 TOKYO",
-          "seq": 317,
+          "title": "TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-",
+          "seq": 330,
           "origin": "candidates"
         },
         {
-          "title": "SUMMER SONIC 2027 TOKYO",
-          "seq": 318,
+          "title": "TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-",
+          "seq": 331,
+          "origin": "candidates"
+        },
+        {
+          "title": "ØMI LIVE TOUR 2027 1Ø-HORUZ-",
+          "seq": 332,
+          "origin": "candidates"
+        },
+        {
+          "title": "ØMI LIVE TOUR 2027 1Ø-HORUZ-",
+          "seq": 333,
           "origin": "candidates"
         }
       ],
@@ -83,101 +93,115 @@
     },
     "process": {
       "limit": 30,
-      "processed": 13,
-      "applied": 13,
+      "processed": 15,
+      "applied": 15,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 306,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 319,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "ASOBIEXPO OSAKA 2027",
-          "event_id": "vwd-c7cf471fbaf6"
+          "title": "2027年オープン戦 埼玉西武ライオンズ vs 読売ジャイアンツ",
+          "event_id": "vwd-ac70e27673e4"
         },
         {
-          "seq": 307,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 320,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "サッポロ モノ ヴィレッジ 2027 春",
-          "event_id": "vwd-0c323e17af08"
+          "title": "2027年オープン戦 埼玉西武ライオンズ vs 東京ヤクルトスワローズ",
+          "event_id": "vwd-be1eeee70692"
         },
         {
-          "seq": 308,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 321,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "event_id": "vwd-fd17f65da5f9"
+          "title": "2027年オープン戦 埼玉西武ライオンズ vs 東京ヤクルトスワローズ",
+          "event_id": "vwd-e785c14c5662"
         },
         {
-          "seq": 309,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 322,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "event_id": "vwd-ed1a3ece00de"
+          "title": "2027年オープン戦 埼玉西武ライオンズ vs 東京ヤクルトスワローズ",
+          "event_id": "vwd-e494115b841b"
         },
         {
-          "seq": 310,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 323,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "event_id": "vwd-fd5fc0789ae1"
+          "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN 追加公演",
+          "event_id": "vwd-49f68bd49ba4"
         },
         {
-          "seq": 311,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 324,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "event_id": "vwd-3231f333461a"
+          "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN 追加公演",
+          "event_id": "vwd-25f801a5acbd"
         },
         {
-          "seq": 312,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 325,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "event_id": "vwd-5fac79143bd3"
+          "title": "ØMI LIVE TOUR 2027 1Ø-HORUZ-",
+          "event_id": "vwd-b19a584b2433"
         },
         {
-          "seq": 313,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 326,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
-          "event_id": "vwd-705eb4926276"
+          "title": "ØMI LIVE TOUR 2027 1Ø-HORUZ-",
+          "event_id": "vwd-0661709d164c"
         },
         {
-          "seq": 314,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 327,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "学園アイドルマスター The 3rd Period BeComing;",
-          "event_id": "vwd-af5d06578dbc"
+          "title": "IVE単独公演 MUFGスタジアム(国立競技場)",
+          "event_id": "vwd-5dc3d85dfca7"
         },
         {
-          "seq": 315,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 328,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "学園アイドルマスター The 3rd Period BeComing;",
-          "event_id": "vwd-128b7c61b7cd"
+          "title": "IVE単独公演 MUFGスタジアム(国立競技場)",
+          "event_id": "vwd-062620e6c7d4"
         },
         {
-          "seq": 316,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 329,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "SONICMANIA 2027",
-          "event_id": "vwd-36cce26aac69"
+          "title": "TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-",
+          "event_id": "vwd-28e2f5db1aac"
         },
         {
-          "seq": 317,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 330,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "SUMMER SONIC 2027 TOKYO",
-          "event_id": "vwd-6972fa75a35e"
+          "title": "TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-",
+          "event_id": "vwd-9d2cce274dc1"
         },
         {
-          "seq": 318,
-          "first_detected_at_utc": "2026-12-25T03:15:37Z",
+          "seq": 331,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
           "outcome": "applied",
-          "title": "SUMMER SONIC 2027 TOKYO",
-          "event_id": "vwd-fe8a3a00c326"
+          "title": "TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-",
+          "event_id": "vwd-dc7160b920b0"
+        },
+        {
+          "seq": 332,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
+          "outcome": "applied",
+          "title": "ØMI LIVE TOUR 2027 1Ø-HORUZ-",
+          "event_id": "vwd-40cac0c27298"
+        },
+        {
+          "seq": 333,
+          "first_detected_at_utc": "2026-12-26T03:13:06Z",
+          "outcome": "applied",
+          "title": "ØMI LIVE TOUR 2027 1Ø-HORUZ-",
+          "event_id": "vwd-d2bdfd017221"
         }
       ],
       "pending_after": 0,
