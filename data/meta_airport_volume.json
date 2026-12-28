@@ -1,12 +1,12 @@
 {
   "source_name": "e-Stat 出入国管理統計（港別 出入国者）",
   "source_list_url": "https://www.e-stat.go.jp/stat-search/files?cycle=1&cycle_facet=tclass1%3Acycle&layout=dataset&result_back=1&tclass1=000001012481&tclass2val=0&toukei=00250011&tstat=000001012480",
-  "source_signature": "8627599117e897652656f8f55c561c889007e70e290883213b15db0bd73d12a4",
-  "source_excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040522618&fileKind=4",
-  "source_sha256": "ec1d00c115b01fd8f83f7c4e13c4c2657224e772e4965a977e45ec1c2a37a720",
-  "fetched_at_utc": "2026-11-30T12:58:03.355305+00:00",
-  "period_min": "2022-09",
-  "period_max": "2026-09",
+  "source_signature": "cef6c97739fb6cb9caeff6ddcccb958e8803d97a362df69fb5f4c9bb8a1e1b56",
+  "source_excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040530583&fileKind=4",
+  "source_sha256": "a68b23bce1d0bb30f9b298848460e1866934135e14b6cfff7c1df8c89ba84763",
+  "fetched_at_utc": "2026-12-28T10:53:02.699954+00:00",
+  "period_min": "2022-10",
+  "period_max": "2026-10",
   "row_count": 624,
   "airports": [
     {
@@ -64,6 +64,14 @@
   ],
   "processed_sources": [
     {
+      "period_key": "2026-10",
+      "title": "総括 26-10-01 港別 出入国者",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040530583",
+      "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040530583&fileKind=4",
+      "sha256": "a68b23bce1d0bb30f9b298848460e1866934135e14b6cfff7c1df8c89ba84763",
+      "release_date": "2026-12-25"
+    },
+    {
       "period_key": "2026-09",
       "title": "総括 26-09-01 港別 出入国者",
       "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040522618",
@@ -106,7 +114,7 @@
     {
       "period_key": "2026-04",
       "title": "総括 26-04-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040462449",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=2&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040462449",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040462449&fileKind=4",
       "sha256": "1c9244d93305b26148df86dce85846367d91a42ce5996b1e8255b79a120ed5b3",
       "release_date": "2026-06-25"
@@ -154,7 +162,7 @@
     {
       "period_key": "2025-10",
       "title": "総括 25-10-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=2&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040374282",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=3&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040374282",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040374282&fileKind=4",
       "sha256": "2fed9dbc1bcd0fd6ae16afd8fc058776b8bf6619844337187f045d59696edbce",
       "release_date": "2025-12-25"
@@ -194,7 +202,7 @@
     {
       "period_key": "2025-05",
       "title": "総括 25-05-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=3&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040292924",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=4&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040292924",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040292924&fileKind=4",
       "sha256": "7a54458d4cebcfa0ab5325be37e1c72cf568c0fc8c3b192d7f3ee2f37c180b63",
       "release_date": "2025-07-25"
@@ -242,7 +250,7 @@
     {
       "period_key": "2024-11",
       "title": "総括 24-11-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=4&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040239601",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=5&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040239601",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040239601&fileKind=4",
       "sha256": "2d955dafe16a28c447ee359ce9433f1ddb623af44e5d1e92574c674667f6605c",
       "release_date": "2025-01-24"
@@ -282,7 +290,7 @@
     {
       "period_key": "2024-06",
       "title": "総括 24-06-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=5&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040194900",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=6&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040194900",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040194900&fileKind=4",
       "sha256": "d5ae37cf5c803b16f1d8b14b740c9e90856300c9c33a4ccbf970a21c7169e63f",
       "release_date": "2024-08-26"
@@ -322,7 +330,7 @@
     {
       "period_key": "2024-01",
       "title": "総括 24-01-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=6&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040162200",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=7&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040162200",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040162200&fileKind=4",
       "sha256": "4c2ec8f1713324d70825fa052b5c6c5edad0defe6ad73c160d7b780470c311bc",
       "release_date": "2024-03-25"
@@ -370,7 +378,7 @@
     {
       "period_key": "2023-07",
       "title": "総括 23-07-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=7&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040103060",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=8&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040103060",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040103060&fileKind=4",
       "sha256": "be394c8d518ceb0488b9c5775332b40baf46ff4a488b7b67384737a38ef6d610",
       "release_date": "2023-09-25"
@@ -418,7 +426,7 @@
     {
       "period_key": "2023-01",
       "title": "総括 23-01-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=8&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040032960",
+      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=9&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000040032960",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040032960&fileKind=4",
       "sha256": "4c5ad8883c0d9d284f9e23047b48a33c004d709c0a9f3cbaecfe87822f3173a9",
       "release_date": "2023-03-24"
@@ -437,14 +445,6 @@
       "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=9&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000032268614",
       "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032268614&fileKind=4",
       "sha256": "c5fd0ceb634d483b1ea06ab57017eeb0f37a06e77fe6c7b021012323554db2ca",
-      "release_date": "2023-02-24"
-    },
-    {
-      "period_key": "2022-09",
-      "title": "総括 22-09-01 港別 出入国者",
-      "detail_url": "https://www.e-stat.go.jp/stat-search/files?page=9&layout=dataset&cycle=1&toukei=00250011&tstat=000001012480&tclass1=000001012481&cycle_facet=tclass1%3Acycle&result_back=1&tclass2val=0&stat_infid=000032256374",
-      "excel_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032256374&fileKind=4",
-      "sha256": "ad33350b96f946ef5c3431247f68be45bd1399067f2eb281629e33b7d7acc701",
       "release_date": "2023-02-24"
     }
   ],
