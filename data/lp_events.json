@@ -1,284 +1,6 @@
 {
-  "as_of_date": "2026-12-30",
+  "as_of_date": "2026-12-31",
   "events": [
-    {
-      "artist_name": "THE PREDATORS",
-      "capacity": 2473,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-10-01",
-      "event_end_date": "2026-10-01",
-      "event_end_time": null,
-      "event_key": "302dca57fe48e3ebb1da",
-      "event_start_time": "19:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160633",
-      "first_seen_at_utc": "2026-07-01T08:27:17Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "THE PREDATORS",
-      "raw_venue_name": "Zepp DiverCity(Tokyo)",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160633",
-          "priority": 10,
-          "record_id": "zepp_divercity:https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160633",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "THE PREDATORS TOUR 2026 Rock’n’Roll Undercover",
-          "updated_at_utc": "2026-10-31T10:16:31Z",
-          "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160633"
-        }
-      ],
-      "title": "THE PREDATORS TOUR 2026 Rock’n’Roll Undercover",
-      "updated_at_utc": "2026-10-31T10:16:31Z",
-      "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160633",
-      "venue_name": "Zepp DiverCity(Tokyo)"
-    },
-    {
-      "artist_name": "凛として時雨",
-      "capacity": 2886,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-10-01",
-      "event_end_date": "2026-10-01",
-      "event_end_time": null,
-      "event_key": "aca7fac6796a11bbbc9f",
-      "event_start_time": "19:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160147",
-      "first_seen_at_utc": "2026-06-04T08:34:15Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "凛として時雨",
-      "raw_venue_name": "Zepp Haneda(Tokyo)",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160147",
-          "priority": 10,
-          "record_id": "zepp_haneda:https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160147",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "凛として時雨 TOUR 2026 DREAM KILLER",
-          "updated_at_utc": "2026-10-31T10:16:10Z",
-          "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160147"
-        }
-      ],
-      "title": "凛として時雨 TOUR 2026 DREAM KILLER",
-      "updated_at_utc": "2026-10-31T10:16:10Z",
-      "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160147",
-      "venue_name": "Zepp Haneda(Tokyo)"
-    },
-    {
-      "artist_name": "PENTAGON",
-      "capacity": 2530,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-10-01",
-      "event_end_date": "2026-10-01",
-      "event_end_time": null,
-      "event_key": "abe7844818ced7ead869",
-      "event_start_time": "13:30",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162659",
-      "first_seen_at_utc": "2026-09-07T09:26:31Z",
-      "pref_name": "大阪府",
-      "raw_artist_name": "PENTAGON",
-      "raw_venue_name": "Zepp Namba(Osaka)",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162659",
-          "priority": 10,
-          "record_id": "zepp_namba:https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162659",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "PENTAGON 10th Anniversary Tour <101010> in Japan",
-          "updated_at_utc": "2026-10-31T10:17:15Z",
-          "url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162659"
-        },
-        {
-          "content_extractor": "requests_bs4",
-          "evidence_url": "https://www.zepp.co.jp/hall/namba/schedule/?_y=2026&_m=10",
-          "priority": 20,
-          "record_id": "a503f5f24a54b8f421de84a5423acc2571afadaacf7debb87e631318b7f169de",
-          "source_class": "venue_official",
-          "source_id": "venue_web_discovery",
-          "source_label": "Venue Web Discovery (Official/Semi-official)",
-          "title": "PENTAGON 10th Anniversary Tour <101010> in Japan",
-          "updated_at_utc": "2026-09-23T03:12:47Z",
-          "url": "https://www.zepp.co.jp/hall/namba/schedule/?_y=2026&_m=10"
-        }
-      ],
-      "title": "PENTAGON 10th Anniversary Tour <101010> in Japan",
-      "updated_at_utc": "2026-10-31T10:17:15Z",
-      "url": "https://www.zepp.co.jp/hall/namba/schedule/single/?rid=162659",
-      "venue_name": "Zepp Namba(Osaka)"
-    },
-    {
-      "artist_name": "Rockon Social Club",
-      "capacity": 2009,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-10-01",
-      "event_end_date": "2026-10-01",
-      "event_end_time": null,
-      "event_key": "bd29ba3acdc628580dca",
-      "event_start_time": "18:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=163256",
-      "first_seen_at_utc": "2026-04-19T06:04:54Z",
-      "pref_name": "北海道",
-      "raw_artist_name": "Rockon Social Club",
-      "raw_venue_name": "Zepp札幌",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=163256",
-          "priority": 10,
-          "record_id": "zepp_sapporo:https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=163256",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "Rockon Social Club Tour 2026 The Warriors",
-          "updated_at_utc": "2026-10-31T10:05:37Z",
-          "url": "https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=163256"
-        }
-      ],
-      "title": "Rockon Social Club Tour 2026 The Warriors",
-      "updated_at_utc": "2026-10-31T10:05:37Z",
-      "url": "https://www.zepp.co.jp/hall/sapporo/schedule/single/?rid=163256",
-      "venue_name": "Zepp札幌"
-    },
-    {
-      "artist_name": "吉川晃司",
-      "capacity": 2700,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-10-01",
-      "event_end_date": "2026-10-01",
-      "event_end_time": null,
-      "event_key": "dd7d7556662f7a8b480b",
-      "event_start_time": "18:30",
-      "evidence_snippet": "",
-      "evidence_url": "https://www.festivalhall.jp/events/5855/",
-      "first_seen_at_utc": "2026-02-27T03:42:15Z",
-      "pref_name": "大阪府",
-      "raw_artist_name": "吉川晃司",
-      "raw_venue_name": "フェスティバルホール",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.festivalhall.jp/events/5855/",
-          "priority": 10,
-          "record_id": "festival_hall:https://www.festivalhall.jp/events/5855/",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "吉川晃司　KIKKAWA KOJI  LIVE 2026",
-          "updated_at_utc": "2026-10-31T10:18:14Z",
-          "url": "https://www.festivalhall.jp/events/5855/"
-        }
-      ],
-      "title": "吉川晃司　KIKKAWA KOJI  LIVE 2026",
-      "updated_at_utc": "2026-10-31T10:18:14Z",
-      "url": "https://www.festivalhall.jp/events/5855/",
-      "venue_name": "フェスティバルホール"
-    },
-    {
-      "artist_name": "TOMORA",
-      "capacity": 8000,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-10-01",
-      "event_end_date": "2026-10-01",
-      "event_end_time": null,
-      "event_key": "814a6cf69cf41141be57",
-      "event_start_time": null,
-      "evidence_snippet": "",
-      "evidence_url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5662/",
-      "first_seen_at_utc": "2026-09-13T09:38:13Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "TOMORA",
-      "raw_venue_name": "東京ガーデンシアター",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5662/",
-          "priority": 10,
-          "record_id": "tokyo_garden_theater:https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5662/",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "TOMORA 2026 LIVE IN TOKYO",
-          "updated_at_utc": "2026-09-13T09:38:13Z",
-          "url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5662/"
-        }
-      ],
-      "title": "TOMORA 2026 LIVE IN TOKYO",
-      "updated_at_utc": "2026-09-13T09:38:13Z",
-      "url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5662/",
-      "venue_name": "東京ガーデンシアター"
-    },
-    {
-      "artist_name": "ふぃくふぇす！〜とうかリアバSP〜",
-      "capacity": 3103,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-10-01",
-      "event_end_date": "2026-10-01",
-      "event_end_time": null,
-      "event_key": "7148b86188679075cf92",
-      "event_start_time": null,
-      "evidence_snippet": "",
-      "evidence_url": "https://toyosu.pia-pit.jp/schedule/202609/8836.html",
-      "first_seen_at_utc": "2026-10-01T11:05:23Z",
-      "pref_name": "東京都",
-      "raw_artist_name": "ふぃくふぇす！〜とうかリアバSP〜",
-      "raw_venue_name": "豊洲PIT",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://toyosu.pia-pit.jp/schedule/202609/8836.html",
-          "priority": 10,
-          "record_id": "toyosu_pit:../../../schedule/202609/8836.html",
-          "source_class": "venue_official",
-          "source_id": "official_events",
-          "source_label": "会場公式",
-          "title": "ふぃくふぇす！〜とうかリアバSP〜",
-          "updated_at_utc": "2026-10-01T11:05:23Z",
-          "url": "https://toyosu.pia-pit.jp/schedule/202609/8836.html"
-        }
-      ],
-      "title": "ふぃくふぇす！〜とうかリアバSP〜",
-      "updated_at_utc": "2026-10-01T11:05:23Z",
-      "url": "https://toyosu.pia-pit.jp/schedule/202609/8836.html",
-      "venue_name": "豊洲PIT"
-    },
     {
       "artist_name": "Plastic Tree",
       "capacity": 2473,
@@ -32144,8 +31866,8 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2026-12-30T12:12:54Z",
-  "history_start_date": "2026-10-01",
+  "generated_at_utc": "2026-12-30T20:46:51Z",
+  "history_start_date": "2026-10-02",
   "history_window_days": 90,
   "identity_registry": {
     "revision": 100,
@@ -32154,6 +31876,21 @@
   },
   "include_past": true,
   "location_held_records": [
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "0c3aa8b468b6bcad688c961c831afe2c408cc875045b2b05fd7cec658a398a42",
+      "source_id": "kstyle_music"
+    },
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "3bd8a4aa052c5ae86d934472bf01d7b1a47c07be54a9e01cca94e9cd3f951d13",
+      "source_id": "kstyle_music"
+    },
+    {
+      "reason": "unresolved_domestic_location",
+      "record_id": "2894797acab905a71617b311c59ab5ae988390e4c0e3164e71d68fd30ed69f7e",
+      "source_id": "kstyle_music"
+    },
     {
       "reason": "unresolved_domestic_location",
       "record_id": "763902296b4e59523a33cf99e9a9038e4e57523788b93813530dc35a60cbf593",
@@ -32206,26 +31943,6 @@
     },
     {
       "reason": "unresolved_domestic_location",
-      "record_id": "3204bec217372cec5146a053f95edb87cd5e726c5457cbd90a9f5f7410913246",
-      "source_id": "kstyle_music"
-    },
-    {
-      "reason": "unresolved_domestic_location",
-      "record_id": "a6f015d882426109fdd75622153c27f3ade788cb023c570f89df82b55a46e2f2",
-      "source_id": "kstyle_music"
-    },
-    {
-      "reason": "unresolved_domestic_location",
-      "record_id": "bc96e29a399cd581947a882bf319c1b80ff584c74b0eb640e14c044b6a9973ce",
-      "source_id": "kstyle_music"
-    },
-    {
-      "reason": "unresolved_domestic_location",
-      "record_id": "73e9c5b5dc99981c19edd470ce69125c035d31101d4cfcff08a46b4d92be7796",
-      "source_id": "kstyle_music"
-    },
-    {
-      "reason": "unresolved_domestic_location",
       "record_id": "c5dadf3f536f642e9b94b488d044e331c2ecd968a57bb4e208348105085f2646",
       "source_id": "kstyle_music"
     },
@@ -32244,18 +31961,18 @@
   ],
   "summary": {
     "counts_by_display_source": {
-      "official_events": 505,
+      "official_events": 498,
       "starto_concert": 4,
       "venue_web_discovery": 302
     },
-    "event_count": 811,
-    "identity_held_record_count": 1678,
-    "location_held_record_count": 16,
-    "record_count_before_grouping": 2658,
-    "start_time_split_event_count": 23,
-    "start_time_split_group_count": 23,
-    "supplemental_merged_group_count": 14,
-    "supplemental_merged_record_count": 14,
+    "event_count": 804,
+    "identity_held_record_count": 1672,
+    "location_held_record_count": 15,
+    "record_count_before_grouping": 2644,
+    "start_time_split_event_count": 22,
+    "start_time_split_group_count": 22,
+    "supplemental_merged_group_count": 13,
+    "supplemental_merged_record_count": 13,
     "suppressed_event_count": 2
   }
 }
