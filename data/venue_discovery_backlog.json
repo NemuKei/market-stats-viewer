@@ -1,74 +1,39 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-29T03:11:52Z",
-  "next_seq": 374,
+  "last_ingested_inbox_run_at_utc": "2026-12-30T03:20:10Z",
+  "next_seq": 379,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-29T03:12:55Z",
+    "at_utc": "2026-12-30T03:21:00Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-29T03:11:52Z",
+      "inbox_run_at_utc": "2026-12-30T03:20:10Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "朝井リョウ・加藤千恵 信頼できない1万人の語り手 in 横浜アリーナ",
-          "seq": 362,
+          "title": "NERD ODYSSEY",
+          "seq": 374,
           "origin": "candidates"
         },
         {
-          "title": "ニッポン放送 ももいろクローバーZ ももクロくらぶxoxo ～バレンタイン DE NIGHT だぁ～Z！2027「裏」",
-          "seq": 363,
+          "title": "NERD ODYSSEY",
+          "seq": 375,
           "origin": "candidates"
         },
         {
-          "title": "オールナイトニッポンPODCAST カラフルピーチのぴっちぴち!! たぶん将来伝説になる前代未聞の公開収録 in 日本武道館",
-          "seq": 364,
+          "title": "JUMP in Stadium H.S.J",
+          "seq": 376,
           "origin": "candidates"
         },
         {
-          "title": "2026/27明治安田Ｊ1リーグ 第26節 FC東京 vs セレッソ大阪",
-          "seq": 365,
+          "title": "JUMP in Stadium H.S.J",
+          "seq": 377,
           "origin": "candidates"
         },
         {
-          "title": "TWiiNE Greeting Event「ViViD」",
-          "seq": 366,
-          "origin": "candidates"
-        },
-        {
-          "title": "TWiiNE Greeting Event「ViViD」",
-          "seq": 367,
-          "origin": "candidates"
-        },
-        {
-          "title": "King & Prince LIVE TOUR 2027",
-          "seq": 368,
-          "origin": "candidates"
-        },
-        {
-          "title": "2026-27 大同生命SV.LEAGUE MEN CHAMPIONSHIP Finals",
-          "seq": 369,
-          "origin": "candidates"
-        },
-        {
-          "title": "2026-27 大同生命SV.LEAGUE MEN CHAMPIONSHIP Finals",
-          "seq": 370,
-          "origin": "candidates"
-        },
-        {
-          "title": "SBI MUSIC CIRCUS FUKUOKA -Beat Drop- partner with SoftBank HAWKS",
-          "seq": 371,
-          "origin": "candidates"
-        },
-        {
-          "title": "SCANDAL",
-          "seq": 372,
-          "origin": "candidates"
-        },
-        {
-          "title": "AI 「WHO'S AI !?」 TOUR 2027",
-          "seq": 373,
+          "title": "coldrain 20TH ANNIVERSARY ONE MAN LIVE “N.R.O.M” AT 幕張メッセ",
+          "seq": 378,
           "origin": "candidates"
         }
       ],
@@ -78,94 +43,45 @@
     },
     "process": {
       "limit": 30,
-      "processed": 12,
-      "applied": 12,
+      "processed": 5,
+      "applied": 5,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 362,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
+          "seq": 374,
+          "first_detected_at_utc": "2026-12-30T03:20:10Z",
           "outcome": "applied",
-          "title": "朝井リョウ・加藤千恵 信頼できない1万人の語り手 in 横浜アリーナ",
-          "event_id": "vwd-8498021127b3"
+          "title": "NERD ODYSSEY",
+          "event_id": "vwd-48533017f029"
         },
         {
-          "seq": 363,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
+          "seq": 375,
+          "first_detected_at_utc": "2026-12-30T03:20:10Z",
           "outcome": "applied",
-          "title": "ニッポン放送 ももいろクローバーZ ももクロくらぶxoxo ～バレンタイン DE NIGHT だぁ～Z！2027「裏」",
-          "event_id": "vwd-277fc0d069ff"
+          "title": "NERD ODYSSEY",
+          "event_id": "vwd-481d9f993472"
         },
         {
-          "seq": 364,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
+          "seq": 376,
+          "first_detected_at_utc": "2026-12-30T03:20:10Z",
           "outcome": "applied",
-          "title": "オールナイトニッポンPODCAST カラフルピーチのぴっちぴち!! たぶん将来伝説になる前代未聞の公開収録 in 日本武道館",
-          "event_id": "vwd-f6a08a4e45e9"
+          "title": "JUMP in Stadium H.S.J",
+          "event_id": "vwd-c6cb11f75ab4"
         },
         {
-          "seq": 365,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
+          "seq": 377,
+          "first_detected_at_utc": "2026-12-30T03:20:10Z",
           "outcome": "applied",
-          "title": "2026/27明治安田Ｊ1リーグ 第26節 FC東京 vs セレッソ大阪",
-          "event_id": "vwd-df4bca6b5ad2"
+          "title": "JUMP in Stadium H.S.J",
+          "event_id": "vwd-293c69783f3d"
         },
         {
-          "seq": 366,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
+          "seq": 378,
+          "first_detected_at_utc": "2026-12-30T03:20:10Z",
           "outcome": "applied",
-          "title": "TWiiNE Greeting Event「ViViD」",
-          "event_id": "vwd-6ef3e0b0d5c1"
-        },
-        {
-          "seq": 367,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
-          "outcome": "applied",
-          "title": "TWiiNE Greeting Event「ViViD」",
-          "event_id": "vwd-f3ea9d070cb9"
-        },
-        {
-          "seq": 368,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
-          "outcome": "applied",
-          "title": "King & Prince LIVE TOUR 2027",
-          "event_id": "vwd-9316b44d1895"
-        },
-        {
-          "seq": 369,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
-          "outcome": "applied",
-          "title": "2026-27 大同生命SV.LEAGUE MEN CHAMPIONSHIP Finals",
-          "event_id": "vwd-0c1b39094d7b"
-        },
-        {
-          "seq": 370,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
-          "outcome": "applied",
-          "title": "2026-27 大同生命SV.LEAGUE MEN CHAMPIONSHIP Finals",
-          "event_id": "vwd-802789f9cb4d"
-        },
-        {
-          "seq": 371,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
-          "outcome": "applied",
-          "title": "SBI MUSIC CIRCUS FUKUOKA -Beat Drop- partner with SoftBank HAWKS",
-          "event_id": "vwd-872e87d79c25"
-        },
-        {
-          "seq": 372,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
-          "outcome": "applied",
-          "title": "SCANDAL",
-          "event_id": "vwd-35e09c7bf424"
-        },
-        {
-          "seq": 373,
-          "first_detected_at_utc": "2026-12-29T03:11:52Z",
-          "outcome": "applied",
-          "title": "AI 「WHO'S AI !?」 TOUR 2027",
-          "event_id": "vwd-81fd23b6a799"
+          "title": "coldrain 20TH ANNIVERSARY ONE MAN LIVE “N.R.O.M” AT 幕張メッセ",
+          "event_id": "vwd-0d7421ff06ec"
         }
       ],
       "pending_after": 0,
