@@ -1,39 +1,24 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-30T03:20:10Z",
-  "next_seq": 379,
+  "last_ingested_inbox_run_at_utc": "2026-12-31T03:17:38Z",
+  "next_seq": 381,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-30T03:21:00Z",
+    "at_utc": "2026-12-31T03:18:19Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-30T03:20:10Z",
+      "inbox_run_at_utc": "2026-12-31T03:17:38Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "NERD ODYSSEY",
-          "seq": 374,
+          "title": "Charlie Puth Whatever’s Clever! World Tour",
+          "seq": 379,
           "origin": "candidates"
         },
         {
-          "title": "NERD ODYSSEY",
-          "seq": 375,
-          "origin": "candidates"
-        },
-        {
-          "title": "JUMP in Stadium H.S.J",
-          "seq": 376,
-          "origin": "candidates"
-        },
-        {
-          "title": "JUMP in Stadium H.S.J",
-          "seq": 377,
-          "origin": "candidates"
-        },
-        {
-          "title": "coldrain 20TH ANNIVERSARY ONE MAN LIVE “N.R.O.M” AT 幕張メッセ",
-          "seq": 378,
+          "title": "SAMURAI SONIC vol.9",
+          "seq": 380,
           "origin": "candidates"
         }
       ],
@@ -43,45 +28,24 @@
     },
     "process": {
       "limit": 30,
-      "processed": 5,
-      "applied": 5,
+      "processed": 2,
+      "applied": 2,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 374,
-          "first_detected_at_utc": "2026-12-30T03:20:10Z",
+          "seq": 379,
+          "first_detected_at_utc": "2026-12-31T03:17:38Z",
           "outcome": "applied",
-          "title": "NERD ODYSSEY",
-          "event_id": "vwd-48533017f029"
+          "title": "Charlie Puth Whatever’s Clever! World Tour",
+          "event_id": "vwd-7331cedf720c"
         },
         {
-          "seq": 375,
-          "first_detected_at_utc": "2026-12-30T03:20:10Z",
+          "seq": 380,
+          "first_detected_at_utc": "2026-12-31T03:17:38Z",
           "outcome": "applied",
-          "title": "NERD ODYSSEY",
-          "event_id": "vwd-481d9f993472"
-        },
-        {
-          "seq": 376,
-          "first_detected_at_utc": "2026-12-30T03:20:10Z",
-          "outcome": "applied",
-          "title": "JUMP in Stadium H.S.J",
-          "event_id": "vwd-c6cb11f75ab4"
-        },
-        {
-          "seq": 377,
-          "first_detected_at_utc": "2026-12-30T03:20:10Z",
-          "outcome": "applied",
-          "title": "JUMP in Stadium H.S.J",
-          "event_id": "vwd-293c69783f3d"
-        },
-        {
-          "seq": 378,
-          "first_detected_at_utc": "2026-12-30T03:20:10Z",
-          "outcome": "applied",
-          "title": "coldrain 20TH ANNIVERSARY ONE MAN LIVE “N.R.O.M” AT 幕張メッセ",
-          "event_id": "vwd-0d7421ff06ec"
+          "title": "SAMURAI SONIC vol.9",
+          "event_id": "vwd-2faece26bdd9"
         }
       ],
       "pending_after": 0,
