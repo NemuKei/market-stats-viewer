@@ -13806,56 +13806,6 @@
       "venue_name": "ぴあアリーナMM"
     },
     {
-      "artist_name": "ジョンハン",
-      "capacity": null,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-11-21",
-      "event_end_date": "2026-11-21",
-      "event_end_time": null,
-      "event_key": "evt_8123aa1eadad4c998065dcf17dfe326a",
-      "event_start_time": "17:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
-      "first_seen_at_utc": "2026-10-01T11:03:00Z",
-      "pref_name": "埼玉県",
-      "raw_artist_name": "",
-      "raw_venue_name": "",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
-          "priority": 10,
-          "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-21",
-          "source_class": "",
-          "source_id": "official_events",
-          "source_label": "",
-          "title": "",
-          "updated_at_utc": "2026-11-16T12:29:36Z",
-          "url": "https://www.seventeen-17.jp/statics/dreaming"
-        },
-        {
-          "content_extractor": null,
-          "evidence_url": "",
-          "priority": 20,
-          "record_id": "e5787057bfffb5d47b810e003368251906b2fd517030376f64517330285dd7e1",
-          "source_class": "",
-          "source_id": "venue_web_discovery",
-          "source_label": "",
-          "title": "",
-          "updated_at_utc": "2026-11-18T17:23:19Z",
-          "url": ""
-        }
-      ],
-      "title": "コンサート JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN 詳細",
-      "updated_at_utc": "2026-11-16T12:29:36Z",
-      "url": "https://www.seventeen-17.jp/statics/dreaming",
-      "venue_name": "ベルーナドーム"
-    },
-    {
       "artist_name": "MAMA AWARDS",
       "capacity": null,
       "display_source_class": "venue_official",
@@ -14158,56 +14108,6 @@
       "updated_at_utc": "2026-11-16T12:30:53Z",
       "url": "https://www.festivalhall.jp/events/6673/",
       "venue_name": "フェスティバルホール"
-    },
-    {
-      "artist_name": "ジョンハン",
-      "capacity": null,
-      "display_source_class": "venue_official",
-      "display_source_id": "official_events",
-      "display_source_label": "会場公式",
-      "event_category": "コンサート",
-      "event_date": "2026-11-22",
-      "event_end_date": "2026-11-22",
-      "event_end_time": null,
-      "event_key": "evt_c9777eb584ea4218b7930518a4fac90c",
-      "event_start_time": "17:00",
-      "evidence_snippet": "",
-      "evidence_url": "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
-      "first_seen_at_utc": "2026-10-01T11:03:00Z",
-      "pref_name": "埼玉県",
-      "raw_artist_name": "",
-      "raw_venue_name": "",
-      "source_priority": 10,
-      "supporting_sources": [
-        {
-          "content_extractor": null,
-          "evidence_url": "https://bellunadome.seibulions.co.jp/schedule/202611/all/index.html",
-          "priority": 10,
-          "record_id": "belluna_dome:https://www.seventeen-17.jp/statics/dreaming#d=2026-11-22",
-          "source_class": "",
-          "source_id": "official_events",
-          "source_label": "",
-          "title": "",
-          "updated_at_utc": "2026-11-16T12:29:36Z",
-          "url": "https://www.seventeen-17.jp/statics/dreaming"
-        },
-        {
-          "content_extractor": null,
-          "evidence_url": "",
-          "priority": 20,
-          "record_id": "13557c4aed0499e691be716f12df2f0cab1a3fcc6f02793577736dd843b41e71",
-          "source_class": "",
-          "source_id": "venue_web_discovery",
-          "source_label": "",
-          "title": "",
-          "updated_at_utc": "2026-11-18T17:23:19Z",
-          "url": ""
-        }
-      ],
-      "title": "コンサート JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN 詳細",
-      "updated_at_utc": "2026-11-16T12:29:36Z",
-      "url": "https://www.seventeen-17.jp/statics/dreaming",
-      "venue_name": "ベルーナドーム"
     },
     {
       "artist_name": "ANI-ROCK FES.2026「僕のヒーローアカデミア PLUS ULTRA LIVE」",
@@ -31600,7 +31500,7 @@
       "venue_name": "大阪城ホール"
     }
   ],
-  "generated_at_utc": "2027-01-01T06:30:56Z",
+  "generated_at_utc": "2027-01-01T13:08:40Z",
   "history_start_date": "2026-10-03",
   "history_window_days": 90,
   "identity_registry": {
@@ -31695,14 +31595,14 @@
   ],
   "summary": {
     "counts_by_display_source": {
-      "official_events": 491,
+      "official_events": 489,
       "starto_concert": 4,
       "venue_web_discovery": 302
     },
-    "event_count": 797,
-    "identity_held_record_count": 1676,
+    "event_count": 795,
+    "identity_held_record_count": 1678,
     "location_held_record_count": 15,
-    "record_count_before_grouping": 2641,
+    "record_count_before_grouping": 2644,
     "start_time_split_event_count": 22,
     "start_time_split_group_count": 22,
     "supplemental_merged_group_count": 13,
