@@ -1,24 +1,64 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2026-12-31T03:17:38Z",
-  "next_seq": 381,
+  "last_ingested_inbox_run_at_utc": "2027-01-01T03:12:02Z",
+  "next_seq": 391,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2026-12-31T03:18:19Z",
+    "at_utc": "2027-01-01T03:13:13Z",
     "ingest": {
-      "inbox_run_at_utc": "2026-12-31T03:17:38Z",
+      "inbox_run_at_utc": "2027-01-01T03:12:02Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "Charlie Puth Whatever’s Clever! World Tour",
-          "seq": 379,
+          "title": "ヤーレンズ単独ライブ 一万人に漫才 in 日本武道館",
+          "seq": 381,
           "origin": "candidates"
         },
         {
-          "title": "SAMURAI SONIC vol.9",
-          "seq": 380,
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "seq": 382,
+          "origin": "candidates"
+        },
+        {
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "seq": 383,
+          "origin": "candidates"
+        },
+        {
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "seq": 384,
+          "origin": "candidates"
+        },
+        {
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "seq": 385,
+          "origin": "candidates"
+        },
+        {
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "seq": 386,
+          "origin": "candidates"
+        },
+        {
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "seq": 387,
+          "origin": "candidates"
+        },
+        {
+          "title": "GALAXY PARK 2027",
+          "seq": 388,
+          "origin": "candidates"
+        },
+        {
+          "title": "YOASOBI 2MAN ARENA TOUR 2027",
+          "seq": 389,
+          "origin": "candidates"
+        },
+        {
+          "title": "YOASOBI 2MAN ARENA TOUR 2027",
+          "seq": 390,
           "origin": "candidates"
         }
       ],
@@ -28,24 +68,80 @@
     },
     "process": {
       "limit": 30,
-      "processed": 2,
-      "applied": 2,
+      "processed": 10,
+      "applied": 10,
       "duplicates": 0,
       "rejected": 0,
       "settled": [
         {
-          "seq": 379,
-          "first_detected_at_utc": "2026-12-31T03:17:38Z",
+          "seq": 381,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
           "outcome": "applied",
-          "title": "Charlie Puth Whatever’s Clever! World Tour",
-          "event_id": "vwd-7331cedf720c"
+          "title": "ヤーレンズ単独ライブ 一万人に漫才 in 日本武道館",
+          "event_id": "vwd-ad39736a2ec3"
         },
         {
-          "seq": 380,
-          "first_detected_at_utc": "2026-12-31T03:17:38Z",
+          "seq": 382,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
           "outcome": "applied",
-          "title": "SAMURAI SONIC vol.9",
-          "event_id": "vwd-2faece26bdd9"
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "event_id": "vwd-69afac32b863"
+        },
+        {
+          "seq": 383,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "outcome": "applied",
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "event_id": "vwd-38483829ae94"
+        },
+        {
+          "seq": 384,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "outcome": "applied",
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "event_id": "vwd-b702f3eacfac"
+        },
+        {
+          "seq": 385,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "outcome": "applied",
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "event_id": "vwd-2a77a046d0f0"
+        },
+        {
+          "seq": 386,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "outcome": "applied",
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "event_id": "vwd-d65be9f67cf5"
+        },
+        {
+          "seq": 387,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "outcome": "applied",
+          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
+          "event_id": "vwd-8b3cef6084f5"
+        },
+        {
+          "seq": 388,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "outcome": "applied",
+          "title": "GALAXY PARK 2027",
+          "event_id": "vwd-30ea8f8e1030"
+        },
+        {
+          "seq": 389,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "outcome": "applied",
+          "title": "YOASOBI 2MAN ARENA TOUR 2027",
+          "event_id": "vwd-94dcf7decc83"
+        },
+        {
+          "seq": 390,
+          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "outcome": "applied",
+          "title": "YOASOBI 2MAN ARENA TOUR 2027",
+          "event_id": "vwd-688ef935d7aa"
         }
       ],
       "pending_after": 0,
