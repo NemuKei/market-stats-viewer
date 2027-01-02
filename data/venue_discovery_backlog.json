@@ -1,64 +1,64 @@
 {
   "schema_version": 1,
-  "last_ingested_inbox_run_at_utc": "2027-01-01T03:12:02Z",
-  "next_seq": 391,
+  "last_ingested_inbox_run_at_utc": "2027-01-02T03:16:39Z",
+  "next_seq": 401,
   "pending_count": 0,
   "oldest_pending_first_detected_at_utc": null,
   "pending": [],
   "last_activity": {
-    "at_utc": "2027-01-01T03:13:13Z",
+    "at_utc": "2027-01-02T03:17:43Z",
     "ingest": {
-      "inbox_run_at_utc": "2027-01-01T03:12:02Z",
+      "inbox_run_at_utc": "2027-01-02T03:16:39Z",
       "status": "ingested",
       "queued": [
         {
-          "title": "ヤーレンズ単独ライブ 一万人に漫才 in 日本武道館",
-          "seq": 381,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 391,
           "origin": "candidates"
         },
         {
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "seq": 382,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 392,
           "origin": "candidates"
         },
         {
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "seq": 383,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 393,
           "origin": "candidates"
         },
         {
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "seq": 384,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 394,
           "origin": "candidates"
         },
         {
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "seq": 385,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 395,
           "origin": "candidates"
         },
         {
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "seq": 386,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 396,
           "origin": "candidates"
         },
         {
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "seq": 387,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 397,
           "origin": "candidates"
         },
         {
-          "title": "GALAXY PARK 2027",
-          "seq": 388,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 398,
           "origin": "candidates"
         },
         {
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "seq": 389,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 399,
           "origin": "candidates"
         },
         {
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "seq": 390,
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "seq": 400,
           "origin": "candidates"
         }
       ],
@@ -74,74 +74,74 @@
       "rejected": 0,
       "settled": [
         {
-          "seq": 381,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 391,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "ヤーレンズ単独ライブ 一万人に漫才 in 日本武道館",
-          "event_id": "vwd-ad39736a2ec3"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-233a44feda78"
         },
         {
-          "seq": 382,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 392,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "event_id": "vwd-69afac32b863"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-7fec25cbcb70"
         },
         {
-          "seq": 383,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 393,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "event_id": "vwd-38483829ae94"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-4e636c04a928"
         },
         {
-          "seq": 384,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 394,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "event_id": "vwd-b702f3eacfac"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-be2649901a59"
         },
         {
-          "seq": 385,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 395,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "event_id": "vwd-2a77a046d0f0"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-52bd441bf2e4"
         },
         {
-          "seq": 386,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 396,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "event_id": "vwd-d65be9f67cf5"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-2bc1eb6462cc"
         },
         {
-          "seq": 387,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 397,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "≠ME 8th ANNIVERSARY PREMIUM TOUR",
-          "event_id": "vwd-8b3cef6084f5"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-a83c19733a44"
         },
         {
-          "seq": 388,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 398,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "GALAXY PARK 2027",
-          "event_id": "vwd-30ea8f8e1030"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-902e1a7dcd22"
         },
         {
-          "seq": 389,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 399,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "event_id": "vwd-94dcf7decc83"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-7ef589cdba65"
         },
         {
-          "seq": 390,
-          "first_detected_at_utc": "2027-01-01T03:12:02Z",
+          "seq": 400,
+          "first_detected_at_utc": "2027-01-02T03:16:39Z",
           "outcome": "applied",
-          "title": "YOASOBI 2MAN ARENA TOUR 2027",
-          "event_id": "vwd-688ef935d7aa"
+          "title": "安全地帯 45th ANNIVERSARY LAST TOUR (タイトル未定)",
+          "event_id": "vwd-5aba8b3a4307"
         }
       ],
       "pending_after": 0,
